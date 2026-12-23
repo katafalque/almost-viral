@@ -1,0 +1,13 @@
+Use the attached reference image (a strip of 6 existing in-game pixel-art UI icons, including a gold coin with a bright highlight bevel) as the exact visual style and palette reference for shading technique, outline weight, and corner bevel treatment.
+
+Generate a raw sprite sheet: exactly 2 equal cells in a 1x2 grid (one row, two columns), solid flat magenta #FF00FF background filling the entire canvas with no gradients, no vignette, no border, no text, no labels.
+
+Each cell contains one circular pixel-art button icon, centered, occupying about 70% of its cell with magenta padding on all sides, identical size and framing in both cells.
+
+Style contract: chunky hard-edged pixel art, NOT smooth vector, NOT anti-aliased, NOT photorealistic. The button is a filled circle with a dark outline #5A392B, roughly one pixel-unit thick, corner/edge pixels stepped to form a clean circular pixel silhouette (matching the reference's rounded bevel language). Inside the circle is a bold plus/cross glyph. Use ONLY this palette: outline #5A392B, gold shadow #724C1E, pink base #D9576B, pink shadow #A83E52, pink highlight #F08A9B, gold cross fill #F5C86B, gold cross pressed fill #F1AB23. Add a small flat highlight patch (like the reference coin's shine) in the upper-left area of the circle using the pink highlight tone, flat-shaded, no gradient blend, no glow, no dithering.
+
+Cell contents:
+1. Left cell -- DEFAULT state: circle filled with pink base #D9576B (pink shadow #A83E52 along the lower-right inner edge, pink highlight #F08A9B patch upper-left), a bold plus-sign glyph in the center filled gold #F5C86B with a thin #724C1E shadow edge on two sides of the glyph for a slight embossed look, dark #5A392B outline around the whole circle.
+2. Right cell -- PRESSED state: same circle, slightly more compact/recessed feel: pink shadow #A83E52 as the dominant fill (deeper/darker overall than the default cell, less highlight), plus-sign glyph filled darker gold #F1AB23, dark #5A392B outline around the whole circle. It should read as visibly "pushed in" compared to the left cell while keeping the identical silhouette and size.
+
+Restate: solid magenta #FF00FF background, exact 1x2 grid, no text, no UI chrome, no cell borders, identical circle size and position framing in both cells, fully filled shapes only, no drop shadow cast outside the circle.

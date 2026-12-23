@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="FeedScreen.uss" />
+    <ui:VisualElement name="feed-root" class="screen feed-screen">
+        <ui:VisualElement name="heart-holder" class="heart-holder" picking-mode="Ignore" />
+        <ui:VisualElement name="feed-sheet" class="sheet feed-screen__sheet">
+            <ui:VisualElement name="feed-header" class="feed-screen__feed-header">
+                <ui:Label text="RECENT POSTS" class="section-label feed-screen__feed-header-label" />
+            </ui:VisualElement>
+            <ui:ScrollView name="feed" class="feed-screen__feed" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

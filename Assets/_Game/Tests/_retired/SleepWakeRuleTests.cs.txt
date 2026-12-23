@@ -1,0 +1,87 @@
+using Game.Presentation.Flow;
+using NUnit.Framework;
+
+namespace Game.Tests
+{
+    // PLAN-room-hud-v2 Phase 5.2 item 4 (5.1's TIMELINE B-EDGE): SleepFlowState's
+    // exit rule, extracted pure as SleepFlowState.ShouldWake. Spec B §5's "first of"
+    // list holds, with the wake-tick arm now requiring at least one tick actually
+    // slept so a REST tapped exactly at the 06:00 wake tick no longer wakes
+    // instantly with 0 energy restored.
+    public class SleepWakeRuleTests
+    {
+        private const int WakeTick = 2; // 06:00, DayCycleConfig.Default().WakeTickOfDay
+
+        [Test]
+        public void EntryExactlyAtWakeTick_DoesNotWakeInstantly()
+        {
+            // The B-EDGE repro: first TickAsleep check, 0 ticks slept, tickOfDay == wake.
+            Assert.IsFalse(SleepFlowState.ShouldWake(
+                ticksSlept: 0, tickOfDay: WakeTick, wakeTickOfDay: WakeTick,
+                energyFull: false, tickCapped: false, wakeTapped: false));
+        }
+
+        [Test]
+        public void WakeTickReachedAfterSleeping_Wakes()
+        {
+            // Normal §5 morning exit — any entry that actually slept into a 06:00 tick.
+            Assert.IsTrue(SleepFlowState.ShouldWake(
+                ticksSlept: 7, tickOfDay: WakeTick, wakeTickOfDay: WakeTick,
+                energyFull: false, tickCapped: false, wakeTapped: false));
+        }
+
+        [Test]
+        public void EntryAtWakeTick_SleepsFullDayToNextMorning()
+        {
+            // Follow the 06:00-entry timeline tick by tick: ticksSlept 1..7 land on
+            // tickOfDay 3..7,0,1 (never the wake tick) — no exit; ticksSlept 8 lands
+            // back on the wake tick — morning exit.
+            for (int slept = 1; slept <= 7; slept++)
+            {
+                int tickOfDay = (WakeTick + slept) % 8;
+                Assert.IsFalse(SleepFlowState.ShouldWake(
+                    slept, tickOfDay, WakeTick,
+                    energyFull: false, tickCapped: false, wakeTapped: false),
+                    $"should stay asleep at ticksSlept={slept} (tickOfDay {tickOfDay})");
+            }
+
+            Assert.IsTrue(SleepFlowState.ShouldWake(
+                ticksSlept: 8, tickOfDay: WakeTick, wakeTickOfDay: WakeTick,
+                energyFull: false, tickCapped: false, wakeTapped: false));
+        }
+
+        [Test]
+        public void MidDayTick_NotWakeTick_StaysAsleep()
+        {
+            Assert.IsFalse(SleepFlowState.ShouldWake(
+                ticksSlept: 3, tickOfDay: 5, wakeTickOfDay: WakeTick,
+                energyFull: false, tickCapped: false, wakeTapped: false));
+        }
+
+        [Test]
+        public void EnergyFull_WakesImmediately_EvenAtZeroTicksSlept()
+        {
+            // Deliberately unguarded (Spec B §5 "first of" list): the night bed-tap at
+            // a full bar still exits instantly — out of 5.2's ruled scope.
+            Assert.IsTrue(SleepFlowState.ShouldWake(
+                ticksSlept: 0, tickOfDay: 7, wakeTickOfDay: WakeTick,
+                energyFull: true, tickCapped: false, wakeTapped: false));
+        }
+
+        [Test]
+        public void TickCap_Wakes()
+        {
+            Assert.IsTrue(SleepFlowState.ShouldWake(
+                ticksSlept: 64, tickOfDay: 2, wakeTickOfDay: WakeTick,
+                energyFull: false, tickCapped: true, wakeTapped: false));
+        }
+
+        [Test]
+        public void TapToWake_WakesImmediately()
+        {
+            Assert.IsTrue(SleepFlowState.ShouldWake(
+                ticksSlept: 0, tickOfDay: 0, wakeTickOfDay: WakeTick,
+                energyFull: false, tickCapped: false, wakeTapped: true));
+        }
+    }
+}

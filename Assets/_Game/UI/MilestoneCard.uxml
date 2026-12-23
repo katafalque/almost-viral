@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="MilestoneCard.uss" />
+    <ui:VisualElement name="milestone-overlay" class="milestone-overlay">
+        <ui:VisualElement name="milestone-scrim" class="scrim" />
+        <ui:VisualElement name="milestone-card" class="sheet milestone-card">
+            <ui:VisualElement name="milestone-card__kicker-chip" class="chip-muted milestone-card__kicker-chip" picking-mode="Ignore">
+                <ui:Label text="MILESTONE" class="chip-muted__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="milestone-card__icon" class="milestone-card__icon" picking-mode="Ignore" />
+            <ui:Label name="milestone-card__headline" text="" class="milestone-card__headline" picking-mode="Ignore" />
+            <ui:Label name="milestone-card__title-row" text="" class="milestone-card__title-row" picking-mode="Ignore" />
+            <ui:Label name="milestone-card__flavor" text="" class="milestone-card__flavor" picking-mode="Ignore" />
+            <ui:Label name="milestone-card__cash-row" text="" class="milestone-card__cash-row" picking-mode="Ignore" />
+            <ui:Label name="milestone-card__decor-row" text="New wall decor unlocked" class="milestone-card__decor-row" picking-mode="Ignore" />
+            <ui:Button name="milestone-card__button" class="btn-hit milestone-card__btn">
+                <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                    <ui:Label text="Nice!" class="btn__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

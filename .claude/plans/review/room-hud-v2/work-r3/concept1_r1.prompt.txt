@@ -1,0 +1,14 @@
+Pixel art video game background for a cozy mobile tycoon game, portrait 1024x1536.
+Chunky visible pixels, clean pixel clusters, flat shading with 2-3 tones per surface, muted pastel palette, soft warm morning light, subtle dark-color pixel outlines, cozy pixel interior style. NOT smooth painting, NOT vector art, NOT 3D render, no gradients. The attached reference image defines pixel density and rendering style ONLY — do NOT copy its dark background, its characters, or any of its content.
+
+Subject: a completely EMPTY cozy bedroom interior in flat frontal projection: one back wall filling roughly the upper 62% of the image, a floor band filling the lower 38%. Straight-on orthographic front view — no perspective depth, no side walls, no ceiling, full bleed to all four edges.
+
+Back wall: warm soft peach plaster, around #EAC9AC with #E0BC9C shading, with a slim ivory picture-rail molding running horizontally across the wall near its top, and a slim ivory baseboard where wall meets floor.
+
+Window: one tall arched window (rounded top) with an ivory-white chunky frame, placed slightly left of center in the upper-middle of the wall; fan-shaped muntins inside the arch, four tall panes below; pale morning sky and a small cloud through the glass; one sheer white curtain gathered and tied to the right side of the window.
+
+Floor: honey-blond herringbone wood parquet, zigzag pattern, muted warm tan around #D9B98C with #C7A578 shading.
+
+Wall decor (sparse): two or three small framed pictures hanging from the picture rail on visible thin ribbons, and a scalloped paper garland in muted blush, sage and cream draped along the picture rail.
+
+The room is EMPTY: no furniture, no plants, no rug, no people, no animals, no text, no logos, no UI. The bottom 15% of the image is plain uncluttered floor. Keep the window and all decor inside the central 65% of the image width because the left and right sides will be cropped.

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c91e09d797b244210b4901d899c64d69, type: 3}
+  m_Name: evt_viral_repost
+  m_EditorClassIdentifier: Game.Data::Game.Data.EventSO
+  _id: evt_viral_repost
+  _kind: 2
+  _weight: 0.7
+  _triggers: 1
+  _minFollowers: 0
+  _maxFollowers: 0
+  _fromName: the_algorithm
+  _bodyText: a massive account just reposted you with the caption 'why is this so
+    good'. your phone won't stop buzzing
+  _avatarTint: {r: 0.639, g: 0.447, b: 0.302, a: 1}
+  _avatarIcon: {fileID: 0}
+  _choices:
+  - _label: Whoa!
+    _resultText: Ride it while it's hot. The wave is real.
+    _followersDelta: 80
+    _energyDelta: 0
+    _nextPostReachBonusPercent: 30
+  _skipChoiceIndex: -1

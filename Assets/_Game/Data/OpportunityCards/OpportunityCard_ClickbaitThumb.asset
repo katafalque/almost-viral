@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30d7de00eca0c4eddb1b6fa2ce8a57a7, type: 3}
+  m_Name: OpportunityCard_ClickbaitThumb
+  m_EditorClassIdentifier: Game.Data::Game.Data.OpportunityCardSO
+  _id: card_clickbait_thumb
+  _title: Slap a clickbait thumbnail on it.
+  _bodyText: More clicks, fewer people who stick around proud of you.
+  _weight: 0.8
+  _triggers: 0
+  _requiredFormatId: 
+  _minFollowers: 0
+  _maxFollowers: 0
+  _deltaCreativity: -2
+  _deltaVisuals: 0
+  _deltaProduction: 0
+  _deltaEngagement: 1
+  _reachPercent: 20
+  _isSkip: 0

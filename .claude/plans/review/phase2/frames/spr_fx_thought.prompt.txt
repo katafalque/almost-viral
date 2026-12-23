@@ -1,0 +1,9 @@
+Use the image generation tool. One reference image is attached: the pixel-art character master — match its clean modern stylized pixel-art rendering style (deliberate pixel clusters, hard edges, hue-shifted shading) but NOT its subject.
+
+TASK: A tiny-sprite sheet of THREE classic "thinking..." thought-bubble dots for a cozy pixel-art game, arranged in a single horizontal row on one canvas, clearly separated with empty space between them: a SMALL round dot, a MEDIUM round dot, and a LARGE round dot (left to right, clearly increasing in size — the large one about 2.5x the diameter of the small one). Each dot is a simple round pixel-art blob: soft white to pale-lavender fill with a subtle lighter highlight on the upper-left, and a 1-pixel darker muted-lavender/gray-purple outline all the way around. Flat, readable, iconic — like the rising dots of a comic thought bubble.
+
+STYLE: clean stylized pixel art, hard edges, no anti-aliasing halo, no glow, no gradients, no drop shadows. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic. Nothing else on the canvas: no character, no bubble outline, no text, no sparkles — just the three round dots, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show exactly three separated round dots — do NOT draw, paint, patch, or composite anything over the generated image afterward.
+
+Save the result to dots_raw.png in the working directory.

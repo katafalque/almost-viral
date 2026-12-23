@@ -1,0 +1,229 @@
+/* Concept screen (SPEC-content-creation.md §10, SPEC-content-mastery.md §8) — stage 1
+   of the 3-stage creation flow. Near-fullscreen sheet (12-topic grid needs far more
+   vertical room than the old bottom-sheet topic picker it replaces) with a scrolling
+   body and Cancel/commit anchored in a .footer-bar (Theme.uss) below it, in normal
+   document flow.
+
+   REVISION (layout-only, Phase 4 dispatch 1 r1): the old floating (position:absolute)
+   commit/Cancel pair rendered on top of the FORMAT chip row + its label whenever the
+   scroll wasn't at its very bottom — eyes-on gate rejection. Swapped to .footer-bar,
+   which occupies real space as the sheet's last flex child so the ScrollView above it
+   (flex-grow:1) never has content underlapping the buttons. See Theme.uss's .footer-bar
+   comment for the general rationale. */
+
+.concept-screen__sheet {
+    top: 8%;
+}
+
+.concept-screen__label {
+    padding-top: var(--space-20);
+    flex-grow: 1;
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 2: title + running-cost chip share the row now
+   (was align-self:center on the bare label -- see Theme.uss's shared *-header-row
+   rule). The title moves from centered to left-aligned (.section-label's own
+   middle-left) to make room for the chip on the right without absolute positioning
+   (this project's standing tap-swallow-hazard concern). */
+.concept-screen__header-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+/* REVISION (PLAN-room-hud-v2 Phase 4 fold-in a): the old --space-40 (200px) margin-top
+   existed to clear the pre-Phase-3 FLOATING clock chip at ~547px absolute. Phase 3
+   merged the clock into the 84px one-row banner, so that chip no longer floats over
+   this sheet -- the 200px became the "large void under MAKE A POST" flagged at the P3
+   gate. Back to --space-8.
+   margin-bottom (fold-in c): the wallet dock capsule (HudDockMetrics: top 2491,
+   height 80 at the reference panel) overlaps the sheet's bottom-left ABOVE the footer
+   (footer top ~2580); insetting the viewport itself (not content padding) keeps every
+   scrollable tile/label out of the dock's rect at every scroll offset. */
+.concept-screen__scroll {
+    flex-grow: 1;
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-20);
+}
+
+/* REVISION (PLAN-room-hud-v2 Phase 4 fold-in b — the clipped "TOPIC"/"FORMAT" labels
+   and full-bleed tiles): Unity 6000.5's ScrollView nests the viewport inside
+   #unity-content-and-vertical-scroll-container, so the old
+   `.concept-screen__scroll > .unity-scroll-view__content-viewport > ...` child chain
+   NEVER matched and this padding never applied (verified live: resolvedStyle padding
+   all 0, subheadings at x=2 clipping at the screen edge). Descendant selector is
+   robust against the hierarchy change. */
+.concept-screen__scroll .unity-scroll-view__content-container {
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-bottom: var(--space-16); /* breathing room only -- .footer-bar owns real layout space */
+}
+
+.concept-screen__subheading {
+    font-size: var(--font-label);
+    -unity-font-style: bold;
+    color: var(--color-text-secondary);
+    letter-spacing: 5px;
+    margin-top: var(--space-16);
+    margin-bottom: var(--space-8);
+}
+
+.concept-screen__grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.concept-tile {
+    width: 32%;
+    align-items: center;
+    margin-bottom: var(--space-16);
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+    background-color: var(--color-thumb);
+}
+
+.concept-tile--selected {
+    background-color: var(--color-accent-disabled);
+}
+
+.concept-tile--specialization {
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+.concept-tile__icon {
+    width: 120px;
+    height: 120px;
+    -unity-background-image-tint-color: var(--color-text-secondary);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.concept-tile__name {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-top: var(--space-4);
+    -unity-text-align: middle-center;
+}
+
+.concept-tile__meta-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: var(--space-4);
+}
+
+.concept-tile__badge {
+    width: 40px;
+    height: 40px;
+    margin-right: var(--space-4);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.concept-pip {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: var(--color-hairline);
+    margin-left: 3px;
+}
+
+.concept-pip--filled {
+    background-color: var(--color-accent);
+}
+
+.concept-tile__trend-chip {
+    margin-top: var(--space-4);
+}
+
+/* Off-spec warning glyph — SPEC-content-mastery.md §5 (plan 4.4). Deliberately gentle
+   (Spec E: "challenge, not punishment"): the existing accent-rose dot + bold "!",
+   already the app's one accent color everywhere else, not a new alarm-red icon. Plain
+   color + border-radius (no 9-sliced art), the same "few plain-color elements without
+   a sprite" exception Theme.uss's --radius-* tokens exist for. */
+.concept-tile__warning {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+    width: 45px;
+    height: 45px;
+    border-radius: 999px;
+    background-color: var(--color-accent);
+    align-items: center;
+    justify-content: center;
+}
+
+.concept-tile__warning-glyph {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-inverse);
+    -unity-text-align: middle-center;
+}
+
+.concept-screen__format-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.concept-format-chip {
+    width: 18%;
+    align-items: center;
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+    margin-bottom: var(--space-8);
+    background-color: var(--color-thumb);
+}
+
+.concept-format-chip--selected {
+    background-color: var(--color-accent-disabled);
+}
+
+.concept-format-chip__icon {
+    width: 80px;
+    height: 80px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.concept-format-chip__name {
+    font-size: var(--font-caption);
+    color: var(--color-text-primary);
+    margin-top: var(--space-4);
+    -unity-text-align: middle-center;
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 2 / SPEC-economy-costs.md §9: the format's own
+   price ("FREE" for Vlog, "$18" for Tutorial). */
+.concept-format-chip__price {
+    font-size: 28px;
+    color: var(--color-text-secondary);
+    margin-top: var(--space-4);
+    -unity-text-align: middle-center;
+}
+
+/* §9: dimmed with the price still legible -- NEVER hidden. Opacity on the whole chip
+   (not a color swap) so the price stays exactly as readable as everything else, just
+   quieter -- the player must see what they're saving toward. */
+.concept-format-chip--unaffordable {
+    opacity: 0.55;
+}
+
+.concept-screen__readout {
+    margin-top: var(--space-16);
+    align-items: flex-start;
+}
+
+.concept-screen__affinity {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-4);
+}
+
+.concept-screen__footer {
+    /* .footer-bar (Theme.uss) already lays out Cancel/commit; nothing extra needed. */
+}
+
+/* 4:3 responsive: same compact-breakpoint precedent as every other screen. */
+.compact .concept-screen__sheet {
+    top: auto;
+    height: 2560px;
+}

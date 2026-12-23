@@ -1,0 +1,89 @@
+{
+  "input": "extract/ringlights_1x2-alpha.png",
+  "rows": 1,
+  "cols": 2,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 60,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "ringlight-t1",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        768,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        334,
+        185,
+        571,
+        916
+      ],
+      "padded_crop_bbox": [
+        326,
+        177,
+        579,
+        924
+      ],
+      "edge_touch": false,
+      "output_size": [
+        253,
+        747
+      ],
+      "status": "accepted",
+      "image": "extract/packs/ringlight-t1/prop.png"
+    },
+    {
+      "index": 1,
+      "label": "ringlight-t2",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        768,
+        0,
+        1536,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        125,
+        119,
+        440,
+        917
+      ],
+      "padded_crop_bbox": [
+        117,
+        111,
+        448,
+        925
+      ],
+      "edge_touch": false,
+      "output_size": [
+        331,
+        814
+      ],
+      "status": "accepted",
+      "image": "extract/packs/ringlight-t2/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

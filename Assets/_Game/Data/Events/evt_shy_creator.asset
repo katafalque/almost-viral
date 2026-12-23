@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c91e09d797b244210b4901d899c64d69, type: 3}
+  m_Name: evt_shy_creator
+  m_EditorClassIdentifier: Game.Data::Game.Data.EventSO
+  _id: evt_shy_creator
+  _kind: 0
+  _weight: 1
+  _triggers: 3
+  _minFollowers: 300
+  _maxFollowers: 0
+  _fromName: quiet_quokka
+  _bodyText: hi. i started posting because of you. i have 9 followers and one is
+    my mum. any advice?
+  _avatarTint: {r: 0.639, g: 0.447, b: 0.302, a: 1}
+  _avatarIcon: {fileID: 0}
+  _choices:
+  - _label: Shout them out
+    _resultText: You lost 5 snobs. You gained a friend for life.
+    _followersDelta: -5
+    _energyDelta: 0
+    _nextPostReachBonusPercent: 20
+  - _label: Send a long DM of tips
+    _resultText: They pinned your advice. Their mum says thanks.
+    _followersDelta: 12
+    _energyDelta: -8
+    _nextPostReachBonusPercent: 0
+  - _label: Quietly follow them
+    _resultText: They noticed follower #10. They screamed (happily).
+    _followersDelta: 2
+    _energyDelta: 0
+    _nextPostReachBonusPercent: 0
+  _skipChoiceIndex: -1

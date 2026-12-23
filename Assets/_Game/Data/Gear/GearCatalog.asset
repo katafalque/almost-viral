@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91850976784754d63a3dc3484119698e, type: 3}
+  m_Name: GearCatalog
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearCatalogSO
+  _lines:
+  - {fileID: 11400000, guid: 0029d773e4e004b3e950a2067a3108c3, type: 2}
+  - {fileID: 11400000, guid: 95a8a2c07ea144289b84723b3202a8ae, type: 2}
+  - {fileID: 11400000, guid: 5140677551c9440edbed9090e8dd4a53, type: 2}
+  - {fileID: 11400000, guid: 3e6ac39602bb24168b119cd4bae89dca, type: 2}

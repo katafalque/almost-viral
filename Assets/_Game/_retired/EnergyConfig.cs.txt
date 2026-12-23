@@ -1,0 +1,28 @@
+namespace Game.Core
+{
+    /// <summary>
+    /// Pure mirror of EnergyConfigSO. See SPEC-energy.md §2.1. Energy is opt-in
+    /// (SimulationFacade constructed with a null EnergyConfig spends/blocks nothing) —
+    /// mirrors EconomyConfig/TrendConfig's own optional-config pattern.
+    /// </summary>
+    public sealed class EnergyConfig
+    {
+        public int MaxEnergy;
+        public int CostPerPost;
+        public int RegenPerTick;
+        public int SleepMaxTicks;
+        public double SleepClockSpeed;
+
+        public static EnergyConfig Default()
+        {
+            return new EnergyConfig
+            {
+                MaxEnergy = 100,
+                CostPerPost = 25,
+                RegenPerTick = 1,
+                SleepMaxTicks = 64,
+                SleepClockSpeed = 2.0,
+            };
+        }
+    }
+}

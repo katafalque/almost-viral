@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db42440a71726455ea0675c706cb687b, type: 3}
+  m_Name: ringlight_t2
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearSO
+  _id: ringlight_t2
+  _lineId: ringlight
+  _tier: 2
+  _displayName: Studio Softbox Ring
+  _description: Even, reliable light on every shot.
+  _cost: 480
+  _axis: 1
+  _baselineBonus: 0.8
+  _varianceDelta: -1.3
+  _bonusPoints: 1
+  _capBonusCreativity: 0
+  _capBonusVisuals: 1
+  _capBonusProduction: 0
+  _capBonusEngagement: 0
+  _baselineCreativity: 0
+  _baselineVisuals: 1.1
+  _baselineProduction: 0
+  _baselineEngagement: 0
+  _stageTickReduction: 0
+  _shopIcon: {fileID: 21300000, guid: 70f818ade364b42459c83416a40f3803, type: 3}
+  _roomPropSpriteId: prop_ringlight_t2
+  _roomPropSprite: {fileID: 21300000, guid: 92529383b75d846acb384eceecf4b62f, type: 3}
+  _roomPropAnchorRoomPx: {x: 124, y: 238}

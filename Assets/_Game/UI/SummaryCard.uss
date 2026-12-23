@@ -1,0 +1,64 @@
+/* SPEC-economy-time.md §5.5: "Welcome back" card (sleep no longer produces a summary). Reuses the
+   title-dialog centered-card shell (TitleScreen.uss .title-dialog) — scrim +
+   .sheet, translate -50% vertical centering. Slide-up entrance is applied
+   per-frame in SummaryCardView (Easing.EaseOutCubic on translateY), the
+   project's substitute for DOTween-driven sheet motion (juice-game-feel
+   divergence, spec §13) — ShopMotion has no sheet-curve helper to reuse, so
+   this is a small new easing call on the same Easing util everything else uses.
+*/
+
+.summary-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+}
+
+.summary-card {
+    position: absolute;
+    left: 100px;
+    right: 100px;
+    top: 50%;
+    translate: 0 -50%;
+    bottom: auto;
+    padding: 100px;
+    align-items: center;
+}
+
+.summary-card__title {
+    font-size: var(--font-title);
+    color: var(--color-text-primary);
+    -unity-font-style: bold;
+    margin-bottom: var(--space-8);
+}
+
+.summary-card__subtitle {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    white-space: normal;
+    -unity-text-align: middle-center;
+    margin-bottom: var(--space-20);
+}
+
+.summary-card__rows {
+    align-items: flex-start;
+    margin-bottom: var(--space-24);
+}
+
+.summary-card__row {
+    flex-direction: row;
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-8);
+}
+
+.summary-card__btn {
+    width: 420px;
+}
+
+.summary-card__btn > .btn {
+    width: 100%;
+}

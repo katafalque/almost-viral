@@ -1,0 +1,5 @@
+Use the image generation tool. Draw: THREE tiny pixel-art topic icons in one row, evenly and generously spaced on the transparent canvas, all three at the SAME chunky pixel density, dark warm brown #5C412D outlines, cozy warm palette fills:
+(1) GAMING: a compact game controller / gamepad, sage green #959785 body with mustard #E8A33D buttons.
+(2) COOKING: a frying pan seen at a slight angle with a fried egg in it, dark pan, terracotta #C67F60 handle, cream egg white with mustard yolk.
+(3) FITNESS: a dumbbell, dark plates with a wood-tone #A3724D bar.
+No text anywhere.

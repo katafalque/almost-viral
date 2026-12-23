@@ -1,0 +1,163 @@
+{
+  "input": "extract/plaques_2x2-alpha.png",
+  "rows": 2,
+  "cols": 2,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 60,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "plaque-1k",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        104,
+        116,
+        438,
+        459
+      ],
+      "padded_crop_bbox": [
+        96,
+        108,
+        446,
+        467
+      ],
+      "edge_touch": false,
+      "output_size": [
+        350,
+        359
+      ],
+      "status": "accepted",
+      "image": "extract/packs/plaque-1k/prop.png"
+    },
+    {
+      "index": 1,
+      "label": "plaque-10k",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        66,
+        116,
+        400,
+        459
+      ],
+      "padded_crop_bbox": [
+        58,
+        108,
+        408,
+        467
+      ],
+      "edge_touch": false,
+      "output_size": [
+        350,
+        359
+      ],
+      "status": "accepted",
+      "image": "extract/packs/plaque-10k/prop.png"
+    },
+    {
+      "index": 2,
+      "label": "plaque-100k",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        104,
+        46,
+        438,
+        389
+      ],
+      "padded_crop_bbox": [
+        96,
+        38,
+        446,
+        397
+      ],
+      "edge_touch": false,
+      "output_size": [
+        350,
+        359
+      ],
+      "status": "accepted",
+      "image": "extract/packs/plaque-100k/prop.png"
+    },
+    {
+      "index": 3,
+      "label": "plaque-1m",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        66,
+        46,
+        400,
+        389
+      ],
+      "padded_crop_bbox": [
+        58,
+        38,
+        408,
+        397
+      ],
+      "edge_touch": false,
+      "output_size": [
+        350,
+        359
+      ],
+      "status": "accepted",
+      "image": "extract/packs/plaque-1m/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

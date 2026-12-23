@@ -1,0 +1,9 @@
+Use the image generation tool. One reference image is attached: the pixel-art character master — match its clean modern stylized pixel-art rendering style (deliberate pixel clusters, hard edges, hue-shifted shading) but NOT its subject.
+
+TASK: A tiny-sprite sheet of THREE classic sleeping "Z" glyphs for a cozy pixel-art game, arranged in a single horizontal row on one canvas, clearly separated with generous empty space between them: a SMALL letter Z, a MEDIUM letter Z, and a LARGE letter Z (left to right, clearly increasing in size — the large one about twice the height of the small one). Each is a simple blocky pixel-art capital letter "Z": soft pale blue-lavender fill with a subtle lighter highlight along the top stroke, and a 1-pixel darker muted blue-purple outline all the way around. Flat, readable, iconic — like the rising Zzz above a sleeping cartoon character. The letters may tilt very slightly, playfully.
+
+STYLE: clean stylized pixel art, hard edges, no anti-aliasing halo, no glow, no gradients, no drop shadows. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic. Nothing else on the canvas: no character, no bubble, no other text, no sparkles, no moon, no stars — just the three Z letters, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show exactly three separated Z letters — do NOT draw, paint, patch, or composite anything over the generated image afterward.
+
+Save the result to zzz_raw.png in the working directory.

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed86d3ec836c74455a69e450a52494bc, type: 3}
+  m_Name: Budget_Premium
+  m_EditorClassIdentifier: Game.Data::Game.Data.BudgetTierSO
+  _id: budget_premium
+  _displayName: budget_premium
+  _index: 2
+  _cost: 80
+  _bonusPoints: 3
+  _visualsBaselineBonus: 0.9
+  _productionBaselineBonus: 0.9
+  _outcomePermille: 960000005e010000f4010000
+  _outcomeReachPercent: 7800000028000000f6ffffff
+  _outcomeIds:
+  - premium_blessed
+  - premium_solid
+  - premium_overcooked

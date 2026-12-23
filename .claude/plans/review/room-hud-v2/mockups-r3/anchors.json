@@ -1,0 +1,183 @@
+{
+ "bed_slot": {
+  "pos": [
+   118,
+   435
+  ],
+  "prop": "spr_prop_bed",
+  "cam": "bed"
+ },
+ "shelf_slot": {
+  "pos": [
+   262,
+   442
+  ],
+  "prop": "spr_prop_shelf",
+  "cam": "mid"
+ },
+ "phone_slot": {
+  "pos": [
+   332,
+   468
+  ],
+  "prop": "spr_prop_phone_t1(desk)/t2(floor)",
+  "cam": "mid"
+ },
+ "light_slot": {
+  "pos": [
+   390,
+   470
+  ],
+  "prop": "spr_prop_ringlight_t1/t2",
+  "cam": "mid+desk"
+ },
+ "rug_slot": {
+  "pos": [
+   370,
+   488
+  ],
+  "prop": "spr_prop_rug",
+  "cam": "mid",
+  "note": "flat; floor gear stands on it"
+ },
+ "chair_slot": {
+  "pos": [
+   470,
+   440
+  ],
+  "prop": "spr_prop_chair",
+  "cam": "desk",
+  "note": "draw before character"
+ },
+ "char_desk": {
+  "pos": [
+   470,
+   450
+  ],
+  "prop": "spr_char_sitting_01 (byte-identical game file)",
+  "note": "canvas offset [368, 253]"
+ },
+ "desk_slot": {
+  "pos": [
+   486,
+   470
+  ],
+  "prop": "spr_prop_desk",
+  "cam": "desk",
+  "note": "draw after character"
+ },
+ "pc_slot": {
+  "pos": [
+   483,
+   377
+  ],
+  "prop": "spr_prop_pc_t0/t1/t2",
+  "cam": "desk",
+  "note": "on desk, after desk"
+ },
+ "mic_slot": {
+  "pos": [
+   540,
+   377
+  ],
+  "prop": "spr_prop_mic_t1/t2",
+  "cam": "desk",
+  "note": "on desk, after desk"
+ },
+ "plant_slot": {
+  "pos": [
+   586,
+   452
+  ],
+  "prop": "spr_prop_plant",
+  "cam": "desk"
+ },
+ "decor_1": {
+  "pos": [
+   440,
+   170
+  ],
+  "prop": "spr_decor_plaque_1k",
+  "cam": "desk"
+ },
+ "decor_2": {
+  "pos": [
+   472,
+   170
+  ],
+  "prop": "spr_decor_plaque_10k",
+  "cam": "desk"
+ },
+ "decor_3": {
+  "pos": [
+   504,
+   170
+  ],
+  "prop": "spr_decor_plaque_100k",
+  "cam": "desk"
+ },
+ "decor_4": {
+  "pos": [
+   536,
+   170
+  ],
+  "prop": "spr_decor_plaque_1m",
+  "cam": "desk"
+ },
+ "decor_5": {
+  "pos": [
+   24,
+   212
+  ],
+  "prop": "spr_decor_frame_1",
+  "cam": "bed"
+ },
+ "decor_6": {
+  "pos": [
+   204,
+   208
+  ],
+  "prop": "spr_decor_frame_2",
+  "cam": "bed"
+ },
+ "decor_7": {
+  "pos": [
+   340,
+   200
+  ],
+  "prop": "spr_decor_frame_3",
+  "cam": "mid"
+ },
+ "garland_rail": {
+  "pos": [
+   0,
+   65
+  ],
+  "prop": "spr_decor_garland x5 tiled at x=80,240,400,560,645",
+  "cam": "all"
+ },
+ "_meta": {
+  "space": "645x560 native px (2.5 viewports); camera viewport 258 wide, x in [0,387]; device = 5x nearest -> 1290x2796",
+  "cameras_native_x": {
+   "bed": 15,
+   "mid": 180,
+   "desk": 360
+  },
+  "anchor": "x = prop base center, y = prop bottom edge (center-bottom)",
+  "shell": "shell_final.png 645x560; wall-floor seam y=366 (floor proper y=384), picture rail y=44..56, window glass x~62..190 y~104..288 (no slot in front of glass)",
+  "front_reserve": "y 475..560 (85px) sparse for nav/[+] UI across full width; only the flat rug dips 13px in",
+  "paint_order": "shell -> garland tiles -> frames/plaques -> bed -> shelf -> chair -> CHARACTER -> plant -> rug -> phone_tripod -> ringlight -> desk -> desk gear (pc, mic) always after desk",
+  "char_hash_sha256": "7efefe0b5368e3e40d68f3ae4749593bc1cd19de78c21a2d2fde04dfe1c3603b",
+  "unplaced_spares": [
+   "spr_prop_pc_t0",
+   "spr_prop_pc_t1",
+   "spr_prop_mic_t1",
+   "spr_prop_ringlight_t1",
+   "spr_prop_phone_t1",
+   "spr_decor_frame_4",
+   "spr_decor_mug",
+   "spr_decor_books",
+   "spr_decor_succulent"
+  ]
+ }
+}

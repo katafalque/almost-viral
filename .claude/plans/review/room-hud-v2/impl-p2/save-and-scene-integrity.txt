@@ -1,0 +1,11 @@
+Save file byte-copy discipline (hard rule):
+  before Play: 3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62  /Users/alperen/Library/Application Support/Katafalk/Almost Viral/savegame.json
+  after Play (pre-restore): 46be2130c9e3bc00a03be5d983abd9f5f8bc855e66a89aa6a56ec50c4fd17e29 (Play session mutated it as expected)
+  after restore: 3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62  /Users/alperen/Library/Application Support/Katafalk/Almost Viral/savegame.json
+  => restored byte-identical to the pre-Play copy.
+
+Scene integrity (Game.unity):
+  after _roomLayout wiring save: f5b7b05ffe7fee26a817b6796d645d986947bf688a02b6b7a906a73b1069b218
+  after full Play/evidence pass: f5b7b05ffe7fee26a817b6796d645d986947bf688a02b6b7a906a73b1069b218
+  => scene left undirtied apart from the wiring; YAML ref verified:
+171:  _roomLayout: {fileID: 11400000, guid: f7555e06a11ee41f48c0bc87f046d009, type: 2}

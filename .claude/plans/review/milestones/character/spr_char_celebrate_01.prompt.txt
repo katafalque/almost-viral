@@ -1,0 +1,11 @@
+Use the image generation tool to EDIT the provided character sprite. Two reference images are attached: the front-facing pixel-art character master (identity and style authority: master.png) and idle frame 1 (the edit target — match its pixel density, palette, rendering style, scale and position exactly: idle_01_1024.png).
+
+TASK: Frame 1 of a 3-frame "celebration cheer" animation. Same character, same front / slight three-quarter view, same standing spot, feet planted exactly as in the idle frame, same baseline. Change ONLY this: both arms are swinging UP and outward — raised to shoulder/chin height, elbows bent, hands open in loose excited fists, mid-rise (this is the wind-up of a cheer, arms NOT fully up yet); her face lights up with an excited open-mouth smile, eyebrows raised, eyes wide and bright with highlights — pure delight building. Knees very slightly bent in anticipation of a small hop. The canvas tote stays hanging on her left shoulder (viewer's right side), unchanged.
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun with gold scrunchie, wispy bangs, round gold-frame glasses (same frame weight as the references), gold earring, oversized cream cable-knit sweater half-tucked, cuffed light-blue mom jeans, mustard low-top sneakers, canvas tote bag with mustard stripe on her left shoulder (viewer's right), warm-taupe elliptical contact shadow under the feet. Same palette, same pixel density, same proportions and standing height as the idle frame.
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No furniture, no effects, no confetti, no sparkles — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show the raised arms and the new expression — do NOT draw, paint, patch, or composite anything over the generated image afterward. Character stays centered at the same position and scale as the idle frame; feet on the same baseline; in-place, no travel, no mirroring — the bun lean, bangs part and tote side must match the references exactly.
+
+Save the result to celebrate_01_raw.png in the working directory.

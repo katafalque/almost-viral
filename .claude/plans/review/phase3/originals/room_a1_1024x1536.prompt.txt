@@ -1,0 +1,27 @@
+Use the image generation tool to create a NEW image, portrait size 1024x1536. Do not draw, edit, or composite anything yourself with other tools; the image_gen output itself must already satisfy everything below. Save the result to room_a1.png in the current workspace directory.
+
+Attach these two local files as reference images for RENDERING STYLE AND PIXEL DENSITY ONLY (do NOT include the character or any figure in the output):
+- /Users/alperen/Documents/Katafalk/Influence/.claude/art-bible/refs/pixel_style_master.png
+- /Users/alperen/Documents/Katafalk/Influence/.claude/art-bible/refs/pixel_char_master.png
+
+SUBJECT: a completely EMPTY cozy bedroom interior background for a 2D game — straight-on orthographic front view, like a side-scroller stage backdrop: one flat back wall facing the camera, floor shown as a simple flat horizontal band at the bottom. No perspective vanishing lines, no side walls, no ceiling.
+
+STYLE: modern cozy pixel art, exactly matching the rendering style of the attached reference sprites: crisp readable pixel clusters, flat shading in 2-3 hue-shifted tones per material (shadows lean cool, highlights lean warm), deliberate minimal interior anti-aliasing, clean deliberate palette of roughly 20-28 colors, no pure black, no pure white, no gradients, no painterly or vector-smooth rendering, no photorealism, no 3D render look.
+
+LAYOUT (proportions matter — the room hosts a standing character about one third of the image height):
+- Wall occupies the top 62% of the image; floor band occupies the bottom 38%.
+- The floor line where wall meets floor is a clean horizontal edge at 62% of image height, with a slim wooden skirting board along it.
+- One window on the wall, horizontally a little left of center: simple wooden frame, four panes, soft muted daylight sky visible (pale desaturated blue, maybe one tiny soft cloud). Window top edge at about 18% of image height, window sill at about 44% of image height. Two simple straight curtain panels in muted dusty terracotta hanging at the window sides.
+- Everything except the continuous wall and floor colors must sit within the central 65% of the image width (the sides will be cropped off); wall and floor tones themselves span the full width edge to edge.
+- Large calm empty wall areas left and right of the window, and a calm empty floor — furniture and props are separate sprites added later.
+
+PALETTE (deliberately one step more muted and darker than the character reference, so a cream sweater and light denim pop against it):
+- Wall: muted sage gray-green, base around #9AA08C, with a slightly darker cool-shifted lower tone around #878E7C and a restrained lighter tone around #A9AE9B for subtle flat tonal variation. NO cream, NO off-white, NO beige walls.
+- Skirting board: muted warm wood around #8A6F55.
+- Floor: warm mid-tone wooden planks, horizontal planks with subtle 2-tone variation around #A67C52 and #96703F, thin darker seam lines #7A5A38. Clearly darker than light denim.
+- Window frame: wood around #8A6F55; sky in panes: desaturated pale blue around #A8BFC6.
+- Curtains: dusty terracotta around #B07A5E with a darker fold tone #97654C.
+
+LIGHTING: soft even ambient light only. NO directional sun shaft, NO light pools, NO shadows baked on the floor or wall, no vignette.
+
+STRICTLY EXCLUDE: any person or character, furniture, bed, desk, chair, shelf, plants, rug, lamp, ring light, posters, picture frames, text, logos, UI. The room is empty.

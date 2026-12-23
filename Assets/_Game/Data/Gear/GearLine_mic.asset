@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd5256a46df1a4e5f8ed97acb317b340, type: 3}
+  m_Name: GearLine_mic
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearLineSO
+  _id: mic
+  _displayName: Mic
+  _roomSlotId: slot_desk_mic
+  _stockPropSpriteId:
+  _stockPropSprite: {fileID: 0}
+  _stockPropAnchorRoomPx: {x: 0, y: 0}
+  _roomPaintOrder: 21
+  _tiers:
+  - {fileID: 11400000, guid: 35b9964f5c8554a49bcc21adff02c46b, type: 2}
+  - {fileID: 11400000, guid: 75be9a352fb75494a877ceee28cc8fa8, type: 2}

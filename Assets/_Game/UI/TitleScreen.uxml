@@ -1,0 +1,63 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="TitleScreen.uss" />
+    <ui:VisualElement name="title-root" class="screen title-screen">
+        <ui:VisualElement name="title-keyart" class="title-keyart" picking-mode="Ignore">
+            <ui:VisualElement name="title-fx-layer" class="title-fx-layer" picking-mode="Ignore" />
+            <ui:VisualElement name="title-wordmark" class="title-wordmark" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="title-footer" class="title-footer">
+            <ui:Button name="continue-button" class="btn-hit title-btn-hit">
+                <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                    <ui:Label text="Continue" class="btn__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="new-game-button" class="btn-hit title-btn-hit">
+                <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                    <ui:Label text="New Game" class="btn__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="settings-button" class="btn-hit title-btn-hit--small">
+                <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                    <ui:Label text="Settings" class="btn__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="confirm-overlay" class="title-overlay">
+            <ui:VisualElement name="confirm-scrim" class="scrim" />
+            <ui:VisualElement name="confirm-panel" class="sheet title-dialog">
+                <ui:Label text="Start a new game?" class="title-dialog__title" />
+                <ui:Label text="This erases your current save — every follower, post, and unlock. This cannot be undone." class="title-dialog__body" />
+                <ui:VisualElement name="confirm-row" class="title-dialog__row">
+                    <ui:Button name="confirm-cancel" class="btn-hit title-dialog__btn">
+                        <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                            <ui:Label text="Cancel" class="btn__label" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                    <ui:Button name="confirm-accept" class="btn-hit title-dialog__btn">
+                        <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                            <ui:Label text="Erase &amp; Start" class="btn__label" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="settings-overlay" class="title-overlay">
+            <ui:VisualElement name="settings-scrim" class="scrim" />
+            <ui:VisualElement name="settings-panel" class="sheet title-dialog">
+                <ui:Label text="SETTINGS" class="section-label" />
+                <ui:Button name="sound-button" class="btn-hit title-dialog__btn">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label name="sound-label" text="Sound: On" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+                <ui:Label name="version-label" text="v0.1" class="title-version" />
+                <ui:Button name="settings-close" class="btn-hit title-dialog__btn">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label text="Close" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

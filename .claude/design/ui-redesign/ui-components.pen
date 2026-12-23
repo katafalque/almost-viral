@@ -1,0 +1,1471 @@
+{
+  "version": "2.17",
+  "children": [
+    {
+      "type": "frame",
+      "id": "K48co",
+      "x": 0,
+      "y": 0,
+      "name": "Influencer Tycoon — UI Spec Sheet",
+      "clip": true,
+      "width": 900,
+      "height": 993,
+      "fill": "$bg",
+      "layout": "vertical",
+      "gap": 40,
+      "padding": 40,
+      "children": [
+        {
+          "type": "frame",
+          "id": "gzlkc",
+          "name": "Section 1 — Top Bar",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 22,
+          "children": [
+            {
+              "type": "text",
+              "id": "JnbiV",
+              "name": "Section Header",
+              "fill": "$text-secondary",
+              "content": "TOP BAR",
+              "fontFamily": "$font",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "TKe6j",
+              "name": "Item — Top Bar",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "l6Qqt",
+                  "name": "Top Bar",
+                  "width": 430,
+                  "height": 44,
+                  "fill": "$surface",
+                  "stroke": "$hairline",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wnfmt",
+                      "name": "Identity",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QMRwj",
+                          "name": "Avatar",
+                          "width": 32,
+                          "height": 32,
+                          "fill": "$avatar",
+                          "cornerRadius": 16,
+                          "stroke": "$hairline",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "JZ4Po",
+                              "name": "Profile Glyph",
+                              "geometry": "M12 11.2a3.6 3.6 0 1 0 0-7.2 3.6 3.6 0 1 0 0 7.2m-7 8.8c0-3.8 3.1-6 7-6 3.9 0 7 2.2 7 6",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 18,
+                              "height": 18,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "D5g9rK",
+                          "name": "Handle",
+                          "fill": "$text-primary",
+                          "content": "@creator",
+                          "fontFamily": "$font",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ntWma",
+                      "name": "Follower Stat",
+                      "layout": "vertical",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y0hqj",
+                          "name": "Count",
+                          "fill": "$text-primary",
+                          "content": "1,248",
+                          "fontFamily": "$font",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QwbGE",
+                          "name": "Unit",
+                          "fill": "$text-secondary",
+                          "content": "followers",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "FX0m4",
+                  "name": "Caption",
+                  "fill": "$text-secondary",
+                  "content": "Top bar — 44pt content row (sits below status-bar safe area)",
+                  "fontFamily": "$font",
+                  "fontSize": 11,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dzKU6",
+          "name": "Section 2 — Buttons",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 22,
+          "children": [
+            {
+              "type": "text",
+              "id": "gE79x",
+              "name": "Section Header",
+              "fill": "$text-secondary",
+              "content": "BUTTONS",
+              "fontFamily": "$font",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "EgdGw",
+              "name": "Button Rows",
+              "layout": "vertical",
+              "gap": 34,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bPFF7",
+                  "name": "Row A — Primary",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FZy7r",
+                      "name": "Item — Primary Default",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "FWCI0",
+                          "name": "Primary Default",
+                          "height": 56,
+                          "fill": "$accent",
+                          "cornerRadius": 28,
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#2B27232E",
+                            "offset": {
+                              "x": 0,
+                              "y": 4
+                            },
+                            "blur": 16
+                          },
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "CdgIp",
+                              "name": "Plus Icon",
+                              "geometry": "M12 5v14m-7-7h14",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "#FFFFFF",
+                              "strokeWidth": 2.5,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            },
+                            {
+                              "type": "text",
+                              "id": "q4MBb",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Create Content",
+                              "fontFamily": "$font",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "B1g4n1",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "content": "primary / default",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j3QPB",
+                      "name": "Item — Primary Pressed",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "R5lUH",
+                          "name": "Primary Pressed",
+                          "height": 56,
+                          "fill": "$accent-pressed",
+                          "cornerRadius": 28,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "nxBH4",
+                              "name": "Plus Icon",
+                              "geometry": "M12 5v14m-7-7h14",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "#FFFFFF",
+                              "strokeWidth": 2.5,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yC92B",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Create Content",
+                              "fontFamily": "$font",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "E2YNO",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "content": "primary / pressed",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R5VJCA",
+                      "name": "Item — Primary Disabled",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nHRJw",
+                          "name": "Primary Disabled",
+                          "height": 56,
+                          "fill": "$accent-disabled",
+                          "cornerRadius": 28,
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "d36v5",
+                              "name": "Plus Icon",
+                              "geometry": "M12 5v14m-7-7h14",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 20,
+                              "height": 20,
+                              "stroke": "#FFFFFF",
+                              "strokeWidth": 2.5,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nGXvK",
+                              "name": "Label",
+                              "fill": "#FFFFFF",
+                              "content": "Create Content",
+                              "fontFamily": "$font",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "ullyE",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "content": "primary / disabled",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "N0oeK",
+                  "name": "Row B — Secondary",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zyCm9",
+                      "name": "Item — Secondary Default",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xaCO2",
+                          "name": "Secondary Default",
+                          "height": 56,
+                          "fill": "$surface",
+                          "cornerRadius": 28,
+                          "stroke": "$hairline",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cL3cR",
+                              "name": "Label",
+                              "fill": "$text-primary",
+                              "content": "Skip",
+                              "fontFamily": "$font",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "bo3iw",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "content": "secondary / default",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "is7rx",
+                      "name": "Item — Secondary Pressed",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xn0r9",
+                          "name": "Secondary Pressed",
+                          "height": 56,
+                          "fill": "$thumbnail",
+                          "cornerRadius": 28,
+                          "stroke": "$hairline",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sT46S",
+                              "name": "Label",
+                              "fill": "$text-primary",
+                              "content": "Skip",
+                              "fontFamily": "$font",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "s7bMQQ",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "content": "secondary / pressed",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZCnks",
+                      "name": "Item — Secondary Disabled",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "I5dwK",
+                          "name": "Secondary Disabled",
+                          "height": 56,
+                          "fill": "$surface",
+                          "cornerRadius": 28,
+                          "stroke": "$hairline",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "gap": 8,
+                          "padding": [
+                            0,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PHYGl",
+                              "name": "Label",
+                              "fill": "$text-muted",
+                              "content": "Skip",
+                              "fontFamily": "$font",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "itDXX",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "content": "secondary / disabled",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "V8xDiC",
+          "name": "Section 3 — Post Card",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 22,
+          "children": [
+            {
+              "type": "text",
+              "id": "XFqcS",
+              "name": "Section Header",
+              "fill": "$text-secondary",
+              "content": "POST CARD",
+              "fontFamily": "$font",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "tbfjT",
+              "name": "Post Cards",
+              "layout": "vertical",
+              "gap": 30,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VytLd",
+                  "name": "Item — Post Card — Feed",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "nRaXC",
+                      "name": "Post Card — Feed",
+                      "width": 430,
+                      "fill": "$surface",
+                      "cornerRadius": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "l66sCz",
+                          "name": "Row",
+                          "width": "fill_container",
+                          "height": 80,
+                          "gap": 14,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Y2tpq",
+                              "name": "Thumbnail",
+                              "width": 56,
+                              "height": 56,
+                              "fill": "$thumbnail",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "path",
+                                  "id": "w5wi2C",
+                                  "name": "Thumb Icon",
+                                  "geometry": "M2.5 8h19m-16.5 0v7a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-7m-7 0v-1.2m-1.2-1.2a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0m-7.2 2.4v2.6m16.8-2.6v2.6",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ],
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "$text-secondary",
+                                  "strokeWidth": 2,
+                                  "strokeLinejoin": "round",
+                                  "strokeLinecap": "round"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FSukD",
+                              "name": "Meta",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Dx4bB",
+                                  "name": "Title",
+                                  "fill": "$text-primary",
+                                  "content": "Midnight Ramen Hack",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DybjR",
+                                  "name": "Subtitle",
+                                  "fill": "$text-secondary",
+                                  "content": "Cooking · 2h ago",
+                                  "fontFamily": "$font",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "h3bpAx",
+                              "name": "Stats",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "FL3fG",
+                                  "name": "Likes",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "path",
+                                      "id": "N0smZR",
+                                      "name": "Heart Outline",
+                                      "geometry": "M12 20.7c0 0-8.8-5.8-8.8-12.1 0-3.1 2.4-5.4 5.4-5.4 1.8 0 2.9 0.9 3.4 1.7 0.5-0.8 1.6-1.7 3.4-1.7 3 0 5.4 2.3 5.4 5.4 0 6.3-8.8 12.1-8.8 12.1z",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ],
+                                      "width": 16,
+                                      "height": 16,
+                                      "stroke": "$text-secondary",
+                                      "strokeWidth": 2,
+                                      "strokeLinejoin": "round",
+                                      "strokeLinecap": "round"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "WjgeU",
+                                      "name": "Like Count",
+                                      "fill": "$text-primary",
+                                      "content": "1.2K",
+                                      "fontFamily": "$font",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ByaDo",
+                                  "name": "Gain",
+                                  "fill": "$text-secondary",
+                                  "content": "+86 followers",
+                                  "fontFamily": "$font",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "A0RbT",
+                      "name": "Caption",
+                      "fill": "$text-secondary",
+                      "content": "post card / feed (past post)",
+                      "fontFamily": "$font",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UWpsw",
+                  "name": "Item — Post Card — Live",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "K3D4q6",
+                      "name": "Post Card — Live",
+                      "width": 430,
+                      "fill": "$surface",
+                      "cornerRadius": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "cYwqL",
+                          "name": "Row",
+                          "width": "fill_container",
+                          "height": 80,
+                          "gap": 14,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "UtKL3",
+                              "name": "Thumbnail",
+                              "width": 56,
+                              "height": 56,
+                              "fill": "$thumbnail",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "path",
+                                  "id": "yGoSM",
+                                  "name": "Thumb Icon",
+                                  "geometry": "M7 7h10a5 5 0 0 1 0 10h-10a5 5 0 0 1 0-10z m-2 5h4m-2-2v4m8-3.5a1 1 0 1 0 2 0 1 1 0 1 0-2 0m2.5 3a1 1 0 1 0 2 0 1 1 0 1 0-2 0",
+                                  "viewBox": [
+                                    0,
+                                    0,
+                                    24,
+                                    24
+                                  ],
+                                  "width": 24,
+                                  "height": 24,
+                                  "stroke": "$text-secondary",
+                                  "strokeWidth": 2,
+                                  "strokeLinejoin": "round",
+                                  "strokeLinecap": "round"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "F2LttF",
+                              "name": "Meta",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "f8qBy",
+                                  "name": "Title",
+                                  "fill": "$text-primary",
+                                  "content": "Speedrun Fails #3",
+                                  "fontFamily": "$font",
+                                  "fontSize": 15,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "nxqWV",
+                                  "name": "Live Status",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "yvVIA",
+                                      "name": "Live Badge",
+                                      "width": 34,
+                                      "height": 18,
+                                      "fill": "$accent",
+                                      "cornerRadius": 9,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "LE2hY",
+                                          "name": "Badge Label",
+                                          "fill": "#FFFFFF",
+                                          "content": "LIVE",
+                                          "fontFamily": "$font",
+                                          "fontSize": 10,
+                                          "fontWeight": "700",
+                                          "letterSpacing": 0.5
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "cJfn3",
+                                      "name": "Progress Track",
+                                      "width": 96,
+                                      "height": 4,
+                                      "fill": "$hairline",
+                                      "cornerRadius": 2,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "IZchb",
+                                          "name": "Progress Fill",
+                                          "width": 58,
+                                          "height": "fill_container",
+                                          "fill": "$accent",
+                                          "cornerRadius": 2
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "JAsWy",
+                              "name": "Stats",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "alignItems": "end",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "bKnTi",
+                                  "name": "Likes",
+                                  "gap": 5,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "path",
+                                      "id": "CbcTh",
+                                      "name": "Heart Filled",
+                                      "geometry": "M12 20.7c0 0-8.8-5.8-8.8-12.1 0-3.1 2.4-5.4 5.4-5.4 1.8 0 2.9 0.9 3.4 1.7 0.5-0.8 1.6-1.7 3.4-1.7 3 0 5.4 2.3 5.4 5.4 0 6.3-8.8 12.1-8.8 12.1z",
+                                      "viewBox": [
+                                        0,
+                                        0,
+                                        24,
+                                        24
+                                      ],
+                                      "fill": "$accent",
+                                      "width": 16,
+                                      "height": 16
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "UeGGY",
+                                      "name": "Like Count",
+                                      "fill": "$accent",
+                                      "content": "842",
+                                      "fontFamily": "$font",
+                                      "fontSize": 13,
+                                      "fontWeight": "600"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "dZ4aA",
+                                  "name": "Gain",
+                                  "fill": "$accent",
+                                  "content": "+34 followers",
+                                  "fontFamily": "$font",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "g5IXL",
+                      "name": "Caption",
+                      "fill": "$text-secondary",
+                      "content": "post card / live (publishing now)",
+                      "fontFamily": "$font",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VnP9X",
+          "name": "Section 4 — Icons",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 22,
+          "children": [
+            {
+              "type": "text",
+              "id": "VUTyQ",
+              "name": "Section Header",
+              "fill": "$text-secondary",
+              "content": "ICONS — 24 GRID, 2PX STROKE",
+              "fontFamily": "$font",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "J6669",
+              "name": "Icon Grid",
+              "layout": "vertical",
+              "gap": 38,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Pvo9E",
+                  "name": "Icon Row 1",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "INngb",
+                      "name": "Icon Cell — heart / outline",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "PiuTp",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "N3osZy",
+                              "name": "Glyph",
+                              "geometry": "M12 20.7c0 0-8.8-5.8-8.8-12.1 0-3.1 2.4-5.4 5.4-5.4 1.8 0 2.9 0.9 3.4 1.7 0.5-0.8 1.6-1.7 3.4-1.7 3 0 5.4 2.3 5.4 5.4 0 6.3-8.8 12.1-8.8 12.1z",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "qL2Q8",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "heart / outline",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n5Wpup",
+                      "name": "Icon Cell — heart / filled",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QyFPe",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "yMPO5",
+                              "name": "Glyph",
+                              "geometry": "M12 20.7c0 0-8.8-5.8-8.8-12.1 0-3.1 2.4-5.4 5.4-5.4 1.8 0 2.9 0.9 3.4 1.7 0.5-0.8 1.6-1.7 3.4-1.7 3 0 5.4 2.3 5.4 5.4 0 6.3-8.8 12.1-8.8 12.1z",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "fill": "$accent",
+                              "width": 24,
+                              "height": 24
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "JBuDf",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "heart / filled",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Uv6x1",
+                      "name": "Icon Cell — share",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "xe1I4",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "ipozm",
+                              "name": "Glyph",
+                              "geometry": "M4 20c0-8 5-14 13-15m-4 3l4-3-4.5-2",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "RDfOA",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "share",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jBEsI",
+                      "name": "Icon Cell — plus",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "S7OEKK",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "rWvwG",
+                              "name": "Glyph",
+                              "geometry": "M12 5v14m-7-7h14",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2.5,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "W1zfi0",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "plus",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JEcjw",
+                  "name": "Icon Row 2",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VfClL",
+                      "name": "Icon Cell — profile",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "L3tUdU",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "Y1PeA",
+                              "name": "Glyph",
+                              "geometry": "M12 11.2a3.6 3.6 0 1 0 0-7.2 3.6 3.6 0 1 0 0 7.2m-7 8.8c0-3.8 3.1-6 7-6 3.9 0 7 2.2 7 6",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "dkpcM",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "profile",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CrOTq",
+                      "name": "Icon Cell — topic / gaming",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "J2cmBK",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "hyQ9O",
+                              "name": "Glyph",
+                              "geometry": "M7 7h10a5 5 0 0 1 0 10h-10a5 5 0 0 1 0-10z m-2 5h4m-2-2v4m8-3.5a1 1 0 1 0 2 0 1 1 0 1 0-2 0m2.5 3a1 1 0 1 0 2 0 1 1 0 1 0-2 0",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "q6JxZ",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "topic / gaming",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g3qJi",
+                      "name": "Icon Cell — topic / cooking",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "sDntt",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "UDpsg",
+                              "name": "Glyph",
+                              "geometry": "M2.5 8h19m-16.5 0v7a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-7m-7 0v-1.2m-1.2-1.2a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0m-7.2 2.4v2.6m16.8-2.6v2.6",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "L063o",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "topic / cooking",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YHMEz",
+                      "name": "Icon Cell — topic / fitness",
+                      "width": 130,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vYqP4",
+                          "name": "24 Box",
+                          "width": 24,
+                          "height": 24,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "path",
+                              "id": "rqe1F",
+                              "name": "Glyph",
+                              "geometry": "M8 12h8m-8-5v10m8-10v10m-11.5-7.5v5m15-5v5",
+                              "viewBox": [
+                                0,
+                                0,
+                                24,
+                                24
+                              ],
+                              "width": 24,
+                              "height": 24,
+                              "stroke": "$text-secondary",
+                              "strokeWidth": 2,
+                              "strokeLinejoin": "round",
+                              "strokeLinecap": "round"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "ACGVB",
+                          "name": "Caption",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "topic / fitness",
+                          "textAlign": "center",
+                          "fontFamily": "$font",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg": {
+      "type": "color",
+      "value": "#FAF9F7"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "hairline": {
+      "type": "color",
+      "value": "#ECE8E3"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#2B2723"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#8C8680"
+    },
+    "accent": {
+      "type": "color",
+      "value": "#E8607D"
+    },
+    "accent-pressed": {
+      "type": "color",
+      "value": "#D14E6A"
+    },
+    "accent-disabled": {
+      "type": "color",
+      "value": "#F4CAD4"
+    },
+    "thumbnail": {
+      "type": "color",
+      "value": "#EFECE8"
+    },
+    "avatar": {
+      "type": "color",
+      "value": "#D9CFC6"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#C9C3BC"
+    },
+    "font": {
+      "type": "string",
+      "value": "Inter"
+    }
+  },
+  "fileToken": "1b726bd0-8aab-4426-aef2-1fc4f5ed77a8"
+}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db42440a71726455ea0675c706cb687b, type: 3}
+  m_Name: pc_t1
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearSO
+  _id: pc_t1
+  _lineId: pc
+  _tier: 1
+  _displayName: Budget Editing Laptop
+  _description: Faster edits, sharper ideas.
+  _cost: 210
+  _axis: 0
+  _baselineBonus: 0.7
+  _varianceDelta: 0
+  _bonusPoints: 1
+  _capBonusCreativity: 0
+  _capBonusVisuals: 0
+  _capBonusProduction: 0
+  _capBonusEngagement: 0
+  _baselineCreativity: 0
+  _baselineVisuals: 0
+  _baselineProduction: 0
+  _baselineEngagement: 0
+  _stageTickReduction: 1
+  _shopIcon: {fileID: 21300000, guid: 2a475047927834033b9f8d2e2a5f6ba7, type: 3}
+  _roomPropSpriteId: prop_pc_t1
+  _roomPropSprite: {fileID: 21300000, guid: 1606dacce07d14dc1b86c1e61c12d052, type: 3}
+  _roomPropAnchorRoomPx: {x: 161, y: 359}

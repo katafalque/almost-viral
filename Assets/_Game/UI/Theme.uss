@@ -1,0 +1,752 @@
+/* ============================================================
+   Theme.uss — Influencer Tycoon design-system token sheet.
+   Single source of truth for color / spacing / radius / type.
+
+   PLAN-ui-pixel Phase 2: reskinned from the clay-era flat-color/
+   shadow design onto the approved pixel UI kit
+   (.claude/plans/review/ui-pixel-phase1/kit/, MANIFEST.txt palette).
+   Token NAMES are kept 1:1 so every consuming screen USS is
+   untouched — only values changed (colors -> kit palette, radii
+   zeroed where a 9-sliced sprite now supplies the shape, type
+   scale collapsed to 3 sizes). Do not add colors, radii, or
+   shadows outside this file's token set (design's "never-list").
+
+   REVISION (gate defect 1 — pixel density mismatch): the room
+   diorama renders at integer 5x (258px-wide room grid -> 1290
+   device px reference). This sheet's pixel values were authored
+   at 1x (matching kit texture native pixel counts / pre-reskin
+   clay spacing 1:1) and rendered far too small/thin against the
+   5x-dense room. Every value below that participates in the
+   visible layout is now multiplied by 5, so 1 texture texel ==
+   5 device px everywhere, matching the room's density. Two
+   deliberate exceptions (not blind x5), called out at each site:
+   - .btn height uses the button texture's native height (24px)
+     x5 = 120px, not the old arbitrary 56px x5 — 56 was a
+     pre-existing tap-target convenience value, never tied to the
+     button sprite's own pixel size (see defect 2 for the ensuing
+     hit-area top-up via .btn-hit).
+   - Real-estate "placeholder" boxes that were already generously
+     larger than their (now 5x) contents (e.g. CreatingScreen's
+     media placeholder) are left as-is; scaling them too would
+     overflow the 2796-tall reference screen for no visual gain.
+   Percentage values and -unity-slice-* (texture-space border
+   coordinates) are resolution-independent and untouched; 9-sliced
+   rules gained -unity-slice-scale: 5px so the border regions
+   render at the same 5x density as the stretched middle instead
+   of native 1x (this is the actual root-cause fix for the "border
+   looks thin/native" half of defect 1 — verified against Unity
+   6000.5.5f1 GameView captures, see revision report).
+   ============================================================ */
+
+:root {
+    /* --- Color (kit palette, MANIFEST.txt) --- */
+    --color-bg: #F5E8D4;
+    --color-surface: #F5E8D4;
+    --color-hairline: #D9C9A8;
+    --color-thumb: #E6D7B8;
+    --color-avatar: #A3724D;
+    --color-text-primary: #5A392B;
+    --color-text-secondary: #8A6F52;
+    --color-text-disabled: #C9B896;
+    --color-text-inverse: #FFF6E3;
+    --color-accent: #D9576B;
+    --color-accent-pressed: #A83E52;
+    --color-accent-disabled: #F08A9B;
+    --color-scrim: rgba(90, 57, 43, 0.45);
+    /* SPEC-title-screen §5.3: exact RGB of title_keyart.png pixel (0,0), sampled programmatically. */
+    --color-title-bleed: #FD4F45;
+    /* SPEC-ui-layout-v2.md §4.5: sampled from ui_navbar.png's body / the approved chip composite. */
+    --color-navbar: #EFE5D0;
+    --color-text-on-gold: #724C1E;
+    /* PLAN-economy-pacing-v2 Phase 4 item 1: the wallet-delta chip needs a positive
+       (green) counterpart to --color-accent's already-warm red for the negative case.
+       No green exists anywhere in the shipped palette (verified by grep across every
+       USS file) -- this is the one new token this dispatch adds, deliberately muted/
+       mossy to sit with the warm cream/brown/gold family rather than reading as a
+       saturated "success" UI green. Logged as a deviation in the phase report. */
+    --color-positive: #5F8B4C;
+
+    /* --- Spacing scale (x5 — see file header) --- */
+    --space-4: 20px;
+    --space-8: 40px;
+    --space-12: 60px;
+    --space-16: 80px;
+    --space-20: 100px;
+    --space-24: 120px;
+    --space-32: 160px;
+    --space-40: 200px;
+
+    /* --- Radii (mostly retired: 9-sliced kit sprites now carry corner
+       shape directly; these remain only for the few plain-color
+       elements without a sprite, e.g. the avatar circle). Unused by
+       any rule below (verified via grep) — scaled x5 for hygiene only,
+       no visual effect either way. --- */
+    --radius-badge: 45px;
+    --radius-progress: 10px;
+    --radius-thumb: 60px;
+    --radius-card: 80px;
+    --radius-sheet: 100px;
+    --radius-pill: 140px;
+
+    /* --- Pixel font (monogram-extended). A hand-built native FontAsset
+       (Dynamic/RASTER_HINTED, Assets/_Game/UI/Fonts/monogram-extended.asset)
+       was tried first but rendered garbled/corrupted glyphs in this project's
+       UI Toolkit runtime (bad atlas/shader interaction outside the normal
+       Font Asset Creator wizard path) — logged as a Phase 2 deviation.
+       Falling back to the legacy dynamic Font via -unity-font, which UI
+       Toolkit natively supports end-to-end and renders correctly. --- */
+    --font-pixel: url("/Assets/_Game/UI/Fonts/monogram-extended.ttf");
+
+    /* --- Type scale: REVISION (defect 1) — empirically verified against
+       a rendered+cropped GameView capture (see revision report for the
+       em size / crispness check). Sizes are the same 3-tier structure as
+       before (badge/caption tier, title/button tier, stat-lg tier), each
+       an integer multiple of the crisp base em, x5 to match the room's
+       density. No fractional sizes anywhere. --- */
+    --font-stat-lg: 100px;
+    --font-title: 60px;
+    --font-button: 60px;
+    --font-stat-sm: 60px;
+    --font-caption: 40px;
+    --font-label: 40px;
+    --font-stat-caption: 40px;
+    --font-badge: 40px;
+}
+
+/* Global pixel-font swap: every Label/Button in the app renders with the
+   kit font (inherited property in UI Toolkit, but a type selector is more
+   robust than relying on cascade through every screen's own root class). */
+Label, Button {
+    -unity-font: var(--font-pixel);
+    -unity-font-style: normal;
+}
+
+/* ============================================================
+   Layout primitives shared by every screen
+   ============================================================ */
+
+.screen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hairline-bottom {
+    border-bottom-width: 5px;
+    border-bottom-color: var(--color-hairline);
+}
+
+.hairline-top {
+    border-top-width: 5px;
+    border-top-color: var(--color-hairline);
+}
+
+/* ============================================================
+   Top bar (persistent, all screens) — PLAN-room-hud-v2 Phase 3
+   slim ONE-row banner, flush at the very top edge. The old 455px
+   box (315 invisible safe-spacer + 140 band) is gone: the box IS
+   the band. 84px = ui_topbar.png's 28 native px at an exact 3x
+   integer scale (crisp pixel frame, zero vertical squash of the
+   baked avatar socket; test-pinned <= 60% of the old 140 —
+   HudDockMetricsTests). Horizontal 9-slice stays L30/R8, now at
+   -unity-slice-scale 3px to match the band's density.
+   HudBarView.SetSafeTop grows the box by the device safe-top
+   inset; the spacer that creates is painted in the band's own
+   cream fill so the banner never floats below a gap on notched
+   devices either.
+   ============================================================ */
+
+.top-bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    height: 84px; /* HudDockMetrics.BannerBandPx */
+    background-color: rgb(239, 229, 208); /* ui_topbar.png fill, rows 2-23 */
+}
+
+.top-bar__content-row {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 84px; /* native ui_topbar.png height (28) x3 — exact integer scale */
+    flex-direction: row;
+    align-items: center;
+    padding-left: 0;
+    padding-right: 12px;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_topbar.png");
+    background-size: auto;
+    -unity-slice-left: 30;
+    -unity-slice-right: 8;
+    -unity-slice-scale: 3px;
+}
+
+/* Phase 3 item 4: the 48x48 portrait (spr_avatar_neutral, shown at 1:1 native px, its
+   own cream circle + wood rim baked in) sits inside the banner texture's baked
+   20x20-native avatar socket (x4..23, y4..23 => 12..72px at 3x, centre 40.5px):
+   margin-left 17 centres the 48px box on the socket's centre-x; the row's
+   align-items:center lands centre-y at 42 (1.5px off socket centre — sub-texel at 3x). */
+.top-bar__avatar {
+    width: 48px;
+    height: 48px;
+    background-color: transparent;
+    background-position: center center;
+    -unity-background-scale-mode: scale-to-fit;
+    margin-left: 17px;
+    margin-right: 24px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.top-bar__avatar-glyph {
+    width: 48px;
+    height: 48px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.top-bar__handle {
+    /* Phase 3: 48px (down from --font-title 60) — the one-row 84px band's inner height
+       (~66px between the frame borders at 3x) can't seat a 60px line comfortably;
+       48 keeps the handle the loudest text in the row (chips are --font-caption 40). */
+    font-size: 48px;
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    flex-shrink: 0;
+    /* REVISION defect 1 (PLAN-ui-layout-v2 Phase 2 revision round): flex-grow:1 here is
+       a holdover from the pre-SPEC-ui-layout-v2 layout where #identity-stack was a ROW
+       and the handle needed to grow horizontally to push the stat chips right. Since
+       §3.3 made #identity-stack a COLUMN (.hud-bar__identity-stack, flex-grow:1 on
+       itself already claims the horizontal space from .top-bar__content-row), this
+       flex-grow:1 now grows the label along the COLUMN's main axis (vertical) instead —
+       confirmed via live worldBound dump: handle-label resolved to height=134.9 against
+       an identity-stack of height=60.1, i.e. the label box balloons to ~fill the 140px
+       content row while its column parent stays hugged, so -unity-text-align:middle
+       centers the glyph inside that oversized box and the ink lands far below the
+       parent's centered position, nearly touching the bar's bottom border. Column
+       default align-items is `stretch`, which already gives the label full width — no
+       flex-grow needed for that axis. Removing it lets the label hug its own line
+       height so justify-content:center on the parent centers it correctly in both the
+       title-hidden and title-visible states. */
+    -unity-text-align: middle-left;
+}
+
+/* SPEC-ui-layout-v2.md §4.1/§4.5: renamed from .top-bar__stat — the clipped
+   "followers"/"cash" caption labels are gone, icons carry the meaning now, so
+   each stat is a self-contained pill instead of a vertically-stacked pair.
+   ui_chip_info.png 9-slice.
+   REVISION defect 4 (PLAN-ui-layout-v2 Phase 2 revision round): slice was 4/4/0/0,
+   which does not match the source art. ui_chip_info.png is 48x16 native with a true
+   1px border on every edge (verified by direct pixel inspection) and transparent
+   corner pixels that form the rounded-pill cut. Slicing 4 native px off the left/right
+   grabbed 3px of cream fill along with the 1px border into the "cap" region, and
+   top/bottom:0 folded the top and bottom 1px border rows into the vertically-stretched
+   middle band instead of treating them as fixed caps — together this rendered as a
+   solid dark slab at each end of the chip with the icon sitting half outside the
+   cream capsule (see mockups/topbar_closeup_19x9.png for the intended one-capsule
+   look). Corrected to 1/1/1/1 (scaled 5x = a crisp 5px border on screen, matching
+   this project's kit-texel convention), which now matches the asset's real border
+   and lets the transparent corner pixels round the caps as designed. */
+/* REVISION defect A (PLAN-ui-layout-v2 Phase 2 FINAL revision round): the 1/1/1/1 9-slice
+   from the prior round matched ui_chip_info.png's real 1px border but the capsule background
+   still never painted (bare icon+text, no capsule, over every screen) — ui_chip_info.png
+   imports as textureType=Sprite (8) with spriteBorder (0,0,0,0) (no border defined in the
+   Sprite Editor itself), and url()-referencing such an asset from USS resolves it as a
+   Sprite object; 9-slicing a Sprite with no authored border this way does not reliably
+   drive UI Toolkit's -unity-slice-* geometry (same failure mode already hit and fixed on
+   ui_badge_live.png, which has the identical Sprite/zero-border profile). The wallet
+   dock (.hud-bar__wallet-dock, HudBar.uss) uses the same texture family with a plain,
+   non-sliced stretch-to-fill background and paints its capsule correctly — this rule
+   now uses that same proven approach instead of slicing. */
+.top-bar__chip {
+    flex-direction: row;
+    flex-shrink: 0;
+    /* Phase 3: 56px (down from 80) — compact capsule for the one-row 84px band. */
+    height: 56px;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_info.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    padding-left: 12px;
+    /* Right cap kept wider than left (the .shell-chip glyph-crowding precedent),
+       scaled with the chip: 40 -> 24. Re-verified at the Phase-3 stress values
+       (1.2M followers / $999.0K cash) — see impl-p3 evidence. */
+    padding-right: 24px;
+    align-items: center;
+}
+
+.top-bar__chip-icon {
+    /* Phase 3: 48px = the 16px-native stat icons at an exact 3x, matching the
+       banner band's density. */
+    width: 48px;
+    height: 48px;
+    margin-right: 6px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* Phase 3: --font-caption (40, down from --font-title 60) — the compact 56px capsule
+   seats a 40px line; same size the shell chips already use. */
+.top-bar__stat-count {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+/* ============================================================
+   Sheet — kit wood-frame panel (ui_panel_frame.png, 8/8/8/8) used
+   by Home / Topic picker / Score preview. The frame's own corner
+   art replaces the old CSS border-radius (removed here — a radius
+   mask over 9-sliced pixel art would clip the frame's baked bevel
+   corners). -unity-slice-scale renders the 8px border at 5x (40px
+   on screen) instead of native 1x, matching the room's density.
+   ============================================================ */
+
+.sheet {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_panel_frame.png");
+    background-size: auto;
+    -unity-slice-left: 8;
+    -unity-slice-top: 8;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 8;
+    -unity-slice-scale: 5px;
+}
+
+.section-label {
+    font-size: var(--font-label);
+    -unity-font-style: bold;
+    color: var(--color-text-secondary);
+    letter-spacing: 5px;
+    -unity-text-align: middle-left;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-top: var(--space-20);
+    padding-bottom: var(--space-8);
+}
+
+/* ============================================================
+   Buttons — kit 9-sliced sprites (ui_btn_primary/secondary.png,
+   96x24 native, 8/8/8/8) stretched to fill the box. Pressed states
+   are separate kit files (2px-shift/darkened texture, slice-scale
+   applied identically), swapped in on :active.
+
+   REVISION (defect 1 + 2): .btn height is now the button sprite's
+   native height (24px) x5 = 120px — texture-native, not the old
+   56px x5 (56 was never tied to the sprite, see file header). A
+   120px-tall 9-sliced button alone only clears ~91pt of the 132pt
+   (44pt @3x) minimum tap target, so every floating CTA is now a
+   two-layer control: the outer interactive element is `.btn-hit`
+   (transparent, 132px min-height, hit-target only — never
+   rendered), wrapping an inner `.btn`+`.btn-primary/secondary`
+   VisualElement sized exactly to the art (120px) and centered.
+   This adds real invisible tap padding without stretching the
+   sprite (stretching a 9-slice's middle band to hit 132 would
+   still work, but visibly elongates the pill for a barely-there
+   12px gain — the wrapper is the correct fix). See UIRootController
+   click wiring — Button.clicked fires from a pointer landing
+   anywhere in the outer .btn-hit box because UI Toolkit pointer
+   events bubble from the inner chrome up to the Button element.
+   ============================================================ */
+
+.btn-hit {
+    min-height: 132px;
+    background-color: transparent;
+    border-width: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn {
+    height: 120px;
+    border-radius: 0;
+    padding-left: var(--space-24);
+    padding-right: var(--space-24);
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-width: 0;
+}
+
+.btn__label {
+    font-size: var(--font-button);
+    -unity-font-style: bold;
+}
+
+.btn__icon {
+    width: 80px;
+    height: 80px;
+    margin-right: var(--space-8);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.btn-primary {
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_btn_primary.png");
+    background-size: auto;
+    -unity-slice-left: 8;
+    -unity-slice-top: 8;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 8;
+    -unity-slice-scale: 5px;
+}
+
+.btn-primary .btn__label {
+    color: var(--color-text-inverse);
+}
+
+.btn-primary:active {
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_btn_primary_pressed.png");
+    background-size: auto;
+    -unity-slice-left: 8;
+    -unity-slice-top: 10;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 6;
+    -unity-slice-scale: 5px;
+}
+
+.btn-primary--disabled {
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_btn_primary.png");
+    opacity: 0.5;
+}
+
+.btn-primary--disabled .btn__label {
+    color: var(--color-text-inverse);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_btn_secondary.png");
+    background-size: auto;
+    -unity-slice-left: 8;
+    -unity-slice-top: 8;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 8;
+    -unity-slice-scale: 5px;
+    border-width: 0;
+}
+
+.btn-secondary .btn__label {
+    color: var(--color-text-primary);
+}
+
+.btn-secondary:active {
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_btn_secondary_pressed.png");
+    background-size: auto;
+    -unity-slice-left: 8;
+    -unity-slice-top: 10;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 6;
+    -unity-slice-scale: 5px;
+}
+
+.btn-secondary--disabled .btn__label {
+    color: var(--color-text-disabled);
+}
+
+/* Floating placement shared by every screen's primary/secondary CTA:
+   centered, bottom gap scales with everything else so the clearance
+   from the home-indicator zone stays proportional. */
+.floating-cta {
+    position: absolute;
+    left: 50%;
+    bottom: 210px;
+    translate: -50% 0;
+}
+
+.floating-cta--shadow {
+    /* No CSS shadow in the pixel kit (the plan's own "zero semi-transparent
+       pixels" rule) — the sprite's own baked bevel supplies the button's
+       depth cue instead. Kept as a no-op class so no USS/UXML consumer
+       needs editing; safe to remove entirely in a later cleanup pass. */
+    background-color: transparent;
+}
+
+/* ============================================================
+   Footer bar — REVISION (PLAN-content-depth Phase 4 dispatch 1,
+   layout-only revision round): replaces .floating-cta for
+   Concept/Production/ScorePreview's commit/back/cancel/post
+   buttons. Those buttons were position:absolute pinned to the
+   .screen root's own bottom, independent of the .sheet's content
+   flow — on any screen whose content is tall enough to need the
+   ScrollView, the button visually floated ON TOP of whatever row
+   happened to scroll under its fixed y-position (eyes-on gate
+   rejection: FORMAT chips, the Engagement stepper, and the
+   Production score row all rendered partly behind a button that
+   could also intercept their taps).
+   A .footer-bar is instead the LAST flex child inside the .sheet's
+   own column layout, sitting after the ScrollView. Because the
+   ScrollView above it carries flex-grow:1, the footer claims its
+   natural (button) height first and the ScrollView fills exactly
+   the remaining room above it — content and controls occupy
+   disjoint boxes by construction, not by tuned padding. Buttons
+   inside keep the shared .btn-hit 132px min tap target; only the
+   outer .floating-cta position:absolute is dropped.
+   ============================================================ */
+.footer-bar {
+    flex-direction: row;
+    align-items: center;
+    /* PLAN-room-hud-v2 Phase 4 item 2: horizontal padding 100 -> 40 so the worded
+       commit labels ("Start Production (3h)") fit beside Cancel/Back at every
+       footer width (Production's sheet already spends 200px on its own padding). */
+    padding-left: var(--space-8);
+    padding-right: var(--space-8);
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-16);
+    border-top-width: 5px;
+    border-top-color: var(--color-hairline);
+}
+
+/* Same item: tighter button chrome inside footers only — the shared .btn keeps its
+   --space-24 padding everywhere else. 60px per side still clears the 9-slice caps. */
+.footer-bar .btn {
+    padding-left: var(--space-12);
+    padding-right: var(--space-12);
+}
+
+/* Two buttons (Cancel/Back left, primary commit right). */
+.footer-bar--split {
+    justify-content: space-between;
+}
+
+/* Single button (e.g. Post), centered. */
+.footer-bar--center {
+    justify-content: center;
+}
+
+/* ============================================================
+   Thumbnails / icons
+   ============================================================ */
+
+.thumb {
+    width: 280px;
+    height: 280px;
+    border-radius: 0;
+    background-color: var(--color-thumb);
+    align-items: center;
+    justify-content: center;
+}
+
+.thumb__icon {
+    width: 120px;
+    height: 120px;
+    -unity-background-image-tint-color: var(--color-text-secondary);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.icon-16 {
+    width: 80px;
+    height: 80px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.icon-24 {
+    width: 120px;
+    height: 120px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+/* ============================================================
+   Progress bar — kit pip strip (ui_score_pip.png / _empty.png,
+   8x12 native repeating unit, now tiled at 40x60 on screen = 5x).
+   Same width-percent fill mechanism as before (C# still just sets
+   .progress-fill's width%); only the visual swapped from a solid
+   color bar to tiled pip sprites via background-repeat, so no
+   ScorePreviewScreenView/CreatingScreenView/PostCardView C#
+   changed. Track height matches the pip's on-screen height (60)
+   so the tile isn't clipped.
+   ============================================================ */
+
+.progress-track {
+    height: 60px;
+    border-radius: 0;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_score_pip_empty.png");
+    background-repeat: repeat-x;
+    background-size: 40px 60px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 60px;
+    width: 0%;
+    border-radius: 0;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_score_pip.png");
+    background-repeat: repeat-x;
+    background-size: 40px 60px;
+}
+
+/* ============================================================
+   Badges / chips
+   ============================================================ */
+
+/* SPEC-ui-layout-v2.md §4.5 item 4: kit badge art (ui_badge_live.png, 22x12 native,
+   L9/R4 horizontal-only 9-slice — native height 12x5=60 already matches the new
+   height, no vertical slicing needed). padding-left clears the badge's own baked
+   dot glyph so the "LIVE" label doesn't overlap it. */
+/* SPEC-ui-layout-v2.md §4.5 item 4 deviation (logged): 9-slicing this asset
+   (-unity-slice-left/right) produced a corrupted render — a large distorted blob
+   over the left portion of the pill, reproducible regardless of slice-left width,
+   despite Yoga computing correct box/label layout underneath (verified via
+   worldBound dump). Root cause not fully isolated in the time available; using
+   -unity-background-scale-mode: StretchToFill instead (non-uniform stretch, no
+   slicing) renders correctly at the cost of mild distortion on the small baked
+   dot glyph at wide content widths — an acceptable trade for a decorative pill. */
+.badge-live {
+    height: 60px;
+    border-radius: 0;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_badge_live.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    padding-left: 60px;
+    padding-right: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge-live__label {
+    font-size: var(--font-badge);
+    -unity-font-style: bold;
+    letter-spacing: 2.5px;
+    color: var(--color-text-inverse);
+}
+
+/* OVERDONE chip — kit ui_chip_overdone.png (48x16, 5/5/5/5), text-free
+   per the kit (text renders live, same as before). Used only by the
+   ScorePreview Freshness row today. */
+.chip-muted {
+    height: 90px;
+    border-radius: 0;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_overdone.png");
+    background-size: auto;
+    -unity-slice-left: 5;
+    -unity-slice-top: 5;
+    -unity-slice-right: 5;
+    -unity-slice-bottom: 5;
+    -unity-slice-scale: 5px;
+    padding-left: var(--space-8);
+    padding-right: var(--space-8);
+    align-items: center;
+    justify-content: center;
+}
+
+.chip-muted__label {
+    font-size: var(--font-badge);
+    -unity-font-style: bold;
+    letter-spacing: 2.5px;
+    color: var(--color-text-inverse);
+}
+
+/* TRENDING chip — SPEC-trends.md §5.1/§5.2/§7. Reuses the .chip-muted
+   ui_chip_overdone.png 9-slice, tinted with --color-accent via
+   -unity-background-image-tint-color (no new chip art). Used on the
+   topic-picker row and the score-preview header. align-self: flex-start
+   keeps it from stretching to its column-flex parent's full width. */
+.chip-trend {
+    flex-direction: row;
+    -unity-background-image-tint-color: var(--color-accent);
+    align-self: flex-start;
+    margin-top: var(--space-4);
+}
+
+/* icon_flame.png is the one deliberately un-tinted UIPixel icon (SPEC §7:
+   "Colour: Full colour, NOT runtime-tinted") — no tint color override here. */
+.chip-trend__flame {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_flame.png");
+    margin-right: var(--space-4);
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 2: the running-cost chip, visible through all 3
+   creation-flow stages (SPEC-economy-costs.md §9 — "a — $X chip in the modal header
+   from Concept onward"). Reuses .chip-muted (ui_chip_overdone.png 9-slice), no new
+   art. Each screen's own *-header-row rule places it flush right of the title. */
+.stage-cost-chip {
+    flex-shrink: 0;
+    margin-left: var(--space-8);
+}
+
+.stage-cost-chip .chip-muted__label {
+    white-space: nowrap;
+}
+
+.chip-day {
+    height: 110px;
+    border-radius: 0;
+    background-color: var(--color-thumb);
+    padding-left: var(--space-8);
+    padding-right: var(--space-8);
+    align-items: center;
+    justify-content: center;
+}
+
+.chip-day__label {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+}
+
+/* ============================================================
+   Scrim — the only translucent color in the app.
+   ============================================================ */
+
+.scrim {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--color-scrim);
+}
+
+/* ============================================================
+   Row press feedback (post rows / topic rows): fill --color-thumb
+   while held. No hover state — touch only.
+   ============================================================ */
+
+.row-pressable:active {
+    background-color: var(--color-thumb);
+}
+
+/* ============================================================
+   Heart FX (juice) — pooled popups spawned above like counters.
+   ============================================================ */
+
+.heart-holder {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+}
+
+/* REVISION defect 6 (PLAN-ui-layout-v2 Phase 2 revision round): hearts rise
+   RiseDistance=300px (HeartBurstPool) from a local spawn point near the card's
+   top, which can carry them above the card's own box before they fully fade.
+   This overlay previously relied entirely on the ScrollView's own content-viewport
+   clip (.unity-scroll-view__content-viewport, overflow:hidden by default) to stop
+   them — for the topmost/newest card that clip boundary sits close enough to the
+   card that a rising heart could escape it and paint over the transparent upper
+   band of .top-bar (which is only opaque across its bottom 140px content-row —
+   see Theme.uss .top-bar), appearing to float over the room above the bar. Adding
+   overflow:hidden here clips every heart to its own card's box regardless of
+   scroll position, independent of the ScrollView's clip. */
+.heart-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+}
+
+.heart-popup {
+    position: absolute;
+}

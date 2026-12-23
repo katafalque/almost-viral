@@ -1,0 +1,181 @@
+==============================================================================
+SPEC A §6.1 — score ladders
+==============================================================================
+OK  vlog/scrappy sumPermille: 7050
+OK  vlog/scrappy S: 21
+OK  vlog/scrappy M: 1.082
+OK  vlog/scrappy budget spent: 12
+  !! spec allocation is NOT optimal: {'C': 3, 'V': 3, 'P': 0, 'E': 6} -> perm 7325, S 22
+OK  vlog/standard sumPermille: 7400
+OK  vlog/standard S: 22
+OK  vlog/standard M: 1.168
+OK  vlog/standard budget spent: 13
+  !! spec allocation is NOT optimal: {'C': 4, 'V': 2, 'P': 1, 'E': 6} -> perm 7550, S 23
+OK  vlog/premium sumPermille: 8200
+OK  vlog/premium S: 25
+OK  vlog/premium M: 1.45
+OK  vlog/premium budget spent: 15
+     (optimality confirmed: no allocation beats 8200)
+OK  tutorial/scrappy sumPermille: 7050
+OK  tutorial/scrappy S: 21
+OK  tutorial/scrappy M: 1.082
+OK  tutorial/scrappy budget spent: 12
+  !! spec allocation is NOT optimal: {'C': 1, 'V': 3, 'P': 6, 'E': 2} -> perm 7225, S 22
+OK  tutorial/standard sumPermille: 7300
+OK  tutorial/standard S: 22
+OK  tutorial/standard M: 1.168
+OK  tutorial/standard budget spent: 13
+  !! spec allocation is NOT optimal: {'C': 3, 'V': 3, 'P': 5, 'E': 2} -> perm 7600, S 23
+OK  tutorial/premium sumPermille: 7975
+OK  tutorial/premium S: 24
+OK  tutorial/premium M: 1.352
+OK  tutorial/premium budget spent: 15
+  !! spec allocation is NOT optimal: {'C': 3, 'V': 4, 'P': 6, 'E': 2} -> perm 8250, S 25
+
+==============================================================================
+SPEC A §6 — follower levels: R, rate
+==============================================================================
+OK  R(200): 431.1269837221
+OK  rate(200): 64285
+OK  R(4000): 3031.4021704741
+OK  rate(4000): 105000
+OK  R(40000): 20440.0
+OK  rate(40000): 141818
+
+==============================================================================
+SPEC A §6.2 — Vlog likes & cash
+==============================================================================
+OK  vlog F=200 scrappy out+0 likes: 466
+OK  vlog F=200 scrappy out+0 cash: 29
+OK  vlog F=200 standard out+0 likes: 504
+OK  vlog F=200 standard out+0 cash: 32
+OK  vlog F=200 standard out+15 likes: 579
+OK  vlog F=200 standard out+15 cash: 37
+OK  vlog F=200 premium out-10 likes: 563
+OK  vlog F=200 premium out-10 cash: 36
+OK  vlog F=200 premium out+40 likes: 875
+OK  vlog F=200 premium out+40 cash: 56
+OK  vlog F=200 premium out+120 likes: 1375
+OK  vlog F=200 premium out+120 cash: 88
+OK  vlog F=4000 scrappy out+0 likes: 3280
+OK  vlog F=4000 scrappy out+0 cash: 344
+OK  vlog F=4000 standard out+0 likes: 3541
+OK  vlog F=4000 standard out+0 cash: 371
+OK  vlog F=4000 standard out+15 likes: 4072
+OK  vlog F=4000 standard out+15 cash: 427
+OK  vlog F=4000 premium out-10 likes: 3956
+OK  vlog F=4000 premium out-10 cash: 415
+OK  vlog F=4000 premium out+40 likes: 6154
+OK  vlog F=4000 premium out+40 cash: 646
+OK  vlog F=4000 premium out+120 likes: 9670
+OK  vlog F=4000 premium out+120 cash: 1015
+OK  vlog F=40000 scrappy out+0 likes: 22116
+OK  vlog F=40000 scrappy out+0 cash: 3136
+OK  vlog F=40000 standard out+0 likes: 23874
+OK  vlog F=40000 standard out+0 cash: 3385
+OK  vlog F=40000 standard out+15 likes: 27455
+OK  vlog F=40000 standard out+15 cash: 3893
+OK  vlog F=40000 premium out-10 likes: 26674
+OK  vlog F=40000 premium out-10 cash: 3782
+OK  vlog F=40000 premium out+40 likes: 41493
+OK  vlog F=40000 premium out+40 cash: 5884
+OK  vlog F=40000 premium out+120 likes: 65204
+OK  vlog F=40000 premium out+120 cash: 9247
+
+==============================================================================
+SPEC A §2.2 — E[reach] and §6.4 EV claims
+==============================================================================
+OK  E[reach] scrappy: 1.0
+OK  E[reach] standard: 1.0375
+OK  E[reach] premium: 1.27
+OK  vlog F=200 scrappy E[$] net: 29.0
+OK  vlog F=200 standard E[$] net: 8.25
+OK  vlog F=200 premium E[$] net: -29.2
+OK  vlog F=4000 scrappy E[$] net: 344.0
+OK  vlog F=4000 standard E[$] net: 360.0
+OK  vlog F=4000 premium E[$] net: 505.85
+OK  vlog F=40000 scrappy E[$] net: 3136.0
+OK  vlog F=40000 standard E[$] net: 3487.0
+OK  vlog F=40000 premium E[$] net: 5257.45
+
+==============================================================================
+SPEC A §6.3 — Tutorial E[$] net
+==============================================================================
+OK  tutorial F=200 scrappy E[$] net: 11.0
+OK  tutorial F=200 standard E[$] net: -9.75
+OK  tutorial F=200 premium E[$] net: -51.0
+OK  tutorial F=4000 scrappy E[$] net: 326.0
+OK  tutorial F=4000 standard E[$] net: 342.0
+OK  tutorial F=4000 premium E[$] net: 448.1
+OK  tutorial F=40000 scrappy E[$] net: 3118.0
+OK  tutorial F=40000 standard E[$] net: 3469.0
+OK  tutorial F=40000 premium E[$] net: 4878.9
+
+==============================================================================
+SPEC A §4 / G2 — anti-softlock cheapest total
+==============================================================================
+OK  CheapestTotal(formats,tiers): 0
+OK  free tier is index 0 and costs 0: 0
+
+==============================================================================
+SPEC A §2.4 — budget/cap coherence
+==============================================================================
+OK  budget gear0/mast0/scrappy: 12
+OK  budget gear0/mast0/premium: 15
+OK  budget gear3/mast3/premium: 21
+OK  budget gear7/mast3/premium: 25
+OK  cap coherence: 12<=24, 15<=24, 21<=27, 25<=30
+
+==============================================================================
+SPEC B §3.4 — consequence-week malus table
+==============================================================================
+OK  consequence S21 k0 permille: 900
+OK  consequence S21 k0 S_eff: 19
+OK  consequence S21 k0 M: 0.922
+OK  consequence S21 k0 likes: 277
+OK  consequence S25 k0 permille: 900
+OK  consequence S25 k0 S_eff: 23
+OK  consequence S25 k0 M: 1.258
+OK  consequence S25 k0 likes: 377
+OK  consequence S21 k1 permille: 585
+OK  consequence S21 k1 S_eff: 12
+OK  consequence S21 k1 M: 0.488
+OK  consequence S21 k1 likes: 146
+OK  consequence S8 k2 permille: 360
+OK  consequence S8 k2 S_eff: 5
+OK  consequence S8 k2 M: 0.25
+OK  consequence S8 k2 likes: 75
+OK  clean S21 R=300 likes (baseline for -14.8%): 325
+OK  clean S25 R=300 likes (baseline for -13.2%): 435
+
+==============================================================================
+SPEC B §4 — bill coverage guardrail
+==============================================================================
+OK  WeeklyCeilingFromCreationHours: 168
+OK  cafe weekly: 168
+OK  dogwalk weekly: 147
+OK  max bill x 1.25 margin <= ceiling: True
+OK  max bill x margin: 162.5
+OK  max possible debt (2x top tier): 260
+OK  full-cap weekly (1 cafe + 1 walk)/day: 217
+OK  sellstuff lifetime: 50
+
+==============================================================================
+SPEC B §2.3 — hustle fade table
+==============================================================================
+OK  scrappy post income F=100: 20
+OK  scrappy post income F=200: 29
+OK  scrappy post income F=4000: 344
+OK  scrappy post income F=40000: 3136
+OK  rate(100): 62195
+OK  cafe as % of post @100: 120
+OK  cafe as % of post @200: 83
+OK  cafe as % of post @4000: 7
+
+==============================================================================
+*** 5 DISCREPANCIES ***
+  - vlog/scrappy NOT optimal: spec {'C': 6, 'V': 0, 'P': 0, 'E': 6}->7050 but {'C': 3, 'V': 3, 'P': 0, 'E': 6}->7325 (S 22)
+  - vlog/standard NOT optimal: spec {'C': 6, 'V': 1, 'P': 0, 'E': 6}->7400 but {'C': 4, 'V': 2, 'P': 1, 'E': 6}->7550 (S 23)
+  - tutorial/scrappy NOT optimal: spec {'C': 0, 'V': 6, 'P': 6, 'E': 0}->7050 but {'C': 1, 'V': 3, 'P': 6, 'E': 2}->7225 (S 22)
+  - tutorial/standard NOT optimal: spec {'C': 1, 'V': 6, 'P': 6, 'E': 0}->7300 but {'C': 3, 'V': 3, 'P': 5, 'E': 2}->7600 (S 23)
+  - tutorial/premium NOT optimal: spec {'C': 3, 'V': 6, 'P': 6, 'E': 0}->7975 but {'C': 3, 'V': 4, 'P': 6, 'E': 2}->8250 (S 25)

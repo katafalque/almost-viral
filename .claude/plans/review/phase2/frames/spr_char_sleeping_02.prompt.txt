@@ -1,0 +1,13 @@
+Use the image generation tool to EDIT the provided character sprite. Two reference images are attached: the front-facing pixel-art character master (identity and style authority) and sleeping frame 1 (pose, rendering family and registration baseline — match its pixel density, palette, rendering style, scale and position exactly).
+
+TASK: Frame 2 of a slow "sleeping / breathing" loop. Same character, same straight-on side view, lying in EXACTLY the same spot and pose as frame 1: body horizontal, head at the LEFT of the image, feet toward the RIGHT, lying on her side, gently curled, knees slightly bent, hands tucked near her face and chest, eyes fully closed, peaceful sleeping expression. Change ONLY this: her chest, ribcage and upper shoulder rise very slightly with a slow, deep inhale — the top line of her torso/shoulder lifts by a tiny amount, and her head lifts imperceptibly with it. Everything else — hips, legs, feet, hands, face position, hair, the underside line of her body along the ground, and the contact shadow — stays pixel-identical to frame 1. The motion is subtle: this is calm, slow sleep breathing, not a heave.
+
+She wears NO glasses (they are off for sleep) and has NO tote bag, exactly as in frame 1. She still wears her mustard sneakers.
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun WITH gold scrunchie, wispy bangs, freckles and soft blush, gold earring, oversized cream cable-knit sweater, cuffed light-blue mom jeans, mustard low-top sneakers, warm-taupe elliptical contact shadow under the length of her body. Same palette, same pixel density, same proportions and same lying length as frame 1.
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No bed, no blanket, no pillow, no furniture, no effects, no "zzz" letters, no sparkles — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show the slightly-risen chest while everything else matches frame 1 — do NOT draw, paint, patch, or composite anything over the generated image afterward. Head on the LEFT, feet to the RIGHT — never mirrored. Character at the same position and scale as frame 1; the underside of her body stays on the same baseline; in-place, no travel.
+
+Save the result to sleep_02_raw.png in the working directory.

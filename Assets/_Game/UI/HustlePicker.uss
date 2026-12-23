@@ -1,0 +1,110 @@
+/* PLAN-economy-pacing-v2 Phase 4 item 3: side-hustle picker (SPEC-economy-income.md
+   §8) — a blocking scrim+sheet overlay, same SummaryCardView/ShopScreenView precedent
+   (scrim-tap-dismiss, rows built programmatically since per-item hustle data cannot
+   live in UXML — the ShopScreenView row-building precedent). Sized like a screen sheet
+   (top/bottom insets, not SummaryCard's translate-50% centering) so an arbitrary
+   number of rows never risks clipping — the close button lives in a .footer-bar
+   (Theme.uss), never floating over the ScrollView (this project's standing
+   tap-swallow/clip hazard). */
+
+.hustle-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+}
+
+.hustle-card {
+    top: 12%;
+    bottom: 12%;
+    left: 60px;
+    right: 60px;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.hustle-card__ticks {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    padding-left: var(--space-20);
+    padding-bottom: var(--space-8);
+}
+
+.hustle-card__scroll {
+    flex-grow: 1;
+}
+
+/* Descendant selector (Unity 6000.5 nests the ScrollView viewport -- the standing
+   plan-wide gotcha; a `>` chain here would silently never match). */
+.hustle-card__scroll .unity-scroll-view__content-container {
+    padding-bottom: var(--space-20);
+}
+
+.hustle-card__close {
+    align-self: center;
+}
+
+.hustle-row {
+    flex-direction: column;
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-12);
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.hustle-row__header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hustle-row__name {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.hustle-row__terms {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.hustle-row__flavor {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    white-space: normal;
+    margin-top: var(--space-4);
+}
+
+.hustle-row__action-row {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: var(--space-8);
+}
+
+.hustle-row__work-button {
+    width: 260px;
+}
+
+.hustle-row__work-button > .btn {
+    width: 100%;
+    height: 90px;
+}
+
+/* SPEC-economy-income.md §8: unavailable hustles show WHY -- never a bare grey-out.
+   The reason renders in the same slot the WORK button would occupy. */
+.hustle-row__reason {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-accent);
+    -unity-text-align: middle-right;
+    margin-top: var(--space-8);
+}
+
+.hustle-row--unavailable .hustle-row__name,
+.hustle-row--unavailable .hustle-row__terms {
+    color: var(--color-text-disabled);
+}

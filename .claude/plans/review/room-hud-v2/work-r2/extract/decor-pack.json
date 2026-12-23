@@ -1,0 +1,348 @@
+{
+  "input": "extract/decor_3x3-alpha.png",
+  "rows": 3,
+  "cols": 3,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 60,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "frame-1",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        341,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        104,
+        84,
+        308,
+        295
+      ],
+      "padded_crop_bbox": [
+        96,
+        76,
+        316,
+        303
+      ],
+      "edge_touch": false,
+      "output_size": [
+        220,
+        227
+      ],
+      "status": "accepted",
+      "image": "extract/packs/frame-1/prop.png"
+    },
+    {
+      "index": 1,
+      "label": "frame-2",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        341,
+        0,
+        682,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        70,
+        84,
+        268,
+        295
+      ],
+      "padded_crop_bbox": [
+        62,
+        76,
+        276,
+        303
+      ],
+      "edge_touch": false,
+      "output_size": [
+        214,
+        227
+      ],
+      "status": "accepted",
+      "image": "extract/packs/frame-2/prop.png"
+    },
+    {
+      "index": 2,
+      "label": "frame-3",
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        682,
+        0,
+        1023,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        33,
+        84,
+        231,
+        295
+      ],
+      "padded_crop_bbox": [
+        25,
+        76,
+        239,
+        303
+      ],
+      "edge_touch": false,
+      "output_size": [
+        214,
+        227
+      ],
+      "status": "accepted",
+      "image": "extract/packs/frame-3/prop.png"
+    },
+    {
+      "index": 3,
+      "label": "frame-4",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        341,
+        341,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        104,
+        59,
+        308,
+        271
+      ],
+      "padded_crop_bbox": [
+        96,
+        51,
+        316,
+        279
+      ],
+      "edge_touch": false,
+      "output_size": [
+        220,
+        228
+      ],
+      "status": "accepted",
+      "image": "extract/packs/frame-4/prop.png"
+    },
+    {
+      "index": 4,
+      "label": "poster-1",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        341,
+        341,
+        682,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        70,
+        31,
+        269,
+        297
+      ],
+      "padded_crop_bbox": [
+        62,
+        23,
+        277,
+        305
+      ],
+      "edge_touch": false,
+      "output_size": [
+        215,
+        282
+      ],
+      "status": "accepted",
+      "image": "extract/packs/poster-1/prop.png"
+    },
+    {
+      "index": 5,
+      "label": "poster-2",
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        682,
+        341,
+        1023,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        33,
+        31,
+        231,
+        297
+      ],
+      "padded_crop_bbox": [
+        25,
+        23,
+        239,
+        305
+      ],
+      "edge_touch": false,
+      "output_size": [
+        214,
+        282
+      ],
+      "status": "accepted",
+      "image": "extract/packs/poster-2/prop.png"
+    },
+    {
+      "index": 6,
+      "label": "shelf-books",
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        682,
+        341,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        86,
+        30,
+        323,
+        233
+      ],
+      "padded_crop_bbox": [
+        78,
+        22,
+        331,
+        241
+      ],
+      "edge_touch": false,
+      "output_size": [
+        253,
+        219
+      ],
+      "status": "accepted",
+      "image": "extract/packs/shelf-books/prop.png"
+    },
+    {
+      "index": 7,
+      "label": "shelf-clock",
+      "grid": [
+        2,
+        1
+      ],
+      "source_box": [
+        341,
+        682,
+        682,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        86,
+        30,
+        271,
+        233
+      ],
+      "padded_crop_bbox": [
+        78,
+        22,
+        279,
+        241
+      ],
+      "edge_touch": false,
+      "output_size": [
+        201,
+        219
+      ],
+      "status": "accepted",
+      "image": "extract/packs/shelf-clock/prop.png"
+    },
+    {
+      "index": 8,
+      "label": "shelf-plant",
+      "grid": [
+        2,
+        2
+      ],
+      "source_box": [
+        682,
+        682,
+        1023,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        62,
+        34,
+        201,
+        233
+      ],
+      "padded_crop_bbox": [
+        54,
+        26,
+        209,
+        241
+      ],
+      "edge_touch": false,
+      "output_size": [
+        155,
+        215
+      ],
+      "status": "accepted",
+      "image": "extract/packs/shelf-plant/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

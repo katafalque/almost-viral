@@ -1,0 +1,64 @@
+================================================================================
+Post totals (M x R x X x T x B), X=1.0
+================================================================================
+OK   post A R(F=100): 300.0
+     R = 300.0
+OK   post A total likes: 325
+OK   post B R(F=113): 319.0632078802
+     R = 319.0632078801623
+OK   post B total likes: 373
+OK   post C R(F=136): 350.9618833732
+     R = 350.96188337319325
+OK   post C total likes: 1033
+OK   post D R(F=167): 391.102655633
+     R = 391.1026556330419
+OK   post D total likes: 525
+
+================================================================================
+SplitDaily first 6 days
+================================================================================
+OK   post A SplitDaily[0:6]: [68, 88, 54, 36, 24, 17]
+OK   post B SplitDaily[0:6]: [78, 101, 62, 41, 28, 19]
+OK   post C SplitDaily[0:6]: [217, 279, 170, 114, 78, 54]
+
+================================================================================
+LEDGER REPLAY
+================================================================================
+  t6   hustle dogwalk   +$7                            cash 67    F 100
+  t10  hustle cafe      +$24                           cash 91    F 100
+  t13  post A day1      rate 62195   +$4     +5 fol    cash 95    F 105
+  t21  post A day2      rate 62302   +$5     +8 fol    cash 100   F 113
+  t21  publish spend    -$25                           cash 75    F 113
+  t29  post A day3      rate 62472   +$4     +5 fol    cash 79    F 118
+  t29  post B day1      rate 62578   +$4     +6 fol    cash 83    F 124
+  t30  hustle sellstuff +$20                           cash 103   F 124
+  t33  hustle cafe      +$24                           cash 127   F 124
+  t37  post A day4      rate 62706   +$2     +3 fol    cash 129   F 127
+  t37  post B day2      rate 62769   +$7     +9 fol    cash 136   F 136
+  t39  publish spend    -$80                           cash 56    F 136
+  t45  post A day5      rate 62959   +$1     +2 fol    cash 57    F 138
+  t45  post B day3      rate 63001   +$4     +5 fol    cash 61    F 143
+  t45  hustle cafe      +$24                           cash 85    F 143
+  t46  hustle dogwalk   +$7                            cash 92    F 143
+  t47  post C day1      rate 63106   +$13    +19 fol   cash 105   F 162
+  t53  post A day6      rate 63503   +$1     +1 fol    cash 106   F 163
+  t53  post B day4      rate 63523   +$2     +4 fol    cash 108   F 167
+  t53  publish spend    -$25                           cash 83    F 167
+  t55  post C day2      rate 63606   +$18    +25 fol   cash 101   F 192
+  t56  RENT             -$40                           cash 61    F 192
+  t61  post A day7      rate 64122   +$1     +1 fol    cash 62    F 193
+  t61  post B day5      rate 64142   +$2     +2 fol    cash 64    F 195
+  t61  post D day1      rate 64183   +$7     +9 fol    cash 71    F 204
+
+================================================================================
+FINAL RECONCILIATION
+================================================================================
+OK   cash after rent at t56: 61
+OK   followers at t56: 192
+OK   hustle income total: 106
+OK   post income through t56: 65
+OK   spend total: 130
+OK   books: 60 + hustles + posts - spend - rent: 61
+
+================================================================================
+*** LEDGER FULLY RECONCILES ***

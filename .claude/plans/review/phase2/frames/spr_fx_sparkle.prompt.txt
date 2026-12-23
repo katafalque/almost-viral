@@ -1,0 +1,9 @@
+Use the image generation tool to create a NEW small pixel-art effect sprite sheet. One reference image is attached: the project's pixel-art character (use it ONLY as the authority for pixel density, cluster size and rendering style — do NOT include the character, or any person, phone, or object from it in the output).
+
+TASK: A camera-flash SPARKLE effect for a cozy influencer game, drawn as THREE twinkle phases of the same sparkle, arranged in one horizontal row, evenly spaced, vertically centered, on a plain background: (1) small four-point star just appearing, (2) the same four-point star at full size with 2-3 tiny satellite dot sparkles around it, (3) the star shrinking/fading to a small cross and one satellite dot. The full-size phase 2 sparkle is approximately 150 pixels tall on this canvas; phases 1 and 3 are smaller. Four points aligned vertical and horizontal (a classic camera-flash glint), bright white core, warm gold tips (soft golden yellow like #F2C14E), tiny white satellite dots.
+
+STYLE: clean chunky pixel art at exactly the same pixel density / pixel cluster size as the reference character (its pixels read as ~5px blocks on the canvas — match that). Hard-edged deliberate pixel clusters, tiny palette (white + 2 warm golds), NO smooth gradients, NO glow halos, NO blur, NOT vector, NOT painterly. Nothing else in the image: no character, no phone, no text, no frame borders.
+
+CONSTRAINTS: The image_gen output must itself already show the three sparkle phases — do not draw or composite anything afterward.
+
+Save the result to sparkle_raw.png in the working directory.

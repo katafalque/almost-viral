@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db42440a71726455ea0675c706cb687b, type: 3}
+  m_Name: phone_t1
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearSO
+  _id: phone_t1
+  _lineId: phone
+  _tier: 1
+  _displayName: Refurb Flagship
+  _description: A sharper camera raises the visual ceiling.
+  _cost: 180
+  _axis: 1
+  _baselineBonus: 0.7
+  _varianceDelta: 0
+  _bonusPoints: 1
+  _capBonusCreativity: 0
+  _capBonusVisuals: 1
+  _capBonusProduction: 0
+  _capBonusEngagement: 0
+  _baselineCreativity: 0
+  _baselineVisuals: 0.3
+  _baselineProduction: 0
+  _baselineEngagement: 0
+  _stageTickReduction: 0
+  _shopIcon: {fileID: 21300000, guid: 32f7720bad1c5420b8db8b4b29efc807, type: 3}
+  _roomPropSpriteId: prop_phone_t1
+  _roomPropSprite: {fileID: 21300000, guid: 3888bb82862fb45e483adaabd4f03a5d, type: 3}
+  _roomPropAnchorRoomPx: {x: 62, y: 438}

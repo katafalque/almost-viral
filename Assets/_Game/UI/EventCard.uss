@@ -1,0 +1,94 @@
+/* SPEC-events.md §8.2/§8.4: event card overlay, verbatim SummaryCardView shell
+   (position absolute, scrim + .sheet, translate -50% vertical centering) — an
+   overlay, not a ScreenKind, painted immediately after the summary instance so
+   it sits above the HUD, below Title. Zero new art (§9): the panel is
+   ui_panel_frame.png, the buttons are ui_btn_secondary.png, the chip is
+   ui_chip_overdone.png, the portrait disc reuses .top-bar__avatar's treatment,
+   the glyph reuses icon_profile.png tinted white so it reads against any
+   per-event AvatarTint. */
+
+.event-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+}
+
+.event-card {
+    position: absolute;
+    left: 60px;
+    right: 60px;
+    top: 50%;
+    translate: 0 -50%;
+    bottom: auto;
+    padding: 80px;
+}
+
+.event-card__head {
+    flex-direction: row;
+    align-items: flex-start;
+    margin-bottom: var(--space-20);
+}
+
+.event-card__portrait {
+    width: 200px;
+    height: 200px;
+    background-color: var(--color-avatar);
+    align-items: center;
+    justify-content: center;
+}
+
+.event-card__avatar-glyph {
+    width: 80px;
+    height: 80px;
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_profile.png");
+    -unity-background-image-tint-color: var(--color-text-inverse);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.event-card__head-text {
+    flex-direction: column;
+    flex-grow: 1;
+    margin-left: var(--space-20);
+}
+
+.event-card__from {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-8);
+}
+
+.event-card__kind-chip {
+    align-self: flex-start;
+}
+
+.event-card__body {
+    font-size: var(--font-stat-sm);
+    color: var(--color-text-primary);
+    white-space: normal;
+    margin-bottom: var(--space-24);
+}
+
+.event-card__choices {
+    flex-direction: column;
+}
+
+.event-card__choice {
+    margin-bottom: var(--space-12);
+}
+
+.event-card__result {
+    display: none;
+    flex-direction: column;
+}
+
+.event-card__result-row {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-8);
+    white-space: normal;
+}

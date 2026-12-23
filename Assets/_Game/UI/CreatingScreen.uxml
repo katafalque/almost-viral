@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="PostCardView.uss" />
+    <ui:Style src="CreatingScreen.uss" />
+    <ui:VisualElement name="creating-root" class="screen creating-screen">
+        <ui:Label text="PUBLISHING" class="section-label creating-screen__label" />
+        <ui:VisualElement name="post-card" class="creating-screen__card">
+            <ui:VisualElement class="creating-screen__card-header">
+                <ui:VisualElement class="top-bar__avatar creating-screen__avatar">
+                    <ui:VisualElement class="top-bar__avatar-glyph creating-screen__avatar-glyph" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label text="@creator" class="post-row__title" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="media" class="creating-screen__media">
+                <ui:VisualElement class="badge-live creating-screen__pose-badge">
+                    <ui:Label name="pose-badge-label" text="FILMING" class="badge-live__label" />
+                </ui:VisualElement>
+                <ui:VisualElement name="media-icon" class="creating-screen__media-icon" picking-mode="Ignore" />
+                <ui:Label text="content preview" class="post-row__caption" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement class="creating-screen__footer">
+                <ui:Label name="flavor-line" text="Making a post..." class="post-row__caption creating-screen__flavor" />
+                <ui:VisualElement class="progress-track creating-screen__progress-track">
+                    <ui:VisualElement name="progress-fill" class="progress-fill" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="back-button" class="btn-hit floating-cta creating-screen__back">
+            <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                <ui:Label text="Back" class="btn__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

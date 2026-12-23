@@ -1,0 +1,68 @@
+/* Non-blocking toast pill — SPEC-content-mastery.md §8 (tier-up / specialization-
+   change / off-spec-churn / pivot-announced moments). No blocking overlay exists in
+   this project for a "small transient message" need: EventCard/MilestoneCard/
+   SummaryCard are all modal scrim+sheet cards (the player must dismiss them). This is
+   deliberately the LIGHTEST shipped overlay treatment instead — reuses .chip-muted's
+   own ui_chip_overdone.png 9-slice background (already the project's "neutral status
+   pill" texture, used today for TRENDING/OVERDONE) rather than inventing new art, and
+   PickingMode.Ignore throughout so it never intercepts a tap. Toggled by ToastView,
+   ticked from UIRootController.Update alongside every other card view. */
+
+.toast-root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 108px; /* PLAN-room-hud-v2 Phase 3: 84px banner + 24px clearance (was 480 under the old 455px bar) */
+    align-items: center;
+    display: none;
+}
+
+.toast-pill {
+    height: auto;
+    min-height: 90px;
+    max-width: 1000px;
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+    padding-left: var(--space-16);
+    padding-right: var(--space-16);
+}
+
+.toast-pill__label {
+    white-space: normal;
+    -unity-text-align: middle-center;
+    letter-spacing: 1px;
+}
+
+/* SPEC-economy-time.md §5.5: the day-summary toast (4 lines) needs more room than the
+   1-line tier-up/churn/pivot pills. */
+.toast-pill--summary {
+    white-space: normal;
+    max-width: 1200px;
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 4 (carried forward from P2b deviation 7): the
+   "DAY {n}" 0.4s pop beat the single toast-label blob couldn't carry. A dedicated row,
+   hidden (display:none, default) for every non-summary toast (tier-up/churn/pivot) and
+   shown only for the day-summary toast, ahead of the existing multi-line body label. */
+.toast-pill__day-header {
+    display: none;
+    flex-direction: row;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.toast-pill__day-token {
+    -unity-font-style: bold;
+}
+
+.toast-pill__day-rest {
+    white-space: nowrap;
+    /* Real bug found and fixed in the Phase 4 evidence pass: DaySummaryFormatter's
+       FormatBodyAfterDayToken deliberately keeps its leading space (" WRAPPED" --
+       Format()'s own "DAY {n} WRAPPED" with the "DAY {n}" prefix stripped), but
+       UI Toolkit's Label collapses/trims a leading space at render time, so the two
+       labels rendered as "DAY 360WRAPPED" with no word gap (screenshot evidence).
+       An explicit margin is the reliable fix -- it doesn't depend on whitespace
+       surviving text layout. */
+    margin-left: var(--space-4);
+}

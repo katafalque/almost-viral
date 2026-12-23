@@ -1,0 +1,11 @@
+Use the image generation tool to EDIT the provided image. The attached image is the approved pixel-art character master AND frame 1 of an idle breathing animation loop. Produce frame 2.
+
+CHANGE ONLY THIS (subtle inhale): her chest and shoulders rise very slightly — about 6-10 pixels at this 1024x1024 resolution (a gentle breath, roughly 1-2 pixels at the final downscaled game size), and her weight shifts almost imperceptibly onto her left leg. The head lifts by the same tiny amount with the shoulders. Eyes stay open with highlights, same soft smile.
+
+KEEP EVERYTHING ELSE UNCHANGED: same East Asian woman, same copper-auburn high messy bun with wispy bangs, same round gold-frame glasses, same oversized cream cable-knit sweater half-tucked, same cuffed light-blue mom jeans, same mustard low-top sneakers, same canvas tote bag with mustard stripe hanging on her arm, same warm-taupe elliptical contact shadow under her feet, same palette, same pixel density, same pixel-art style, same proportions.
+
+REGISTRATION IS CRITICAL: keep the character at the exact same position and scale on the 1024x1024 canvas — feet stay on the exact same baseline, horizontal position unchanged. Do not move, crop, zoom, or rescale the character.
+
+Transparent background. Character and her contact shadow ONLY — no furniture, no props other than her tote, no effects, no text, no background of any kind.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/idle_02.png

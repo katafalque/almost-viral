@@ -1,0 +1,254 @@
+/* Profile tab v1 — SPEC-ui-layout-v2.md §9. Mirrors Feed's sheet geometry (opaque
+   .screen background, sheet pinned to the top-bar height). Stats + a placeholder
+   milestone grid; no tap handling, no detail card (v1 is deliberately shallow). */
+
+.profile-screen {
+    background-color: var(--color-bg);
+}
+
+/* FIX (PLAN-content-depth Phase 4 real-click audit): the sheet's own box (and
+   therefore the scroll viewport it contains) previously ran to bottom:0, i.e.
+   UNDER nav-root's pickable band (nav-bar height 200 + safe-bottom padding
+   <=102, painted last in AppShell so it always wins panel.Pick over sheet
+   content). Compensating with a big padding-bottom on the content-container
+   (the old 340px below) only clears the LAST row at max scroll — at any
+   intermediate scroll offset, rows drawn inside the covered band were
+   genuinely unpickable (real panel.Pick resolved to nav-bar, not the row).
+   Moving the same worst-case 340px (200 nav-bar + <=102 safe-bottom + ~38
+   margin — ShopScreen.uss's own comment for this figure) onto the sheet's
+   bottom inset instead makes the viewport itself exclude that band at every
+   scroll offset, not just at the end. */
+.profile-screen__sheet {
+    top: 84px; /* PLAN-room-hud-v2 Phase 3: slimmed banner band (HudDockMetrics.BannerBandPx) */
+    bottom: 340px;
+}
+
+.profile-screen__scroll {
+    flex-grow: 1;
+}
+
+/* Redundant now that the viewport itself already ends above the nav band —
+   kept only as small breathing room below the last row (mirrors the
+   left/right --space-20 padding already used throughout this sheet). */
+.profile-screen__scroll > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container {
+    padding-bottom: var(--space-20);
+}
+
+/* Handle row — SPEC-content-identity.md §6: @username + a 132px edit button (icon_edit
+   .png), above the "Aspiring creator" title line. Cooldown-gated: 55% opacity + the
+   ShopMotion disabled-shake precedent (ProfileScreenView.Tick) when Identity.CanRename
+   is false; the caption row below shows the CooldownActive copy in that state only. */
+.profile-screen__handle-row {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-top: var(--space-8);
+}
+
+.profile-screen__handle-label {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.profile-screen__handle-edit {
+    width: 132px;
+}
+
+.profile-screen__handle-edit-icon {
+    background-image: url("/Assets/_Game/Art/Pixel/UI/icon_edit.png");
+    -unity-background-image-tint-color: var(--color-text-secondary);
+}
+
+.profile-screen__handle-edit--disabled {
+    opacity: 0.55;
+}
+
+.profile-screen__cooldown-caption {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-bottom: var(--space-8);
+    display: none;
+}
+
+.profile-screen__title {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-bottom: var(--space-12);
+}
+
+.profile-screen__stat-row {
+    flex-direction: row;
+    align-items: center;
+    height: 120px;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.profile-screen__stat-icon {
+    width: 80px;
+    height: 80px;
+    margin-right: var(--space-12);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.profile-screen__stat-icon--followers {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_stat_followers.png");
+}
+
+.profile-screen__stat-icon--likes {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_heart_filled.png");
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+.profile-screen__stat-icon--posts {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_day_chip.png");
+}
+
+.profile-screen__stat-icon--live {
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_badge_live.png");
+}
+
+.profile-screen__stat-label {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    flex-grow: 1;
+}
+
+.profile-screen__stat-value {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.profile-screen__milestones {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-top: var(--space-8);
+}
+
+.profile-screen__milestone {
+    width: 120px;
+    height: 120px;
+    margin-right: var(--space-8);
+    margin-bottom: var(--space-8);
+    background-color: var(--color-thumb);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.profile-screen__milestone--locked {
+    opacity: 0.35;
+}
+
+/* Specialization headline — SPEC-content-mastery.md §8: "COOKING · EXPERT" + the
+   tier-3 badge sprite (icon_mastery_tier{n}.png). Hidden (display:none, C#-driven)
+   when SpecializationTopicId == "" (no specialization yet — Newbie/Familiar players
+   see no badge, matching "specialization is standing you earned, not a menu"). */
+.profile-screen__specialization-block {
+    flex-direction: row;
+    align-items: center;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+}
+
+.profile-screen__specialization-badge {
+    width: 80px;
+    height: 80px;
+    margin-right: var(--space-8);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.profile-screen__specialization-headline {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    color: var(--color-text-primary);
+}
+
+/* Mastery list — 12 rows, sorted tier desc then XP desc (UIRootController.
+   BuildProfileViewModel). Built dynamically in ProfileScreenView.Bind (the
+   milestone-grid precedent above), not authored per-row in UXML. */
+.profile-screen__mastery-list {
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.profile-screen__mastery-row {
+    flex-direction: row;
+    align-items: center;
+    height: 110px;
+}
+
+.profile-screen__mastery-row__icon {
+    width: 60px;
+    height: 60px;
+    margin-right: var(--space-8);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.profile-screen__mastery-row__name {
+    flex-grow: 1;
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.profile-screen__mastery-row__pips {
+    flex-direction: row;
+    margin-right: var(--space-8);
+}
+
+.profile-screen__mastery-row__pip {
+    width: 16px;
+    height: 16px;
+    border-radius: 8px;
+    background-color: var(--color-hairline);
+    margin-left: 3px;
+}
+
+.profile-screen__mastery-row__pip--filled {
+    background-color: var(--color-accent);
+}
+
+.profile-screen__mastery-row__xp {
+    font-size: var(--font-stat-caption);
+    color: var(--color-text-secondary);
+    min-width: 160px;
+    -unity-text-align: middle-right;
+}
+
+/* Pivot Announcement — SPEC-content-mastery.md §5/§8. Enabled only at Expert
+   specialization + CanAnnouncePivot; disabled state reuses the 55%-opacity +
+   ShopMotion shake precedent (row above); during grace the label itself swaps to
+   "PIVOTING · n DAYS LEFT" rather than being disabled (the grace IS the active state). */
+.profile-screen__pivot-row {
+    align-items: center;
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-16);
+}
+
+.profile-screen__pivot-button {
+    width: 600px;
+}
+
+.profile-screen__pivot-button--disabled {
+    opacity: 0.55;
+}
+
+.profile-screen__pivot-caption {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    margin-top: var(--space-4);
+    -unity-text-align: middle-center;
+}

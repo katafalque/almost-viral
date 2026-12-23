@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="Toast.uss" />
+    <ui:VisualElement name="toast-root" class="toast-root" picking-mode="Ignore">
+        <ui:VisualElement name="toast-pill" class="chip-muted toast-pill" picking-mode="Ignore">
+            <ui:VisualElement name="toast-day-header" class="toast-pill__day-header" picking-mode="Ignore">
+                <ui:Label name="toast-day-label" text="" class="chip-muted__label toast-pill__day-token" picking-mode="Ignore" />
+                <ui:Label name="toast-day-rest-label" text="" class="chip-muted__label toast-pill__day-rest" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:Label name="toast-label" text="" class="chip-muted__label toast-pill__label" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

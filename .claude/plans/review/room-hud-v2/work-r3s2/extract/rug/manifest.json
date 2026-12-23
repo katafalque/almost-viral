@@ -1,0 +1,52 @@
+{
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/raw/rug.png",
+  "rows": 1,
+  "cols": 1,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "spr-prop-rug",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1536,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        48,
+        324,
+        1482,
+        699
+      ],
+      "padded_crop_bbox": [
+        40,
+        316,
+        1490,
+        707
+      ],
+      "edge_touch": false,
+      "output_size": [
+        1450,
+        391
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/rug/spr-prop-rug/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

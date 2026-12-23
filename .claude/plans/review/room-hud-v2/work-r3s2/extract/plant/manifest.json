@@ -1,0 +1,52 @@
+{
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/raw/plant.png",
+  "rows": 1,
+  "cols": 1,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "spr-prop-plant",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        214,
+        210,
+        802,
+        1286
+      ],
+      "padded_crop_bbox": [
+        206,
+        202,
+        810,
+        1294
+      ],
+      "edge_touch": false,
+      "output_size": [
+        604,
+        1092
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/plant/spr-prop-plant/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

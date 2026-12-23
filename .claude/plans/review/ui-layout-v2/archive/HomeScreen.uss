@@ -1,0 +1,73 @@
+/* No background-color: the shared RoomDioramaView (SPEC-pixel-pivot-phase4 §2)
+   paints below every screen and must show through. */
+
+/* Sheet top at y548 on the 932pt reference frame == 58.8% from top. */
+.home-screen__sheet {
+    top: 58.8%;
+}
+
+.home-screen__feed {
+    flex-grow: 1;
+}
+
+/* SPEC-shop-room.md §2.1: SHOP entry button in the feed-sheet header row. */
+.home-screen__feed-header {
+    flex-direction: row;
+    align-items: center;
+}
+
+.home-screen__feed-header-label {
+    flex-grow: 1;
+}
+
+.home-screen__shop-button {
+    margin-right: var(--space-20);
+}
+
+/* Bottom content padding so the last row can scroll clear of the
+   floating CTA (HANDOFF-phase1 §"Scrolling"). */
+.home-screen__feed > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container {
+    padding-bottom: 480px; /* x5 (defect 1) — must clear the enlarged floating CTA (bottom 210 + btn-hit 132) */
+}
+
+.home-screen__cta-icon {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_plus.png");
+}
+
+/* SPEC-events.md §8.5: NEXT POST +N% REACH badge above the CREATE CTA (mirrors
+   the trend chip's picker+preview placement). CTA occupies bottom:210 +
+   btn-hit 132 == 342 from screen bottom; chip sits directly above with a
+   space-20 gap. Hidden by default (HomeScreenView.SetBoostBadge toggles). */
+.home-screen__boost-chip {
+    display: none;
+    position: absolute;
+    left: 50%;
+    bottom: 362px;
+    translate: -50% 0;
+}
+
+.home-screen__boost-chip--positive {
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+.home-screen__boost-chip--negative {
+    -unity-background-image-tint-color: var(--color-text-secondary);
+}
+
+/* 4:3 portrait responsive intent: the character viewport is the flex
+   region. Toggled by ResponsiveAspect (Presentation/Util) via a
+   GeometryChangedEvent callback — Unity USS aspect-ratio media
+   queries are unreliable across editor/runtime, so this follows the
+   responsive-ui-design skill's C#-driven breakpoint-controller
+   pattern instead. Sheet top pins at screenBottom-384 (~138pt
+   viewport remaining at 4:3, per HANDOFF-phase1 responsive intent). */
+.compact .home-screen__sheet {
+    top: auto;
+    height: 1920px; /* REVISION (defect 1): x5, scaled for internal consistency with
+       the now-400px-tall post rows it contains (384 pre-revision would clip the
+       very first row). Flagged as a judgment call in the revision report — this
+       value predates the pixel-kit reskin (HANDOFF-phase1 responsive intent) and
+       its interaction with RoomDioramaView's own room/character scale at the 4:3
+       breakpoint was not re-verified against that system (out of this round's
+       touched-file scope). Confirm via the 4:3 screenshot capture. */
+}

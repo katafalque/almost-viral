@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac056e6d44f294127a50810c2ad90968, type: 3}
+  m_Name: MasteryConfig
+  m_EditorClassIdentifier: Game.Data::Game.Data.MasteryConfigSO
+  _xpBase: 10
+  _xpPerScorePoint: 1
+  _tierThresholds: 00000000780000006801000020030000
+  _tierNames:
+  - Newbie
+  - Familiar
+  - Skilled
+  - Expert
+  _minSpecializationTier: 1
+  _hypeMinScoreSum: 14
+  _hypeBasePermille: 15
+  _hypeScorePermillePerPoint: 9
+  _hypeTrendPermille: 55
+  _hypeMasteryPermilleByTier: 00000000190000003c0000006e000000
+  _hypeMaxPermille: 400
+  _hypeReachMultiplier: 2.2
+  _offSpecChurnPermille: 4
+  _offSpecChurnMaxPerPost: 40
+  _offSpecChurnTierSoftenPermille: e8030000ee0200009001000000000000
+  _offSpecChurnMinTier: 3
+  _pivotGraceDays: 7
+  _pivotCooldownDays: 21
+  _pivotGraceChurnPermille: 250

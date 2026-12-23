@@ -1,0 +1,105 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="PostCardView.uss" />
+    <ui:Style src="ScorePreviewScreen.uss" />
+    <ui:VisualElement name="score-preview-root" class="screen score-preview-screen">
+        <ui:VisualElement name="score-sheet" class="sheet score-preview-screen__sheet">
+            <ui:Label text="READY TO POST" class="section-label" />
+            <ui:VisualElement class="score-preview-screen__header">
+                <ui:VisualElement name="topic-thumb" class="thumb">
+                    <ui:VisualElement name="topic-icon" class="thumb__icon" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="score-preview-screen__header-body" picking-mode="Ignore">
+                    <ui:Label name="topic-name" text="Topic" class="post-row__title" picking-mode="Ignore" />
+                    <ui:Label name="overall-label" text="not posted yet" class="post-row__caption" picking-mode="Ignore" />
+                    <ui:VisualElement name="trend-chip" class="chip-muted chip-trend" picking-mode="Ignore">
+                        <ui:VisualElement class="icon-16 chip-trend__flame" picking-mode="Ignore" />
+                        <ui:Label text="TRENDING" class="chip-muted__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="boost-chip" class="chip-muted score-preview-screen__boost-chip" picking-mode="Ignore">
+                        <ui:Label name="boost-chip-label" text="" class="chip-muted__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                    <ui:VisualElement name="hype-chip" class="chip-muted score-preview-screen__hype-chip" picking-mode="Ignore">
+                        <ui:Label name="hype-chip-label" text="" class="chip-muted__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="headline-row" class="score-preview-screen__headline-row">
+                <ui:Label name="raw-headline-label" text="" class="score-preview-screen__raw-headline" />
+                <ui:VisualElement name="raw-headline-strike" class="score-preview-screen__strike" />
+                <ui:Label name="headline-label" text="S 0" class="score-preview-screen__headline" />
+            </ui:VisualElement>
+            <ui:VisualElement class="score-preview-screen__divider hairline-top" />
+            <ui:ScrollView name="rows-scroll" class="score-preview-screen__rows-scroll">
+            <ui:VisualElement class="score-preview-screen__rows">
+                <ui:VisualElement name="row-creativity" class="score-row">
+                    <ui:VisualElement class="score-row__header">
+                        <ui:VisualElement class="score-row__left">
+                            <ui:Label text="Creativity" class="score-row__label" />
+                        </ui:VisualElement>
+                        <ui:Label name="row-value" text="0/10" class="score-row__value" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="progress-track score-row__track">
+                        <ui:VisualElement name="row-fill" class="progress-fill" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="row-freshness" class="score-row">
+                    <ui:VisualElement class="score-row__header">
+                        <ui:VisualElement class="score-row__left">
+                            <ui:Label text="Freshness" class="score-row__label" />
+                            <ui:VisualElement name="overdone-chip" class="chip-muted score-row__chip">
+                                <ui:Label text="OVERDONE" class="chip-muted__label" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:Label name="row-value" text="0/10" class="score-row__value" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="progress-track score-row__track">
+                        <ui:VisualElement name="row-fill" class="progress-fill" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="row-visuals" class="score-row">
+                    <ui:VisualElement class="score-row__header">
+                        <ui:VisualElement class="score-row__left">
+                            <ui:Label text="Visuals" class="score-row__label" />
+                        </ui:VisualElement>
+                        <ui:Label name="row-value" text="0/10" class="score-row__value" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="progress-track score-row__track">
+                        <ui:VisualElement name="row-fill" class="progress-fill" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="row-production" class="score-row">
+                    <ui:VisualElement class="score-row__header">
+                        <ui:VisualElement class="score-row__left">
+                            <ui:Label text="Production" class="score-row__label" />
+                        </ui:VisualElement>
+                        <ui:Label name="row-value" text="0/10" class="score-row__value" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="progress-track score-row__track">
+                        <ui:VisualElement name="row-fill" class="progress-fill" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="row-engagement" class="score-row">
+                    <ui:VisualElement class="score-row__header">
+                        <ui:VisualElement class="score-row__left">
+                            <ui:Label text="Engagement" class="score-row__label" />
+                        </ui:VisualElement>
+                        <ui:Label name="row-value" text="0/10" class="score-row__value" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="progress-track score-row__track">
+                        <ui:VisualElement name="row-fill" class="progress-fill" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:VisualElement name="score-preview-footer" class="footer-bar footer-bar--center score-preview-screen__footer">
+                <ui:Button name="post-button" class="btn-hit score-preview-screen__post-button">
+                    <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                        <ui:VisualElement class="btn__icon score-preview-screen__post-icon" picking-mode="Ignore" />
+                        <ui:Label name="post-button-label" text="Post" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,93 @@
+/* Username screen — SPEC-content-identity.md §6. One component, two presentations:
+   (1) first-run (UsernameFlowState, ScreenKind.Username, ShellMode.Title — no HUD/
+   nav/room behind it, so a solid #username-backdrop supplies the background) and
+   (2) a rename modal over Profile (UIRootController.OpenUsernameEditModal — NOT
+   routed through ShowScreen, so Profile stays visible/live underneath; the scrim +
+   a floating centered sheet is the shipped SummaryCard/MilestoneCard pattern instead).
+   UsernameScreenView.EnterFirstRunMode/EnterEditMode toggle the
+   .username-screen__sheet--modal class + the scrim/backdrop display, matching the
+   existing card-overlay geometry rather than inventing a third shape. */
+
+.username-screen {
+    background-color: transparent;
+}
+
+.username-screen__scrim {
+    display: none;
+}
+
+.username-screen__backdrop {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--color-bg);
+}
+
+.username-screen__sheet {
+    top: 600px;
+    bottom: 0;
+    flex-direction: column;
+}
+
+/* Modal mode (Profile edit): floating centered card, SummaryCard.uss's own geometry. */
+.username-screen__sheet--modal {
+    position: absolute;
+    left: 100px;
+    right: 100px;
+    top: 50%;
+    bottom: auto;
+    translate: 0 -50%;
+}
+
+.username-screen__content {
+    flex-grow: 1;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-top: var(--space-20);
+}
+
+.username-screen__preview {
+    font-size: var(--font-stat-lg);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-top: var(--space-16);
+    margin-bottom: var(--space-16);
+    -unity-text-align: middle-left;
+}
+
+.username-screen__field {
+    margin-bottom: var(--space-8);
+}
+
+.username-screen__field .unity-base-text-field__input {
+    background-color: var(--color-thumb);
+    border-width: 0;
+    border-radius: 0;
+    padding: var(--space-12);
+    font-size: var(--font-title);
+    color: var(--color-text-primary);
+    -unity-font: var(--font-pixel);
+}
+
+.username-screen__error {
+    font-size: var(--font-caption);
+    color: var(--color-accent-pressed);
+    white-space: normal;
+    min-height: 60px;
+}
+
+.username-screen__skip {
+    flex-grow: 0;
+}
+
+.username-screen__confirm {
+    flex-grow: 0;
+}
+
+/* 4:3 responsive — same compact-breakpoint precedent as every other screen. */
+.compact .username-screen__sheet {
+    top: auto;
+    height: 1800px;
+}

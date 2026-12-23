@@ -1,0 +1,167 @@
+{
+  "version": "2.17",
+  "children": [
+    {
+      "type": "frame",
+      "id": "YdIdX",
+      "x": 0,
+      "y": 0,
+      "name": "Icons Phase 2",
+      "clip": true,
+      "fill": "#FAF9F7",
+      "gap": 40,
+      "padding": 32,
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "frame",
+          "id": "A0e75",
+          "name": "chevron_right cell",
+          "layout": "vertical",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "V4OTE",
+              "name": "chevron_right area",
+              "width": 24,
+              "height": 24,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "WYRyT",
+                  "x": 0,
+                  "y": 0,
+                  "name": "chevron_right",
+                  "geometry": "M8 6l8 6-8 6",
+                  "viewBox": [
+                    0,
+                    0,
+                    24,
+                    24
+                  ],
+                  "width": 24,
+                  "height": 24,
+                  "stroke": "#8C8680",
+                  "strokeWidth": 2,
+                  "strokeLinejoin": "round",
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "P0PcHG",
+              "name": "chevron_right caption",
+              "fill": "#8C8680",
+              "content": "chevron_right",
+              "fontFamily": "Inter",
+              "fontSize": 10
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CVmWB",
+          "name": "arrow_up_right cell",
+          "layout": "vertical",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "avLX7",
+              "name": "arrow_up_right area",
+              "width": 24,
+              "height": 24,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "YJ8fS",
+                  "x": 0,
+                  "y": 0,
+                  "name": "arrow_up_right",
+                  "geometry": "M6.5 17.5l11-11m-6 0h6v6",
+                  "viewBox": [
+                    0,
+                    0,
+                    24,
+                    24
+                  ],
+                  "width": 24,
+                  "height": 24,
+                  "stroke": "#8C8680",
+                  "strokeWidth": 2,
+                  "strokeLinejoin": "round",
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "SxH4O",
+              "name": "arrow_up_right caption",
+              "fill": "#8C8680",
+              "content": "arrow_up_right",
+              "fontFamily": "Inter",
+              "fontSize": 10
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "YX8Wj",
+          "name": "arrow_up_right_white cell",
+          "layout": "vertical",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "bzZZ9",
+              "name": "arrow_up_right_white area",
+              "width": 24,
+              "height": 24,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "km2yu",
+                  "x": 0,
+                  "y": 0,
+                  "name": "arrow_up_right_white",
+                  "geometry": "M6.5 17.5l11-11m-6 0h6v6",
+                  "viewBox": [
+                    0,
+                    0,
+                    24,
+                    24
+                  ],
+                  "width": 24,
+                  "height": 24,
+                  "stroke": "#FFFFFF",
+                  "strokeWidth": 2,
+                  "strokeLinejoin": "round",
+                  "strokeLinecap": "round"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ILHFw",
+              "name": "arrow_up_right_white caption",
+              "fill": "#8C8680",
+              "content": "arrow_up_right_white",
+              "fontFamily": "Inter",
+              "fontSize": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "f516f68d-f1b7-4349-ac38-b9a0a103a471"
+}

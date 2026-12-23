@@ -1,0 +1,43 @@
+Pixel UI kit — Phase 1 (PLAN-ui-pixel) — regeneration manifest
+Route: Codex CLI (Route A, ChatGPT auth) + Route C chroma-key (solid #FF00FF bg keyed out;
+gpt-image via Codex refused true alpha in 2 attempts, and no OPENAI_API_KEY for Route B).
+Shared grid: room bg 258x559 game px, character 191px tall. All assets 1 game px = 1 image px.
+Prompts: work/gen/<gen-name>.prompt.txt   Raw gens: work/gen/<gen-name>.png
+Pipeline scripts: work/pixkit.py (key/downscale/snap/despeckle/verify), work/slice_icons.py,
+work/build9.py (canonical 9-slice rebuild), work/compose.py (contact sheet).
+
+file                          <- gen source          method
+ui_panel_frame.png            <- ui_panel_frame_m    canonical rebuild (build9.panel), colors sampled from gen
+ui_topbar.png                 <- ui_topbar           canonical rebuild (build9.topbar); full-bleed opaque by design;
+                                                     horizontal 9-slice only: L30 R8, fixed 28px height
+ui_btn_primary.png            <- ui_btn_primary      canonical rebuild (build9.button)
+ui_btn_primary_pressed.png    <- derived             pressed = body 2px lower, no bevel, darkened fill
+ui_btn_secondary.png          <- ui_btn_secondary    canonical rebuild
+ui_btn_secondary_pressed.png  <- derived             same pressed rule
+ui_chip_overdone.png          <- ui_chip_overdone    canonical rebuild (build9.chip), EMPTY, text renders live
+ui_score_pip.png              <- ui_score_pip        canonical rebuild (gen was sloppy; motif kept)
+ui_score_pip_empty.png        <- derived             bonus empty state, grayscale-separable
+icon_heart_outline.png        <- icons_ui + derived  rebuilt from filled heart silhouette (downscale broke gen outline)
+icon_heart_filled.png         <- icons_ui            sliced+pitch-downscaled, recolored to coral ramp D9576B/F08A9B/A83E52
+icon_share.png                <- icons_ui            sliced+pitch-downscaled (tip touches canvas corner = real content)
+icon_plus.png                 <- icons_ui            sliced+pitch-downscaled
+icon_profile.png              <- icons_ui            sliced+pitch-downscaled
+icon_day_chip.png             <- icons_ui            sliced+pitch-downscaled (blank calendar page)
+icon_topic_gaming.png         <- icons_topics        sliced+pitch-downscaled
+icon_topic_cooking.png        <- icons_topics        sliced+pitch-downscaled
+icon_topic_fitness.png        <- icons_topics        sliced at pitch override 18 (auto-pitch overshot canvas)
+fx_heart_burst_01..03.png     <- fx_heart_burst      sliced+pitch-downscaled, recolored to coral ramp, 28x28 canvas
+
+9-slice borders (Unity): panel 8/8/8/8; buttons 8/8/8/8 (pressed 8/8/10/6); chip 5/5/5/5;
+topbar L30 R8 horizontal only. Uniformity machine-verified (pixel-identical stretch runs).
+Kit palette: cream F5E8D4 / bevel FFF6E3 / shade D9C9A8-DECBA8 / brown 5A392B / wood A3724D /
+stitch C9713F / terracotta C67F60 (chip) / coral D9576B-F08A9B-A83E52 (CTA+hearts) /
+mustard E8A33D-F5C86B-B87E2C (pips, plus icon) / slot E6D7B8. Room-sampled: wall 959785, wood A3724D.
+
+Addendum 2026-08-22 (missing icons, plain icons, no 9-slice):
+icon_chevron_right.png        <- hand-authored       work/make_addendum_icons.py (pixel rebuild route,
+                                                     same as heart outline / 9-slices); 16x16, points RIGHT
+icon_arrow_up_right.png       <- hand-authored       work/make_addendum_icons.py; 16x16, points UP-RIGHT
+Addendum palette (exact, 3 colors each): outline 5A392B / fill F9E8C3 / shade D1BD9B
+(fill+shade sampled from icon_share / icon_profile; shade on bottom-facing interior edges,
+top-left light to match kit icons). Alpha hard {0,255}, corners transparent, verified.

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 811eac577cab94a28a6ab2f46e6e93e6, type: 3}
+  m_Name: ms_1k
+  m_EditorClassIdentifier: Game.Data::Game.Data.MilestoneSO
+  _id: ms_1k
+  _followerThreshold: 1000
+  _title: Rising Star
+  _cardHeadline: 1,000 FOLLOWERS
+  _flavorText: A thousand people chose to see your face today.
+  _cashBonus: 250
+  _decorSpriteId: decor_plaque_1k
+  _decorSprite: {fileID: 21300000, guid: 5a177ffcff8c747e4b2079902fc1d276, type: 3}
+  _decorAnchorRoomPx: {x: 208, y: 266}
+  _decorPaintOrder: 5
+  _cardIcon: {fileID: 0}

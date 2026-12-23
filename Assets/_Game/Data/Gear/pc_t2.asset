@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db42440a71726455ea0675c706cb687b, type: 3}
+  m_Name: pc_t2
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearSO
+  _id: pc_t2
+  _lineId: pc
+  _tier: 2
+  _displayName: Render Beast PC
+  _description: A real editing rig raises the creative ceiling.
+  _cost: 840
+  _axis: 0
+  _baselineBonus: 1.6
+  _varianceDelta: 0
+  _bonusPoints: 2
+  _capBonusCreativity: 2
+  _capBonusVisuals: 0
+  _capBonusProduction: 0
+  _capBonusEngagement: 0
+  _baselineCreativity: 0.7
+  _baselineVisuals: 0
+  _baselineProduction: 0
+  _baselineEngagement: 0
+  _stageTickReduction: 2
+  _shopIcon: {fileID: 21300000, guid: 6cafc0156d94445dfb476f16beefe643, type: 3}
+  _roomPropSpriteId: prop_pc_t2
+  _roomPropSprite: {fileID: 21300000, guid: 22d045865997b46dca62e523b7b67ae9, type: 3}
+  _roomPropAnchorRoomPx: {x: 163, y: 361}

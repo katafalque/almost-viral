@@ -1,0 +1,14 @@
+Pixel art video game background for a cozy mobile tycoon game, portrait 1024x1536.
+Crisp chunky pixel art with hard pixel edges and clean pixel clusters, flat shading with 2-3 tones per surface, muted pastel palette, soft cozy twilight interior light (warm and inviting, not dark). NOT smooth painting, NOT vector art, NOT 3D render, no gradients, no airbrushed texture, no speckle noise on the wall. The attached reference image defines pixel density and rendering style ONLY — do NOT copy its dark background, its characters, or any of its content.
+
+Subject: a completely EMPTY cozy ATTIC bedroom interior in flat frontal projection, portrait, full bleed to all four edges. Straight-on orthographic front view, no perspective depth.
+
+Architecture: the back gable wall is muted dusty lavender-gray, around #C9C0D6 flat fill with #B7ACC7 shading; two flat diagonal attic ceiling slopes in warm cream descend from near the top-center toward the left and right image edges, each edged with a chunky exposed honey-wood beam, drawn flat with no perspective; the slopes reach the side edges of the image about one quarter of the way down. Slim muted-plum baseboard where wall meets floor.
+
+Window: one round porthole window with a chunky cream frame, simple cross muntins, and a deep cream sill, centered on the upper part of the gable wall; soft dusk sky in flat muted apricot-to-periwinkle bands through the glass with one tiny star.
+
+Floor: pale gray-washed wide wooden planks in cool taupe, around #B8A99A with #A6968A shading, chunky readable planks, filling roughly the lower 38% of the image.
+
+Wall decor (sparse, ALL of it inside the central 60% of the image width): triangle pennant bunting in muted mustard, blush and cream strung high between the two wooden beams, sagging gently ABOVE the round window so it never overlaps the window or its sill; a small tidy cluster of four polaroid photos taped to the wall with pastel washi tape, placed to the lower-left of the window at chest height; and three tiny warm glowing star-shaped fairy lights clipped along the right ceiling beam, well inside the image.
+
+The room is EMPTY: no furniture, no plants, no rug, no people, no animals, no text, no logos, no UI. The bottom 15% of the image is plain uncluttered floor. The left and right 20% of the image must contain only plain wall, slope, and plain floor, because the sides will be cropped — no cut-off hanging objects there.

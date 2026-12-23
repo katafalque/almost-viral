@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="HomeScreen.uss" />
+    <ui:VisualElement name="home-root" class="screen home-screen">
+        <ui:VisualElement name="heart-holder" class="heart-holder" picking-mode="Ignore" />
+        <ui:VisualElement name="feed-sheet" class="sheet home-screen__sheet">
+            <ui:VisualElement name="feed-header" class="home-screen__feed-header">
+                <ui:Label text="RECENT POSTS" class="section-label home-screen__feed-header-label" />
+                <ui:Button name="shop-button" class="btn-hit home-screen__shop-button">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label text="SHOP" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:ScrollView name="feed" class="home-screen__feed" />
+        </ui:VisualElement>
+        <ui:VisualElement name="boost-chip" class="chip-muted home-screen__boost-chip" picking-mode="Ignore">
+            <ui:Label name="boost-chip-label" text="" class="chip-muted__label" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Button name="create-button" class="btn-hit floating-cta home-screen__cta">
+            <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                <ui:VisualElement name="cta-icon" class="btn__icon home-screen__cta-icon" picking-mode="Ignore" />
+                <ui:Label name="cta-label" text="Create Content" class="btn__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

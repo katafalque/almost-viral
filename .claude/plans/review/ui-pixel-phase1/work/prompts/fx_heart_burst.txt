@@ -1,0 +1,5 @@
+Use the image generation tool. Draw: THREE animation frames of a tiny pixel-art heart "like" burst effect, arranged left to right, evenly and generously spaced on the transparent canvas, all at the SAME chunky pixel density, coral-pink #D9576B with dark brown #5C412D outline and cream #FFF6E3 highlight pixels:
+Frame 1 (left): one small compact pixel heart.
+Frame 2 (middle): the heart grown larger with four tiny 4-pointed spark pixels around its corners.
+Frame 3 (right): the heart popped - dissolved into six to eight small scattered pixel particles and two tiny mini-hearts flying outward.
+No text.

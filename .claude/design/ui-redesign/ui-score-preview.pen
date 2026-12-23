@@ -1,0 +1,1218 @@
+{
+  "version": "2.17",
+  "children": [
+    {
+      "type": "frame",
+      "id": "mxmzr",
+      "x": 0,
+      "y": 0,
+      "name": "Score Preview Screen",
+      "clip": true,
+      "width": 430,
+      "height": 932,
+      "fill": "$bg",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "G7KhO",
+          "x": 0,
+          "y": 0,
+          "name": "Backdrop Placeholder",
+          "fill": "#B5ADA5",
+          "width": 430,
+          "height": 610
+        },
+        {
+          "type": "frame",
+          "id": "gYv71",
+          "x": 0,
+          "y": 292,
+          "name": "Backdrop Caption",
+          "width": 430,
+          "height": 16,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "RP2MQ",
+              "name": "Caption",
+              "fill": "$text-secondary",
+              "content": "ROOM + CHARACTER — live 3D camera",
+              "fontFamily": "$font",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rebuD",
+          "x": 0,
+          "y": 0,
+          "name": "Top Bar",
+          "width": 430,
+          "height": 91,
+          "fill": "$surface",
+          "stroke": "$hairline",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ARkbJ",
+              "name": "Status Bar Safe Area",
+              "width": "fill_container",
+              "height": 47
+            },
+            {
+              "type": "frame",
+              "id": "A3QUEY",
+              "name": "Top Bar Content",
+              "width": "fill_container",
+              "height": 44,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QolTu",
+                  "name": "Profile",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CBo8p",
+                      "name": "Avatar",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "#D9CFC6",
+                      "cornerRadius": 16,
+                      "stroke": "$hairline",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "iOG41",
+                          "name": "Profile Glyph",
+                          "geometry": "M12 12.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8m-7 8c0-3.6 3.1-6 7-6s7 2.4 7 6",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "fill": "#00000000",
+                          "width": 16,
+                          "height": 16,
+                          "stroke": "$text-secondary",
+                          "strokeWidth": 2,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "kuuxy",
+                      "name": "Handle",
+                      "fill": "$text-primary",
+                      "content": "@creator",
+                      "fontFamily": "$font",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "j4biOe",
+                  "name": "Follower Stat",
+                  "layout": "vertical",
+                  "gap": 1,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eP2HA",
+                      "name": "Follower Count",
+                      "fill": "$text-primary",
+                      "content": "1,248",
+                      "fontFamily": "$font",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u3qgjk",
+                      "name": "Follower Label",
+                      "fill": "$text-secondary",
+                      "content": "followers",
+                      "fontFamily": "$font",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "yopQY",
+          "x": 0,
+          "y": 500,
+          "name": "Score Sheet",
+          "clip": true,
+          "width": 430,
+          "height": 432,
+          "fill": "$surface",
+          "cornerRadius": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "k9jpq",
+              "name": "Section Label",
+              "width": "fill_container",
+              "padding": [
+                20,
+                20,
+                12,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VLJCk",
+                  "name": "Section Title",
+                  "fill": "$text-secondary",
+                  "content": "READY TO POST",
+                  "fontFamily": "$font",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "D3BZS6",
+              "name": "Header Row",
+              "width": "fill_container",
+              "height": 80,
+              "gap": 12,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ZZxOF",
+                  "name": "Content Tile",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "$thumb",
+                  "cornerRadius": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "JMMpT",
+                      "name": "Gamepad Icon",
+                      "geometry": "M6 12h4m-2-2v4m7-1h0.01m2.99-2h0.01m-0.69-6h-10.64a4 4 0 0 0-3.978 3.59c-0.006 0.052-0.01 0.101-0.017 0.152-0.081 0.674-0.685 5.714-0.685 7.258a3 3 0 0 0 3 3c1 0 1.5-0.5 2-1l1.414-1.414a2 2 0 0 1 1.414-0.586h4.344a2 2 0 0 1 1.414 0.586l1.414 1.414c0.5 0.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-0.604-6.584-0.685-7.258a4 4 0 0 0-3.995-3.742z",
+                      "viewBox": [
+                        0,
+                        0,
+                        24,
+                        24
+                      ],
+                      "fill": "#00000000",
+                      "width": 24,
+                      "height": 24,
+                      "stroke": "$text-secondary",
+                      "strokeWidth": 2,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fJ1WG",
+                  "name": "Content Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qMhHT",
+                      "name": "Content Title",
+                      "fill": "$text-primary",
+                      "content": "Speedrun Fails #4",
+                      "fontFamily": "$font",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "fQ7nI",
+                      "name": "Content Caption",
+                      "fill": "$text-secondary",
+                      "content": "Gaming · not posted yet",
+                      "fontFamily": "$font",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "P9Gz5Y",
+              "name": "Divider",
+              "width": "fill_container",
+              "height": 1,
+              "padding": [
+                0,
+                20
+              ],
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "r6QnSr",
+                  "name": "Hairline",
+                  "fill": "$hairline",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wKLl3",
+              "name": "Scores",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 22,
+              "padding": [
+                20,
+                20,
+                0,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uzyzu",
+                  "name": "Score - Creativity",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NZzy4",
+                      "name": "Score Line",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "F7gHC",
+                          "name": "Score Name",
+                          "fill": "$text-primary",
+                          "content": "Creativity",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R43PB4",
+                          "name": "Score Value",
+                          "fill": "$text-primary",
+                          "content": "7/10",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QAOnV",
+                      "name": "Score Bar Track",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "$hairline",
+                      "cornerRadius": 2,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "HX8Ro",
+                          "name": "Score Bar Fill",
+                          "fill": "$accent",
+                          "width": 273,
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w2Rsh",
+                  "name": "Score - Freshness",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KtPqA",
+                      "name": "Score Line",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "N8kKfz",
+                          "name": "Score Name",
+                          "fill": "$text-primary",
+                          "content": "Freshness",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "mBF0z",
+                          "name": "Score Value",
+                          "fill": "$text-primary",
+                          "content": "6/10",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "HDd4C",
+                      "name": "Score Bar Track",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "$hairline",
+                      "cornerRadius": 2,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "LHrqI",
+                          "name": "Score Bar Fill",
+                          "fill": "$accent",
+                          "width": 234,
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CWzCJ",
+                  "name": "Score - Visuals",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tYZR3",
+                      "name": "Score Line",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Cf5hf",
+                          "name": "Score Name",
+                          "fill": "$text-primary",
+                          "content": "Visuals",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gEPm6",
+                          "name": "Score Value",
+                          "fill": "$text-primary",
+                          "content": "8/10",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QnPAh",
+                      "name": "Score Bar Track",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "$hairline",
+                      "cornerRadius": 2,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "whrF7",
+                          "name": "Score Bar Fill",
+                          "fill": "$accent",
+                          "width": 312,
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "n6oTk4",
+          "x": 159.5,
+          "y": 834,
+          "name": "Post CTA",
+          "height": 56,
+          "fill": "$accent",
+          "cornerRadius": 28,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#2B27232E",
+            "offset": {
+              "x": 0,
+              "y": 4
+            },
+            "blur": 16
+          },
+          "gap": 8,
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "path",
+              "id": "mCf7w",
+              "name": "Arrow Icon",
+              "geometry": "M7 7h10v10m-10 0l10-10",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "fill": "#00000000",
+              "width": 20,
+              "height": 20,
+              "stroke": "$surface",
+              "strokeWidth": 2,
+              "strokeLinejoin": "round",
+              "strokeLinecap": "round"
+            },
+            {
+              "type": "text",
+              "id": "IUP50",
+              "name": "CTA Label",
+              "fill": "$surface",
+              "content": "Post",
+              "fontFamily": "$font",
+              "fontSize": 16,
+              "fontWeight": "600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "gKGSt",
+      "x": 530,
+      "y": 0,
+      "name": "Score Preview — Overdone",
+      "clip": true,
+      "width": 430,
+      "height": 932,
+      "fill": "$bg",
+      "layout": "none",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "d1FLT",
+          "x": 0,
+          "y": 0,
+          "name": "Backdrop Placeholder",
+          "fill": "#B5ADA5",
+          "width": 430,
+          "height": 610
+        },
+        {
+          "type": "frame",
+          "id": "Igc9P",
+          "x": 0,
+          "y": 292,
+          "name": "Backdrop Caption",
+          "width": 430,
+          "height": 16,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "mMbky",
+              "name": "Caption",
+              "fill": "$text-secondary",
+              "content": "ROOM + CHARACTER — live 3D camera",
+              "fontFamily": "$font",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ifoyg",
+          "x": 0,
+          "y": 0,
+          "name": "Top Bar",
+          "width": 430,
+          "height": 91,
+          "fill": "$surface",
+          "stroke": "$hairline",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "FSrwS",
+              "name": "Status Bar Safe Area",
+              "width": "fill_container",
+              "height": 47
+            },
+            {
+              "type": "frame",
+              "id": "Q1NGsa",
+              "name": "Top Bar Content",
+              "width": "fill_container",
+              "height": 44,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ZuZJm",
+                  "name": "Profile",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "R9m1EX",
+                      "name": "Avatar",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "#D9CFC6",
+                      "cornerRadius": 16,
+                      "stroke": "$hairline",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "AQxrB",
+                          "name": "Profile Glyph",
+                          "geometry": "M12 12.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8m-7 8c0-3.6 3.1-6 7-6s7 2.4 7 6",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "fill": "#00000000",
+                          "width": 16,
+                          "height": 16,
+                          "stroke": "$text-secondary",
+                          "strokeWidth": 2,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Two5I",
+                      "name": "Handle",
+                      "fill": "$text-primary",
+                      "content": "@creator",
+                      "fontFamily": "$font",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YIyZI",
+                  "name": "Follower Stat",
+                  "layout": "vertical",
+                  "gap": 1,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "etnS6",
+                      "name": "Follower Count",
+                      "fill": "$text-primary",
+                      "content": "1,248",
+                      "fontFamily": "$font",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EoFUI",
+                      "name": "Follower Label",
+                      "fill": "$text-secondary",
+                      "content": "followers",
+                      "fontFamily": "$font",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IV7aD",
+          "x": 0,
+          "y": 500,
+          "name": "Score Sheet",
+          "clip": true,
+          "width": 430,
+          "height": 432,
+          "fill": "$surface",
+          "cornerRadius": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "KopRW",
+              "name": "Section Label",
+              "width": "fill_container",
+              "padding": [
+                20,
+                20,
+                12,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "F3ieG",
+                  "name": "Section Title",
+                  "fill": "$text-secondary",
+                  "content": "READY TO POST",
+                  "fontFamily": "$font",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "GfAxy",
+              "name": "Header Row",
+              "width": "fill_container",
+              "height": 80,
+              "gap": 12,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DAib8",
+                  "name": "Content Tile",
+                  "width": 56,
+                  "height": 56,
+                  "fill": "$thumb",
+                  "cornerRadius": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "zYQnh",
+                      "name": "Gamepad Icon",
+                      "geometry": "M6 12h4m-2-2v4m7-1h0.01m2.99-2h0.01m-0.69-6h-10.64a4 4 0 0 0-3.978 3.59c-0.006 0.052-0.01 0.101-0.017 0.152-0.081 0.674-0.685 5.714-0.685 7.258a3 3 0 0 0 3 3c1 0 1.5-0.5 2-1l1.414-1.414a2 2 0 0 1 1.414-0.586h4.344a2 2 0 0 1 1.414 0.586l1.414 1.414c0.5 0.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-0.604-6.584-0.685-7.258a4 4 0 0 0-3.995-3.742z",
+                      "viewBox": [
+                        0,
+                        0,
+                        24,
+                        24
+                      ],
+                      "fill": "#00000000",
+                      "width": 24,
+                      "height": 24,
+                      "stroke": "$text-secondary",
+                      "strokeWidth": 2,
+                      "strokeLinejoin": "round",
+                      "strokeLinecap": "round"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Axc2W",
+                  "name": "Content Info",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mobw8",
+                      "name": "Content Title",
+                      "fill": "$text-primary",
+                      "content": "Speedrun Fails #4",
+                      "fontFamily": "$font",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Li3qf",
+                      "name": "Content Caption",
+                      "fill": "$text-secondary",
+                      "content": "Gaming · not posted yet",
+                      "fontFamily": "$font",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QnHgv",
+              "name": "Divider",
+              "width": "fill_container",
+              "height": 1,
+              "padding": [
+                0,
+                20
+              ],
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "S8kEF",
+                  "name": "Hairline",
+                  "fill": "$hairline",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oQku2",
+              "name": "Scores",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 22,
+              "padding": [
+                20,
+                20,
+                0,
+                20
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "okMDC",
+                  "name": "Score - Creativity",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y4pqkX",
+                      "name": "Score Line",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Bl4Mg",
+                          "name": "Score Name",
+                          "fill": "$text-primary",
+                          "content": "Creativity",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "D5G4i",
+                          "name": "Score Value",
+                          "fill": "$text-primary",
+                          "content": "7/10",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "y0Gq3N",
+                      "name": "Score Bar Track",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "$hairline",
+                      "cornerRadius": 2,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "Z4nhP",
+                          "name": "Score Bar Fill",
+                          "fill": "$accent",
+                          "width": 273,
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SOjmW",
+                  "name": "Score - Freshness",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "o3PcOT",
+                      "name": "Score Line",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "p9AdUw",
+                          "name": "Score Name + Chip",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "q9EmZ",
+                              "name": "Score Name",
+                              "fill": "$text-primary",
+                              "content": "Freshness",
+                              "fontFamily": "$font",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Vyhjo",
+                              "name": "Overdone Chip",
+                              "height": 18,
+                              "fill": "$thumb",
+                              "cornerRadius": 9,
+                              "padding": [
+                                0,
+                                8
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "wEkd4",
+                                  "name": "Chip Label",
+                                  "fill": "$text-secondary",
+                                  "content": "OVERDONE",
+                                  "fontFamily": "$font",
+                                  "fontSize": 10,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 0.5
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "UZKEt",
+                          "name": "Score Value",
+                          "fill": "$text-primary",
+                          "content": "2/10",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RphjW",
+                      "name": "Score Bar Track",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "$hairline",
+                      "cornerRadius": 2,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "nGFTh",
+                          "name": "Score Bar Fill",
+                          "fill": "$accent",
+                          "width": 78,
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LGcta",
+                  "name": "Score - Visuals",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kx0HC",
+                      "name": "Score Line",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "deVQJ",
+                          "name": "Score Name",
+                          "fill": "$text-primary",
+                          "content": "Visuals",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lVywE",
+                          "name": "Score Value",
+                          "fill": "$text-primary",
+                          "content": "8/10",
+                          "fontFamily": "$font",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cehwH",
+                      "name": "Score Bar Track",
+                      "clip": true,
+                      "width": "fill_container",
+                      "height": 4,
+                      "fill": "$hairline",
+                      "cornerRadius": 2,
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "UFptY",
+                          "name": "Score Bar Fill",
+                          "fill": "$accent",
+                          "width": 312,
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "O7Ly3",
+          "x": 159.5,
+          "y": 834,
+          "name": "Post CTA",
+          "height": 56,
+          "fill": "$accent",
+          "cornerRadius": 28,
+          "effect": {
+            "type": "shadow",
+            "shadowType": "outer",
+            "color": "#2B27232E",
+            "offset": {
+              "x": 0,
+              "y": 4
+            },
+            "blur": 16
+          },
+          "gap": 8,
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "path",
+              "id": "ikCl7",
+              "name": "Arrow Icon",
+              "geometry": "M7 7h10v10m-10 0l10-10",
+              "viewBox": [
+                0,
+                0,
+                24,
+                24
+              ],
+              "fill": "#00000000",
+              "width": 20,
+              "height": 20,
+              "stroke": "$surface",
+              "strokeWidth": 2,
+              "strokeLinejoin": "round",
+              "strokeLinecap": "round"
+            },
+            {
+              "type": "text",
+              "id": "oHdzV",
+              "name": "CTA Label",
+              "fill": "$surface",
+              "content": "Post",
+              "fontFamily": "$font",
+              "fontSize": 16,
+              "fontWeight": "600"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg": {
+      "type": "color",
+      "value": "#FAF9F7"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "hairline": {
+      "type": "color",
+      "value": "#ECE8E3"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#2B2723"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#8C8680"
+    },
+    "accent": {
+      "type": "color",
+      "value": "#E8607D"
+    },
+    "thumb": {
+      "type": "color",
+      "value": "#EFECE8"
+    },
+    "font": {
+      "type": "string",
+      "value": "Inter"
+    }
+  },
+  "fileToken": "778bf290-0d5d-41a4-a214-4c8bd5a81ee5"
+}

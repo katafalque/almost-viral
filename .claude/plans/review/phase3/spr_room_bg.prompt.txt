@@ -1,0 +1,21 @@
+Use the image generation tool to create a NEW image, portrait size 1024x1536. Do not draw, edit, or composite anything yourself with other tools; the image_gen output itself must already satisfy everything below. Save the result to room_a2.png in the current workspace directory.
+
+Attach these local files as reference images:
+- /Users/alperen/Documents/Katafalk/Influence/.claude/art-bible/refs/pixel_style_master.png (rendering style and pixel density reference ONLY — do NOT include any character or figure)
+- /private/tmp/claude-501/-Users-alperen-Documents-Katafalk-Influence/099264aa-e1d9-4369-998d-a2e3406a7b68/scratchpad/roomgen/room_a1.png (previous attempt: COMPOSITION/LAYOUT reference — keep its wall color, window design, curtain design, window placement and wall/floor split EXACTLY, but fix the two defects listed under FIXES)
+
+SUBJECT: a completely EMPTY cozy bedroom interior background for a 2D game — straight-on orthographic front view, like a side-scroller stage backdrop: one flat back wall facing the camera, floor shown as a flat horizontal band at the bottom. No perspective vanishing lines, no side walls, no ceiling.
+
+STYLE: modern cozy pixel art matching the attached style reference: crisp readable pixel clusters, flat shading in 2-3 hue-shifted tones per material, deliberate minimal anti-aliasing, clean palette of roughly 20-28 colors, no pure black, no pure white, no gradients, no painterly rendering, no photorealism.
+
+KEEP FROM THE LAYOUT REFERENCE (room_a1.png):
+- Muted sage gray-green wall (base around #9AA08C), flat and calm.
+- Floor line at 62% of image height with the slim dark wood skirting/trim board.
+- Same window: wooden four-pane frame, muted pale-blue sky with one tiny cloud, dusty terracotta curtain panels on a wooden rod, same size and same position (window top ~18% height, sill ~44% height, a little left of center).
+- Everything distinct within the central 65% of image width; wall and floor tones span the full width.
+
+FIXES (the only two things that must change):
+1. FLOOR: replace the busy brick-like floor with calm wooden plank flooring: LONG horizontal planks — each plank spans roughly half to three-quarters of the image width, only a few staggered vertical end-seams visible in total, thin subtle seam lines. Wood color one step more muted/desaturated than before: dusty oak around #A07A55 base, #916E4A shade, thin seams #7C5E42. No grain speckle noise, no brick pattern, no tile pattern. The floor must read as quiet, low-contrast background.
+2. SHADOWS: absolutely NO shadows anywhere — no drop shadows under or beside the curtains, no shadow under the window sill, no floor shadows, no vignette. Perfectly flat even ambient light.
+
+STRICTLY EXCLUDE: any person or character, furniture, bed, desk, chair, shelf, plants, rug, lamp, ring light, posters, picture frames, text, logos, UI. The room is empty.

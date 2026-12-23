@@ -1,0 +1,25 @@
+[10:01:38.782] Screen.width=1290 Screen.height=2796 (target 1290x2796)
+[10:01:38.782] PICKING AUDIT FAIL: diorama-wrapper not found.
+[10:01:38.838] Captured loop_00_home.png
+[10:01:38.838] Loop: Home shown.
+[10:01:38.897] Captured loop_01_topicselect.png
+[10:01:38.897] Loop: TopicSelect shown.
+[10:01:38.956] Captured loop_02_creating.png
+[10:01:38.956] Loop: Creating shown (topic=gaming).
+[10:01:41.557] Captured loop_03_scorepreview.png
+[10:01:41.557] Loop: ScorePreview shown (auto-advanced after 2.5s).
+[10:01:41.610] Captured loop_04_home_end.png
+[10:01:41.610] Loop: back on Home after Post.
+[10:01:41.713] Captured idle.png
+[10:01:43.010] LOOP-WRAP[idle] cycle=1.35s identical=False bytes=10820520
+[10:01:43.505] LOOP-WRAP[walk] cycle=0.44s identical=False bytes=10820520
+[10:01:43.774] Captured walk.png
+[10:01:43.775] walk.png / walk_left.png captured (default left-facing, mid-stride).
+[10:01:45.022] LOOP-WRAP[thinking] cycle=1.2s identical=False bytes=10820520
+[10:01:45.523] Captured thinking.png
+[10:01:46.820] LOOP-WRAP[selfie_no_wrap_required] cycle=1.25s identical=False bytes=10820520
+[10:01:47.459] Captured selfie.png
+[10:01:47.515] Captured sitting.png
+[10:01:48.684] Captured sleeping.png
+[10:01:49.989] LOOP-WRAP[sleeping] cycle=2.4s identical=False bytes=10820520
+[10:02:29.992] walk_right.png NOT captured within 40s budget (natural RNG-dependent; no public facing-force API on AmbientStateMachine).

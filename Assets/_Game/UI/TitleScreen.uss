@@ -1,0 +1,131 @@
+/* Title screen (SPEC-title-screen.md §3). Pixel-native: 1 texel == 5 UI px, same
+   density contract as every other screen (Theme.uss file header). */
+
+.title-screen {
+    background-color: var(--color-title-bleed);
+}
+
+.title-keyart {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    translate: -50% 0;
+    width: 1290px;              /* 258 x 5 */
+    height: 2795px;              /* 559 x 5 */
+    background-image: url("/Assets/_Game/Art/UIPixel/title_keyart.png");
+    background-size: 1290px 2795px;   /* explicit — `auto` would render at native 258x559 */
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.title-fx-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.title-wordmark {
+    position: absolute;
+    left: 250px;                /* 50 x 5 */
+    top: 215px;                 /* 43 x 5 */
+    width: 785px;                /* 157 x 5 */
+    height: 325px;               /* 65 x 5 */
+    background-image: url("/Assets/_Game/Art/UIPixel/title_wordmark.png");
+    background-size: 785px 325px;
+    background-repeat: no-repeat;
+}
+
+/* ============================================================
+   Footer button stack — bottom-anchored column so hiding Continue
+   (no save) reflows the remaining buttons down for free.
+   ============================================================ */
+
+.title-footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 130px;      /* clears the ~102 UI px home-indicator band */
+}
+
+.title-btn-hit {
+    width: 720px;                /* 144 native */
+    margin-bottom: 60px;
+}
+
+.title-btn-hit--small {
+    width: 400px;                /* 80 native */
+    margin-bottom: 0;
+}
+
+.title-btn-hit > .btn,
+.title-btn-hit--small > .btn {
+    width: 100%;
+}
+
+/* ============================================================
+   Dialogs — confirm-overlay (destructive New Game) and
+   settings-overlay share the same .title-overlay/.title-dialog
+   shell (§3.5). Hidden by default; TitleScreenView toggles
+   display via TitleMenuModel events / settings taps.
+   ============================================================ */
+
+.title-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+}
+
+.title-dialog {
+    position: absolute;   /* overrides .sheet's left:0/right:0/bottom:0 */
+    left: 100px;
+    right: 100px;
+    top: 50%;
+    translate: 0 -50%;
+    bottom: auto;
+    padding: 100px;
+    align-items: center;
+}
+
+.title-dialog__title {
+    font-size: var(--font-title);
+    color: var(--color-text-primary);
+    -unity-font-style: bold;
+    margin-bottom: var(--space-20);
+}
+
+.title-dialog__body {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    white-space: normal;
+    -unity-text-align: middle-center;
+    margin-bottom: var(--space-32);
+}
+
+.title-dialog__row {
+    flex-direction: row;
+}
+
+.title-dialog__btn {
+    width: 420px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.title-dialog__btn > .btn {
+    width: 100%;
+}
+
+.title-version {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    margin-top: var(--space-16);
+    margin-bottom: var(--space-16);
+}

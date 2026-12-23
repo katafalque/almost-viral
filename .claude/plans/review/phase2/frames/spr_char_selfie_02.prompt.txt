@@ -1,0 +1,11 @@
+Use the image generation tool to EDIT the provided character sprite. Two reference images are attached: the front-facing pixel-art character master (identity and style authority) and selfie frame 1 (the edit target — match its pixel density, palette, rendering style, scale and position exactly; it shows her holding a blush-pink smartphone at upper-chest height, gaze down at it).
+
+TASK: Frame 2 of the 3-frame "taking a selfie" animation. Same character, same front / slight three-quarter view, same standing spot, feet planted exactly as in frame 1. Change ONLY this: the arm continues the raise — the smartphone with the soft blush-pink case is now lifted up to selfie position at head height, slightly out to her right side, screen facing her; her head tilts slightly toward the phone; expression brightens to a big confident smile, eyes open with highlights, chin up a touch — a confident selfie pose. Her left arm stays relaxed at her side with the canvas tote on that shoulder, unchanged.
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun with gold scrunchie, wispy bangs, round gold-frame glasses (same frame weight as the references), gold earring, oversized cream cable-knit sweater half-tucked, cuffed light-blue mom jeans, mustard low-top sneakers, canvas tote bag with mustard stripe, warm-taupe elliptical contact shadow under the feet, same blush-pink phone case. Same palette, same pixel density, same proportions and standing height as frame 1.
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No furniture, no effects, no sparkles, no flash glow — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show the raised phone and the new pose — do NOT draw, paint, patch, or composite anything over the generated image afterward. Character stays centered at the same position and scale as frame 1; feet on the same baseline; in-place, no travel.
+
+Save the result to selfie_02_raw.png in the working directory.

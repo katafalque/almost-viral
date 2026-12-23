@@ -1,0 +1,177 @@
+{
+  "target": "asset",
+  "mode": "create_button",
+  "prompt": "",
+  "role": "",
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/economy-pacing-v2/art-nav/work/raw/create_button_raw.png",
+  "threshold": 40,
+  "edge_threshold": 60,
+  "duration": 200,
+  "rows": 1,
+  "cols": 2,
+  "cell_size": 512,
+  "fit_scale": 0.85,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "scale_strategy": "fit",
+  "component_mode": "largest",
+  "component_padding": 6,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "create_button-1",
+    "create_button-2"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 365658,
+      "selected_component_bbox": [
+        120,
+        105,
+        792,
+        776
+      ],
+      "crop_bbox": [
+        114,
+        99,
+        798,
+        782
+      ],
+      "source_frame_size": [
+        879,
+        879
+      ],
+      "is_empty": false,
+      "subject_area": 365658,
+      "body_core_area": 274915,
+      "body_area_fraction": 0.35581207831321404,
+      "anchor_source": [
+        456.0,
+        440.5
+      ],
+      "source_edge_touch": false,
+      "output_edge_touch": false,
+      "edge_touch": false,
+      "output_size": [
+        434,
+        433
+      ],
+      "paste_position": [
+        39,
+        39
+      ],
+      "paste_clamped": false,
+      "aligned_bbox": [
+        40,
+        40,
+        472,
+        471
+      ],
+      "source_to_output_scale": 0.6353284671532846,
+      "bbox_scale_applied": true,
+      "scale_strategy": "fit",
+      "scale_changed": true
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 366176,
+      "selected_component_bbox": [
+        84,
+        105,
+        757,
+        776
+      ],
+      "crop_bbox": [
+        78,
+        99,
+        763,
+        782
+      ],
+      "source_frame_size": [
+        879,
+        879
+      ],
+      "is_empty": false,
+      "subject_area": 366176,
+      "body_core_area": 274944,
+      "body_area_fraction": 0.355849611915495,
+      "anchor_source": [
+        420.5,
+        440.5
+      ],
+      "source_edge_touch": false,
+      "output_edge_touch": false,
+      "edge_touch": false,
+      "output_size": [
+        435,
+        433
+      ],
+      "paste_position": [
+        38,
+        39
+      ],
+      "paste_clamped": false,
+      "aligned_bbox": [
+        39,
+        40,
+        472,
+        471
+      ],
+      "source_to_output_scale": 0.6353284671532846,
+      "bbox_scale_applied": true,
+      "scale_strategy": "fit",
+      "scale_changed": true
+    }
+  ],
+  "edge_touch_frames": [],
+  "source_edge_touch_frames": [],
+  "output_edge_touch_frames": [],
+  "empty_frames": [],
+  "paste_clamped_frames": [],
+  "qc_summary": {
+    "frame_count": 2,
+    "valid_frame_count": 2,
+    "empty_count": 0,
+    "edge_touch_count": 0,
+    "paste_clamped_count": 0,
+    "body_scale_mean": 0.596515586440883,
+    "output_subject_height_mean": 431.0,
+    "body_scale_cv": 2.6370396792775794e-05,
+    "anchor_x_std": 0.020193401592718985,
+    "anchor_y_std": 0.0,
+    "anchor_y_mean": 0.5011376564277589
+  },
+  "qc_config": {
+    "strict_qc": true,
+    "reject_edge_touch": false,
+    "allow_source_edge_touch": false,
+    "max_body_scale_cv": null,
+    "max_anchor_y_std": null,
+    "max_profile_scale_drift": null
+  }
+}

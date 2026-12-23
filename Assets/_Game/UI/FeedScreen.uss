@@ -1,0 +1,35 @@
+/* SPEC-ui-layout-v2.md §3.2: renamed from HomeScreen.uss — Feed is now its own
+   full-height tab (no more floating CTA / SHOP button / boost chip, all moved to
+   AppShell; no more 4:3 ".compact" shrink, the sheet is full-height at every aspect). */
+
+/* Opaque now (was transparent, showing the room through) — Feed is a real screen,
+   not a see-through overlay on Home. */
+.feed-screen {
+    background-color: var(--color-bg);
+}
+
+/* Sheet top pinned to the top-bar's own height (455px) instead of a percent —
+   consistent at every aspect ratio now that there is no 4:3 ".compact" variant. */
+.feed-screen__sheet {
+    top: 84px; /* PLAN-room-hud-v2 Phase 3: slimmed banner band (HudDockMetrics.BannerBandPx) */
+    bottom: 0;
+}
+
+.feed-screen__feed {
+    flex-grow: 1;
+}
+
+.feed-screen__feed-header {
+    flex-direction: row;
+    align-items: center;
+}
+
+.feed-screen__feed-header-label {
+    flex-grow: 1;
+}
+
+/* Bottom content padding so the last row can scroll clear of the bottom nav
+   (200) + safe-bottom (<=102) + margin — replaces the old floating-CTA clearance. */
+.feed-screen__feed > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container {
+    padding-bottom: 340px;
+}

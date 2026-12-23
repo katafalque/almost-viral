@@ -1,0 +1,55 @@
+=== GUID preservation: archived meta vs live meta (must match) ===
+spr_prop_pc_t2: PRESERVED (guid: 22d045865997b46dca62e523b7b67ae9)
+spr_prop_bed: PRESERVED (guid: ad39a5f12ac304fdda3f1749e1e4231d)
+spr_prop_chair: PRESERVED (guid: b6209546c937d456abcb4828dc904772)
+spr_prop_desk: PRESERVED (guid: 43da56c5e5ae3416180d80358f614b0e)
+spr_prop_plant: PRESERVED (guid: a95667377c53a4209b747cb519978c2c)
+spr_decor_plaque_1k: PRESERVED (guid: 5a177ffcff8c747e4b2079902fc1d276)
+spr_prop_phone_t2: PRESERVED (guid: 40072aeb5310b44f28e80db987df6223)
+spr_prop_ringlight_t2: PRESERVED (guid: 92529383b75d846acb384eceecf4b62f)
+spr_prop_mic_t2: PRESERVED (guid: 9899898c39092480cac2082b6eed39bb)
+=== Retired files GUID preservation ===
+Room/spr_room_bg Assets/_Game/Art/Pixel/Room/_retired/spr_room_bg: PRESERVED ()
+Props/spr_prop_ringlight Assets/_Game/Art/Pixel/Props/_retired/spr_prop_ringlight: PRESERVED ()
+Props/spr_prop_blanket_edge Assets/_Game/Art/Pixel/Props/_retired/spr_prop_blanket_edge: PRESERVED ()
+=== Import settings spot-checks ===
+--- Assets/_Game/Art/Pixel/Room/spr_room_shell.png.meta
+    filterMode: 0
+  spritePixelsToUnits: 1
+    textureCompression: 0
+    textureCompression: 1
+    textureCompression: 1
+    textureCompression: 0
+--- Assets/_Game/Art/Pixel/Props/spr_prop_rug.png.meta
+    filterMode: 0
+  spritePixelsToUnits: 1
+    textureCompression: 0
+    textureCompression: 1
+    textureCompression: 1
+    textureCompression: 0
+--- Assets/_Game/Art/Pixel/Props/spr_prop_pc_t2.png.meta
+    filterMode: 0
+  spritePixelsToUnits: 1
+    textureCompression: 0
+    textureCompression: 1
+    textureCompression: 1
+    textureCompression: 0
+--- Assets/_Game/Art/Pixel/Props/spr_prop_bed_front.png.meta
+    filterMode: 0
+  spritePixelsToUnits: 1
+    textureCompression: 0
+    textureCompression: 1
+    textureCompression: 1
+    textureCompression: 0
+=== Retired files GUID preservation (fixed) ===
+spr_room_bg: PRESERVED (guid: 2d7b90cf096084a66ae2374daf09ecfa)
+spr_room_floor_ext: PRESERVED (guid: 25e5e176bc45d4eeb824c6461ee2b5f9)
+spr_prop_ringlight: PRESERVED (guid: cddef3a6fb61a47ebb3897ee6133034a)
+spr_prop_blanket_edge: PRESERVED (guid: d90d517c183434fd894f17751a0b07d7)
+spr_prop_shelf_decor: PRESERVED (guid: e1c777e2903b6450bad8dbe43bd29d50)
+=== Platform override blocks (spr_room_shell) ===
+platform: DefaultTexturePlatform maxSize: 2048 format: -1 compression: 0
+platform: Standalone maxSize: 2048 format: -1 compression: 1
+platform: WebGL maxSize: 2048 format: -1 compression: 1
+platform: iOS maxSize: 2048 format: 4 compression: 0
+platform: Android maxSize: 2048 format: 4 compression: 0

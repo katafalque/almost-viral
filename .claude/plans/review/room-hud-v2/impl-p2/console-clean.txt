@@ -1,0 +1,11 @@
+Console-clean proof (post final 559-test run) - ALL severities read, including Log
+Counter: Counter({'Log': 6, 'Warning': 1})
+compile diagnostics at ANY severity: 0
+Error/Exception/Assert entries: 0
+Log | Executing IPostBuildCleanup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+Log | [TestResultCollector] Run finished: 559 total, 559 passed, 0 failed
+Log | Saving results to: /Users/alperen/Library/Application Support/Katafalk/Almost Viral/TestResults.xml
+Warning | Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+Log | [TestResultCollector] Run started: 559 test(s)
+Log | Executing IPrebuildSetup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+Log | [PipelineTestRunner] Running 559 tests (explicit tests excluded)

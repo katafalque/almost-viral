@@ -1,0 +1,9 @@
+Use the attached reference image exactly: it is the accepted ACTIVE-state "feed" nav icon, a 2x2 grid-of-tiles pixel-art glyph on a white background. It has a dark #4B2B20 outline border, and critically a dark #4B2B20 CROSS-SHAPED DIVIDER LINE running down the vertical and horizontal center, splitting the icon into four tiles. Two tiles are currently gold #F1AB23 and two are cream #F9E8C4/#FFF6E3.
+
+Generate a raw sprite sheet: exactly 1 cell (a single icon), solid flat magenta #FF00FF background filling the entire canvas with no gradients, no border, no text.
+
+Redraw this exact same icon -- identical outer silhouette, identical size, identical rounded corner bevels, and MOST IMPORTANTLY identical dark #4B2B20 cross-shaped divider line clearly separating the four tiles (do not thin it, do not lose it, do not merge the tiles together). The only change: this is now the INACTIVE/UNSELECTED state, so recolor all four tile interiors (everything that was gold or cream) to ONE single flat muted tone #D1BD9B, completely flat, no shading, no gradient. The outline AND the internal cross divider both stay dark #4B2B20, unchanged, crisp, and clearly visible against the muted tile fill.
+
+Chunky hard-edged low-resolution pixel art, native 16x16 pixel grid scaled up, large crisp flat square blocks, no anti-aliasing, no dithering, no texture noise.
+
+Restate: solid magenta #FF00FF background, one icon only, centered, occupying about 60% of the canvas with magenta padding, exact same silhouette and divider structure as the reference, only two colors in the icon itself (#4B2B20 outline+divider, #D1BD9B flat tile fill).

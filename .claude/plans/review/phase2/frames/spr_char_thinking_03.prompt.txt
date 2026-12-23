@@ -1,0 +1,11 @@
+Use the image generation tool to EDIT the provided character sprite. Two reference images are attached: the front-facing pixel-art character master (identity and style authority) and thinking frame 2 (pose, rendering family and registration baseline — match its pixel density, palette, rendering style, scale and position exactly).
+
+TASK: Frame 3 (final frame) of a short "thinking / pondering" loop; this frame loops back into frame 1, where her eyes are open looking up-left. Same character, same front / slight three-quarter view, same standing spot, feet planted exactly as in frame 2. Keep the SAME pondering pose: right hand raised to her chin, index finger resting on her cheek near the chin, elbow bent, left arm relaxed at her side with the canvas tote on that shoulder. Change ONLY this: she blinks — both eyes fully CLOSED with soft downward lash curves visible behind the glasses lenses; her head tilt eases back toward the neutral slight tilt of frame 1; her lips relax from the pursed shape into a soft neutral resting mouth. Everything else stays identical to frame 2. She holds NOTHING — no phone.
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun with gold scrunchie, wispy bangs, round gold-frame glasses (same frame weight as the references), gold earring, oversized cream cable-knit sweater half-tucked, cuffed light-blue mom jeans, mustard low-top sneakers, canvas tote bag with mustard stripe, warm-taupe elliptical contact shadow under the feet. Same palette, same pixel density, same proportions (~4.5 heads tall, standing height identical to frame 2).
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No furniture, no effects, no thought bubble, no thought dots, no question marks, no sparkles — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show both eyes fully closed — do NOT draw, paint, patch, or composite closed eyelids or anything else over the generated image afterward. Character stays centered at the same position and scale as frame 2; feet on the same baseline; in-place, no travel.
+
+Save the result to think_03_raw.png in the working directory.

@@ -1,0 +1,52 @@
+{
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/pc_t2_cell.png",
+  "rows": 1,
+  "cols": 1,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "spr-prop-pc-t2",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        369,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        7,
+        148,
+        325,
+        318
+      ],
+      "padded_crop_bbox": [
+        0,
+        140,
+        333,
+        326
+      ],
+      "edge_touch": false,
+      "output_size": [
+        333,
+        186
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear_fix_t2/spr-prop-pc-t2/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

@@ -1,0 +1,163 @@
+{
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/raw/plaques_r2.png",
+  "rows": 2,
+  "cols": 2,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "spr-decor-plaque-1k",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        190,
+        77,
+        421,
+        464
+      ],
+      "padded_crop_bbox": [
+        182,
+        69,
+        429,
+        472
+      ],
+      "edge_touch": false,
+      "output_size": [
+        247,
+        403
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/plaques/spr-decor-plaque-1k/prop.png"
+    },
+    {
+      "index": 1,
+      "label": "spr-decor-plaque-10k",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        83,
+        77,
+        314,
+        464
+      ],
+      "padded_crop_bbox": [
+        75,
+        69,
+        322,
+        472
+      ],
+      "edge_touch": false,
+      "output_size": [
+        247,
+        403
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/plaques/spr-decor-plaque-10k/prop.png"
+    },
+    {
+      "index": 2,
+      "label": "spr-decor-plaque-100k",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        190,
+        39,
+        421,
+        427
+      ],
+      "padded_crop_bbox": [
+        182,
+        31,
+        429,
+        435
+      ],
+      "edge_touch": false,
+      "output_size": [
+        247,
+        404
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/plaques/spr-decor-plaque-100k/prop.png"
+    },
+    {
+      "index": 3,
+      "label": "spr-decor-plaque-1m",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        83,
+        39,
+        314,
+        427
+      ],
+      "padded_crop_bbox": [
+        75,
+        31,
+        322,
+        435
+      ],
+      "edge_touch": false,
+      "output_size": [
+        247,
+        404
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/plaques/spr-decor-plaque-1m/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

@@ -1,0 +1,13 @@
+Phase 5.2 save byte-copy protocol (HARD RULE) — 2026-08-25
+
+Live save (productName "Almost Viral"):
+  /Users/alperen/Library/Application Support/Katafalk/Almost Viral/savegame.json
+  BEFORE Play session : 3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62  (schema v5, byte-copied to session scratchpad)
+  AFTER Play, pre-restore (dirty from session): 7346e95c5237a71374ebc58aa1c54dd756e5e65ef3fc39c59a36dbf3673e5a55
+  AFTER restore       : 3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62  (bit-identical to BEFORE)
+
+Stale legacy save (pre-rename productName "Influencer Tycoon") — located during the session,
+identified as stale (schema v4, mtime 2026-08-23), NEVER opened by the running game, untouched:
+  /Users/alperen/Library/Application Support/Katafalk/Influencer Tycoon/savegame.json
+  session start: 5eceff945c9fa29e682c2041f08c7a1f8489a1382212267f7a7a7e515466c0e2
+  session end  : 5eceff945c9fa29e682c2041f08c7a1f8489a1382212267f7a7a7e515466c0e2  (identical; matches 5.1's recorded SHA)

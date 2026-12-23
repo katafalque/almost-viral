@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 811eac577cab94a28a6ab2f46e6e93e6, type: 3}
+  m_Name: ms_10k
+  m_EditorClassIdentifier: Game.Data::Game.Data.MilestoneSO
+  _id: ms_10k
+  _followerThreshold: 10000
+  _title: Trend Setter
+  _cardHeadline: 10,000 FOLLOWERS
+  _flavorText: The algorithm knows your name now.
+  _cashBonus: 2500
+  _decorSpriteId: decor_plaque_10k
+  _decorSprite: {fileID: 21300000, guid: 4d87f10bacfef4746a9380eb507ab8c0, type: 3}
+  _decorAnchorRoomPx: {x: 232, y: 266}
+  _decorPaintOrder: 5
+  _cardIcon: {fileID: 0}

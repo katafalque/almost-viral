@@ -1,0 +1,52 @@
+{
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/raw/chair.png",
+  "rows": 1,
+  "cols": 1,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "spr-prop-chair",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        240,
+        118,
+        775,
+        894
+      ],
+      "padded_crop_bbox": [
+        232,
+        110,
+        783,
+        902
+      ],
+      "edge_touch": false,
+      "output_size": [
+        551,
+        792
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/chair/spr-prop-chair/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

@@ -1,0 +1,11 @@
+Use the image generation tool to EDIT the provided character sprite. Two reference images are attached: the front-facing pixel-art character master (identity and style authority) and selfie frame 2 (the edit target — match its pixel density, palette, rendering style, scale and position exactly; it shows her holding a blush-pink smartphone raised to selfie position at head height, big smile).
+
+TASK: Frame 3 of the 3-frame "taking a selfie" animation — the SNAP moment. Same character, same front / slight three-quarter view, same standing spot, feet planted exactly as in frame 2. The raised right arm and the blush-pink smartphone stay EXACTLY where they are in frame 2 (selfie position, screen toward her). Change ONLY this: her free left hand comes up to chest/shoulder height making a small peace sign (two fingers in a V); she winks — one eye closed in a cheerful wink, the other open with a highlight — with a big joyful grin; head keeps the same slight tilt. The canvas tote stays on that left shoulder, strap unchanged, bag hanging as before.
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun with gold scrunchie, wispy bangs, round gold-frame glasses (same frame weight as the references), gold earring, oversized cream cable-knit sweater half-tucked, cuffed light-blue mom jeans, mustard low-top sneakers, canvas tote bag with mustard stripe, warm-taupe elliptical contact shadow under the feet, same blush-pink phone case. Same palette, same pixel density, same proportions and standing height as frame 2.
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No furniture, no effects, no sparkles, no flash glow, no motion lines — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show the wink and the peace sign — do NOT draw, paint, patch, or composite anything over the generated image afterward. Character stays centered at the same position and scale as frame 2; feet on the same baseline; in-place, no travel.
+
+Save the result to selfie_03_raw.png in the working directory.

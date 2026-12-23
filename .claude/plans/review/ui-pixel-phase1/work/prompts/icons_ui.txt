@@ -1,0 +1,4 @@
+Use the image generation tool. Draw: SIX tiny pixel-art UI icons arranged in a 3-column by 2-row grid, generously spaced apart on the transparent canvas, all six at the SAME chunky pixel density, each simple and bold with a dark warm brown #5C412D outline:
+Row 1: (1) heart OUTLINE only, hollow center; (2) heart FILLED solid coral-pink #D9576B with one lighter highlight pixel; (3) paper-plane share icon tilted up-right, cream #EFE5D0 fill.
+Row 2: (4) bold plus sign, mustard #E8A33D fill; (5) person profile bust (head and shoulders), cream fill; (6) small blank calendar page, cream fill with terracotta #C67F60 top strip and two tiny binder rings - completely BLANK page, no numbers.
+No text or numbers anywhere.

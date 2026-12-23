@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30d7de00eca0c4eddb1b6fa2ce8a57a7, type: 3}
+  m_Name: OpportunityCard_PinComment
+  m_EditorClassIdentifier: Game.Data::Game.Data.OpportunityCardSO
+  _id: card_pin_comment
+  _title: Pin a comment that starts an argument.
+  _bodyText: Engagement bait, and it costs you a little of the room's goodwill.
+  _weight: 0.7
+  _triggers: 0
+  _requiredFormatId: 
+  _minFollowers: 0
+  _maxFollowers: 0
+  _deltaCreativity: 0
+  _deltaVisuals: -1
+  _deltaProduction: -1
+  _deltaEngagement: 2
+  _reachPercent: 0
+  _isSkip: 0

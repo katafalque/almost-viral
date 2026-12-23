@@ -1,0 +1,96 @@
+/* "Live post" screen (Phase 2 §3), mapped onto the existing
+   filming/editing creation beat — see CreatingScreenView.cs doc
+   comment for the data-flag reasoning (no day/like/follower-gain
+   data exists at this pre-publish stage, so those slots are
+   substituted with real Pose/Progress-driven content instead of
+   fabricated numbers). No 3D viewport on this screen, per design
+   ("looking at their phone inside the phone"). */
+
+/* No background-color: the shared RoomDioramaView (SPEC-pixel-pivot-phase4 §2)
+   paints below every screen and must show through. */
+
+/* §6.3 (SPEC-pixel-pivot-phase4, ORCHESTRATOR-APPROVED deviation from the
+   PLAN-ui-redesign layout): label/card pulled up so the card clears the
+   diorama's character band (22.8%-56.8% of screen height at 1290x2796),
+   letting the selfie animation show fully behind/below the publishing card
+   during the Creating flow. Revert to top:111px / top:155px / aspect-ratio:1
+   to restore the original layout (4 lines). */
+.creating-screen__label {
+    position: absolute;
+    left: var(--space-20);
+    top: 300px; /* x5 (defect 1) */
+}
+
+.creating-screen__card {
+    position: absolute;
+    left: var(--space-20);
+    right: var(--space-20);
+    top: 500px; /* x5 (defect 1) */
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_panel_frame.png");
+    background-size: auto;
+    -unity-slice-left: 8;
+    -unity-slice-top: 8;
+    -unity-slice-right: 8;
+    -unity-slice-bottom: 8;
+    -unity-slice-scale: 5px;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.creating-screen__card-header {
+    height: 300px; /* x5 (defect 1) */
+    flex-direction: row;
+    align-items: center;
+    padding-left: var(--space-16);
+    padding-right: var(--space-16);
+}
+
+.creating-screen__avatar {
+    margin-right: var(--space-8);
+}
+
+.creating-screen__avatar-glyph {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_profile.png");
+}
+
+.creating-screen__media {
+    /* height intentionally NOT scaled (defect-1 revision) — this is a plain-color
+       placeholder box with generous headroom (380px), already comfortably larger
+       than the media-icon it contains even after that icon's 5x fix below (120px);
+       x5-ing it too (1900px) would overflow the 2796px reference screen for no
+       visual gain. See Theme.uss file header for the general rule. */
+    aspect-ratio: auto;
+    height: 380px;
+    background-color: var(--color-thumb);
+    align-items: center;
+    justify-content: center;
+}
+
+.creating-screen__media-icon {
+    /* Displays the real topic icon (CreatingScreenView.Bind), native 24x24 —
+       sized to that texture's native size x5 (defect 1: "topic icons 24px->120px"),
+       not a blind x5 of the old 48px placeholder size. */
+    width: 120px;
+    height: 120px;
+    -unity-background-image-tint-color: var(--color-text-secondary);
+    -unity-background-scale-mode: scale-to-fit;
+    margin-bottom: var(--space-8);
+}
+
+.creating-screen__pose-badge {
+    position: absolute;
+    left: 60px; /* x5 (defect 1) */
+    top: 60px; /* x5 (defect 1) */
+}
+
+.creating-screen__footer {
+    padding-left: var(--space-16);
+    padding-right: var(--space-16);
+    padding-top: 70px; /* x5 (defect 1) */
+    padding-bottom: var(--space-16);
+}
+
+.creating-screen__flavor {
+    margin-bottom: var(--space-8);
+}

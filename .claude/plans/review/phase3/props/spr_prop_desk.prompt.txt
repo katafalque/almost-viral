@@ -1,0 +1,14 @@
+Use the image generation tool to create a pixel-art game sprite of a COZY STREAMER DESK WITH COMPUTER, straight-on front view.
+
+The THIRD attached image is my previous attempt — treat it as the LAYOUT AND DESIGN REFERENCE: same wood desk, same monitor with soft sage-mint screen and simple interface blocks, same small keyboard, same terracotta mug on the right, same thin mustard LED accent strip under the desktop front edge, same soft contact shadow, same palette, same pixel style. Reproduce it with ONLY these two fixes:
+
+FIX 1 — PROPORTIONS: the desk is much NARROWER. The desktop is only slightly wider than the monitor (the monitor plus the mug nearly fill the desktop). The overall sprite is TALLER than it is wide — total height about 1.15x total width. Compact cozy desk, not a long table.
+
+FIX 2 — SHADOW: the contact shadow is a small soft warm-taupe ellipse tucked directly under the desk footprint, symmetric, not offset to any side, low contrast.
+
+Everything else stays identical to the reference: design, colors, materials, straight-on view, hue-shifted 2-3 tone ramps.
+STYLE (both attached reference images are law): the first attached image is the pixel-art style master — match its pixel density feel, deliberate pixel clusters, hard edges, and hue-shifted 2-3 tone shading ramps per material exactly. The second attached image is the game's room background — this prop must look NATIVE to that room: same muted cozy palette family (sage-green wall #959785, warm oak wood #875E40-#A2724D, dusty terracotta #B87253, muted cream, mustard accents), same flat even lighting, saturation one small step ABOVE the room but still muted (the player character owns the most saturated colors — this prop must not out-pop a character). Clean modern stylized pixel art. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi, no dithering except deliberate texture. Never pure black or pure white fills. Straight-on diorama view exactly like the room background — camera at eye level, NO perspective, NO 3/4 top-down angle, NO vanishing lines.
+
+CONSTRAINTS: isolated subject on a fully TRANSPARENT background — no floor, no wall, no room, no characters, no people, no text. The image_gen output must itself be final — do NOT draw, paint, patch, or composite anything over the generated image afterward.
+
+Save the result to desk2_raw.png in the working directory.

@@ -1,0 +1,40 @@
+Deterministic timeline evidence — PLAN-room-hud-v2 Phase 5.1 (investigation-only)
+Produced 2026-08-25 by unity-implementer via Unity Pipeline `eval_file` (in-memory Roslyn,
+warm Editor 6000.5.5f1, NO Play mode, NO project files touched). Harness drove the real
+shipped APIs: Game.Core.{GameClock, GameState, EnergyService, PacingService, GameTime,
+DayCycleConfig} and Game.Presentation.Character.{LocalTimeNightWindow, GameClockNightWindow,
+AmbientStateMachine} with shipped balance values (32.0 s/day, 8 ticks/day, energy 100/50/7,
+SleepMaxTicks 64, SleepClockSpeed 2.0 — the DataValidationTests-pinned asset values).
+Harness source archived alongside: rhythm_harness_archived.cs (was run from scratchpad,
+never inside Assets/).
+
+=== TIMELINE A: 'allocating effort at 00:00' (Spec B §8 greedy-move path, real Core APIs) ===
+  Player on Home at 21:00(tick 23, tod 7, night=True) — GAME NIGHT. Energy=64 >= CostPerPost(50) => CtaMode=CREATE (only gate is energy; UIRootController.OnCreateClicked:679 has NO time-of-day check).
+  [+] tapped at 21:00 -> Create modal opens, Clock.IsPaused=true. BeginCreation() has no time gate (SimulationFacade.cs:318).
+  Player deliberates 10 real minutes on Concept: clock still 21:00(tick 23, tod 7, night=True) (Advance() returns at GameClock.cs:53 while paused).
+  COMMIT Concept (+3h)  -> 00:00(tick 24, tod 0, night=True)  energy=71 (regen rode Ticked)  <-- PRODUCTION ALLOCATION SCREEN IS NOW OPEN AT 00:00
+  Player allocates effort sliders for 5 real minutes at midnight: clock pinned at 00:00(tick 24, tod 0, night=True).
+  COMMIT Production (+3h) -> 03:00(tick 25, tod 1, night=True)  energy=78
+  COMMIT Polish (+3h)   -> 06:00(tick 26, tod 2, night=False)  energy=85  -> publish at 06:00; k=0 (burnout is the only sanction)
+
+=== TIMELINE B: mechanical 'asleep at 09:00' — low-energy REST during the day (SleepFlowState.TickAsleep exit conditions replicated verbatim from SleepFlowState.cs:96-109) ===
+  At 09:00(tick 11, tod 3, night=False): energy=20 (<50). IsBedAvailable (UIRootController.cs:762-768) = night(False) || low(True) = True -> REST/bed tap accepted AT 09:00.
+  Asleep from 09:00(tick 11, tod 3, night=False) — clock runs at SleepClockSpeed 2.0 (2 real s/tick):
+    ...asleep through 12:00(tick 12, tod 4, night=False)  energy=27
+    ...asleep through 15:00(tick 13, tod 5, night=False)  energy=34
+    ...asleep through 18:00(tick 14, tod 6, night=False)  energy=41
+    ...asleep through 21:00(tick 15, tod 7, night=True)  energy=48
+    ...asleep through 00:00(tick 16, tod 0, night=True)  energy=55
+    ...asleep through 03:00(tick 17, tod 1, night=True)  energy=62
+    ...asleep through 06:00(tick 18, tod 2, night=False)  energy=69
+  WAKE at 06:00(tick 18, tod 2, night=False) energy=69 (atWake=True, full=False, capped=False) after 7 ticks = 14s real
+  => the character IS asleep at 09:00 (entry moment) and stays asleep through midday/evening/night to 06:00 — Spec B §5 clause 2's intended 'sleep away the rest of the day'.
+
+=== TIMELINE B-EDGE: REST tapped exactly at the 06:00 wake tick ===
+  At 06:00(tick 10, tod 2, night=False): bed available (night=False || low=True), but TickAsleep's FIRST check finds atWake=True -> instant wake, 0 ticks slept, 0 energy restored (empty 'Good morning' — card suppressed by ShowSleepSummary's HasContent guard, UIRootController.cs:1011-1013).
+
+=== TIMELINE C: ambient 'sleeping at 09:00' — the pose authority is DEVICE local time (UIRootController.cs:146 LocalTimeNightWindow, polled 1 Hz at :1500-1504), NOT the game clock ===
+  LocalTimeNightWindow.IsNight: 23:30 device -> True; 01:21 device -> True; 14:00 device -> False
+  Playing at device 23:30 while game clock reads 09:00(tick 3, tod 3, night=False): AmbientStateMachine.Current = Sleeping  <-- CHARACTER SLEEPING AT GAME 09:00, HUD chip shows 'D0 09:00' + sun glyph
+  Converse: game clock at 21:00(tick 15, tod 7, night=True) (GAME night, moon glyph on chip) but device 14:00: Current = Idle — character never sleeps at game night during daytime play.
+  GameClockNightWindow (used ONLY for the bed gate, UIRootController.cs:765): tick 3 -> False; tick 15 -> True — the game-clock authority exists but the ambient pose was never switched to it.

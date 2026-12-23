@@ -1,0 +1,566 @@
+using System;
+using System.Collections.Generic;
+using Game.Core;
+using Game.Core.Saves;
+using Game.Core.Saves.Json;
+using Game.Presentation;
+using NUnit.Framework;
+
+namespace Game.Tests
+{
+    // SPEC-energy.md §9 (tests 1-10, 12-24; test 11 is AmbientStateMachineTests).
+    public class EnergyTests
+    {
+        private static List<TopicDef> Topics() => new List<TopicDef>
+        {
+            new TopicDef("gaming", 1.10f, 1.00f),
+            new TopicDef("cooking", 1.00f, 1.00f),
+            new TopicDef("fitness", 0.95f, 1.00f),
+        };
+
+        private static CreatorProfile Profile() => new CreatorProfile
+        {
+            StartingFollowers = 100,
+            CreativityBaseline = 6.0,
+            VisualsBaseline = 5.6,
+            ScoreVariance = 4.0,
+        };
+
+        private static EnergyService MakeEnergyService(int energy, EnergyConfig cfg)
+        {
+            var state = new GameState { Energy = energy };
+            var clock = new GameClock(5.0, 8);
+            return new EnergyService(state, cfg, clock);
+        }
+
+        private static SimulationFacade MakeEnergyFacade(GameState state, EnergyConfig energyCfg = null, TrendConfig trends = null)
+        {
+            return new SimulationFacade(state, BalanceConfig.Default(), Profile(), Topics(),
+                EconomyConfig.Default(), null, trends, energyCfg ?? EnergyConfig.Default());
+        }
+
+        private static GameState CloneState(GameState s)
+        {
+            var clone = new GameState
+            {
+                SchemaVersion = s.SchemaVersion,
+                Seed = s.Seed,
+                Followers = s.Followers,
+                Cash = s.Cash,
+                Energy = s.Energy,
+                NextPostIndex = s.NextPostIndex,
+                ClockTotalTicks = s.ClockTotalTicks,
+                OwnedGearIds = new List<string>(s.OwnedGearIds),
+                RecentTopicIds = new List<string>(s.RecentTopicIds),
+                Posts = new List<ContentPiece>(),
+            };
+            foreach (ContentPiece p in s.Posts) clone.Posts.Add(ClonePost(p));
+            return clone;
+        }
+
+        private static ContentPiece ClonePost(ContentPiece p)
+        {
+            return new ContentPiece
+            {
+                PostIndex = p.PostIndex,
+                TopicId = p.TopicId,
+                Creativity = p.Creativity,
+                Freshness = p.Freshness,
+                Visuals = p.Visuals,
+                ScoreSum = p.ScoreSum,
+                RngFactor = p.RngFactor,
+                PublishTickAbsolute = p.PublishTickAbsolute,
+                TotalLikesTarget = p.TotalLikesTarget,
+                DailyLikes = (int[])p.DailyLikes.Clone(),
+                TickLikes = p.TickLikes != null ? (int[])p.TickLikes.Clone() : null,
+                LikesSoFar = p.LikesSoFar,
+                FollowersGained = p.FollowersGained,
+                PendingFollowerFraction = p.PendingFollowerFraction,
+                CashEarned = p.CashEarned,
+                PendingCashMicros = p.PendingCashMicros,
+                WasOnTrend = p.WasOnTrend,
+                TrendBonusLikes = p.TrendBonusLikes,
+                DaysCompleted = p.DaysCompleted,
+            };
+        }
+
+        // SPEC-energy.md §9 test 19 (W-E14) fixture: seed 12345, followers 137, cash 342,
+        // clockTotalTicks 41, energy 30, post0 as tabulated.
+        private static GameState BuildWorkedExampleFixture(int publishTickAbsolute = 12)
+        {
+            var post0 = new ContentPiece
+            {
+                PostIndex = 0,
+                TopicId = "gaming",
+                Creativity = 7,
+                Freshness = 10,
+                Visuals = 6,
+                ScoreSum = 23,
+                RngFactor = 0.9612345678901234,
+                PublishTickAbsolute = publishTickAbsolute,
+                TotalLikesTarget = 412,
+                DailyLikes = new[] { 87, 111, 68, 45, 31, 21, 15, 11, 7, 5, 4, 3, 2, 2 },
+                LikesSoFar = 296,
+                FollowersGained = 22,
+                PendingFollowerFraction = 0.42187500000000011,
+                CashEarned = 18,
+                PendingCashMicros = 658500,
+                WasOnTrend = false,
+                TrendBonusLikes = 0,
+                DaysCompleted = 3,
+            };
+            post0.TickLikes = LikeCurve.SplitTicks(post0.DailyLikes, 8);
+
+            return new GameState
+            {
+                Seed = 12345,
+                Followers = 137,
+                Cash = 342,
+                Energy = 30,
+                NextPostIndex = 1,
+                ClockTotalTicks = 41,
+                Posts = new List<ContentPiece> { post0 },
+            };
+        }
+
+        // ---- Energy core (tests 1-8) ----
+
+        [Test]
+        public void Regen_AddsOnePerTick()
+        {
+            EnergyConfig cfg = EnergyConfig.Default();
+            var state = new GameState { Energy = 40 };
+            var clock = new GameClock(5.0, 8);
+            var energy = new EnergyService(state, cfg, clock);
+
+            clock.AdvanceTicks(10);
+
+            Assert.AreEqual(50, energy.Current);
+        }
+
+        [Test]
+        public void Regen_ClampsAtMaxAndDiscardsOverflow()
+        {
+            EnergyConfig cfg = EnergyConfig.Default();
+            var state = new GameState { Energy = 96 };
+            var clock = new GameClock(5.0, 8);
+            var energy = new EnergyService(state, cfg, clock);
+
+            clock.AdvanceTicks(10);
+
+            Assert.AreEqual(100, energy.Current);
+        }
+
+        [Test]
+        public void Spend_FourPostsDrainsFullBar()
+        {
+            var state = new GameState { Seed = 1, Followers = 100 };
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            int[] expected = { 75, 50, 25, 0 };
+            for (int i = 0; i < 4; i++)
+            {
+                PublishAttempt attempt = facade.TryPublishPost("gaming");
+                Assert.IsTrue(attempt.Success, $"attempt {i} should succeed");
+                Assert.AreEqual(expected[i], facade.Energy.Current);
+            }
+        }
+
+        [Test]
+        public void Spend_FifthPostBlocked()
+        {
+            var state = new GameState { Seed = 1, Followers = 100 };
+            SimulationFacade facade = MakeEnergyFacade(state);
+            for (int i = 0; i < 4; i++) facade.TryPublishPost("gaming");
+
+            PublishAttempt attempt = facade.TryPublishPost("gaming");
+
+            Assert.IsFalse(attempt.Success);
+            Assert.AreEqual(PublishBlockReason.InsufficientEnergy, attempt.Reason);
+            Assert.AreEqual(25, attempt.Shortfall);
+            Assert.AreEqual(0, facade.Energy.Current);
+            Assert.AreEqual(4, state.Posts.Count);
+            Assert.AreEqual(4, state.NextPostIndex);
+        }
+
+        [Test]
+        public void Spend_BlockedOneShortThenAllowedAfterOneTick()
+        {
+            var state = new GameState { Seed = 1, Followers = 100, Energy = 24 };
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            PublishAttempt blocked = facade.TryPublishPost("gaming");
+            Assert.IsFalse(blocked.Success);
+            Assert.AreEqual(1, blocked.Shortfall);
+
+            facade.Clock.AdvanceTicks(1);
+            Assert.AreEqual(25, facade.Energy.Current);
+
+            PublishAttempt ok = facade.TryPublishPost("gaming");
+            Assert.IsTrue(ok.Success);
+            Assert.AreEqual(0, facade.Energy.Current);
+        }
+
+        [Test]
+        public void TicksToAfford_ExactValues()
+        {
+            EnergyConfig cfg = EnergyConfig.Default();
+
+            Assert.AreEqual(25, MakeEnergyService(0, cfg).TicksToAfford());
+            Assert.AreEqual(1, MakeEnergyService(24, cfg).TicksToAfford());
+            Assert.AreEqual(0, MakeEnergyService(25, cfg).TicksToAfford());
+            Assert.AreEqual(100, MakeEnergyService(0, cfg).TicksToAfford(4));
+        }
+
+        [Test]
+        public void PublishPost_ThrowsWhenBlocked()
+        {
+            var state = new GameState { Seed = 1, Followers = 100, Energy = 0 };
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            Assert.Throws<InvalidOperationException>(() => facade.PublishPost("gaming"));
+        }
+
+        [Test]
+        public void EnergyDisabled_WhenNoConfigSupplied()
+        {
+            var state = new GameState { Seed = 1, Followers = 100 };
+            var facade = new SimulationFacade(state, BalanceConfig.Default(), Profile(), Topics());
+
+            Assert.IsNull(facade.Energy);
+
+            for (int i = 0; i < 10; i++)
+            {
+                PublishAttempt attempt = facade.TryPublishPost("gaming");
+                Assert.IsTrue(attempt.Success);
+            }
+
+            Assert.AreEqual(GameState.EnergyUnset, state.Energy);
+        }
+
+        // ---- Sleep (Core-side arithmetic only) (tests 9-10) ----
+
+        [Test]
+        public void SleepTargetTicks_FromEmpty_ClampsToSleepMaxTicks()
+        {
+            EnergyConfig cfg = EnergyConfig.Default();
+            EnergyService energy = MakeEnergyService(0, cfg);
+
+            Assert.AreEqual(64, energy.SleepTargetTicks());
+        }
+
+        [Test]
+        public void SleepTargetTicks_NearFull()
+        {
+            EnergyConfig cfg = EnergyConfig.Default();
+            var state = new GameState { Energy = 90 };
+            var clock = new GameClock(5.0, 8);
+            var energy = new EnergyService(state, cfg, clock);
+
+            Assert.AreEqual(10, energy.SleepTargetTicks());
+
+            clock.AdvanceTicks(10);
+            Assert.AreEqual(100, energy.Current);
+        }
+
+        // ---- Catch-up: ticks & boundaries (tests 12-15) ----
+
+        [Test]
+        public void TicksFor_TenSeconds()
+        {
+            var state = new GameState { Seed = 1, Followers = 100, Energy = 50 };
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            CatchUpSummary summary = facade.CatchUp(10_000);
+
+            Assert.AreEqual(16, summary.TicksAdvanced);
+            Assert.IsFalse(summary.WasCapped);
+        }
+
+        [Test]
+        public void TicksFor_ExactlyAtCap()
+        {
+            var state = new GameState { Seed = 1, Followers = 100, Energy = 0 };
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            CatchUpSummary summary = facade.CatchUp(40_000);
+
+            Assert.AreEqual(64, summary.TicksAdvanced);
+            Assert.IsFalse(summary.WasCapped, "raw == cap is not capped");
+        }
+
+        [Test]
+        public void TicksFor_TwoHours_Caps()
+        {
+            var state = new GameState { Seed = 1, Followers = 100, Energy = 0 };
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            CatchUpSummary summary = facade.CatchUp(7_200_000);
+
+            Assert.AreEqual(64, summary.TicksAdvanced);
+            Assert.IsTrue(summary.WasCapped);
+            Assert.AreEqual(64, summary.EnergyRestored);
+        }
+
+        [Test]
+        public void TicksFor_SubTick_And_Negative()
+        {
+            var stateA = new GameState { Seed = 1, Followers = 100, Energy = 50 };
+            SimulationFacade facadeA = MakeEnergyFacade(stateA);
+            CatchUpSummary summaryA = facadeA.CatchUp(300);
+            Assert.IsFalse(summaryA.HasContent);
+            Assert.AreEqual(0, facadeA.Clock.TotalTicks);
+
+            var stateB = new GameState { Seed = 1, Followers = 100, Energy = 50 };
+            SimulationFacade facadeB = MakeEnergyFacade(stateB);
+            CatchUpSummary summaryB = facadeB.CatchUp(-5_000);
+            Assert.IsFalse(summaryB.HasContent);
+            Assert.AreEqual(0, facadeB.Clock.TotalTicks);
+        }
+
+        // ---- Catch-up: determinism (tests 16-18) ----
+
+        [Test]
+        public void CatchUp_IsTickForTickIdenticalToOnlinePlay()
+        {
+            GameState baseState = BuildWorkedExampleFixture();
+            GameState stateA = CloneState(baseState);
+            GameState stateB = CloneState(baseState);
+            BalanceConfig cfg = BalanceConfig.Default();
+
+            SimulationFacade facadeA = MakeEnergyFacade(stateA);
+            SimulationFacade facadeB = MakeEnergyFacade(stateB);
+
+            facadeA.CatchUp(10_000);
+            for (int i = 0; i < 16; i++) facadeB.Advance(facadeB.Clock.RealSecondsPerTick);
+
+            Assert.AreEqual(facadeA.Clock.TotalTicks, facadeB.Clock.TotalTicks);
+
+            string jsonA = WriteEnvelope(stateA, cfg);
+            string jsonB = WriteEnvelope(stateB, cfg);
+            Assert.AreEqual(jsonA, jsonB);
+        }
+
+        [Test]
+        public void CatchUp_IsAPureFunctionOfStateAndElapsed()
+        {
+            GameState baseState = BuildWorkedExampleFixture();
+            GameState stateA = CloneState(baseState);
+            GameState stateB = CloneState(baseState);
+            BalanceConfig cfg = BalanceConfig.Default();
+
+            SimulationFacade facadeA = MakeEnergyFacade(stateA);
+            SimulationFacade facadeB = MakeEnergyFacade(stateB);
+
+            CatchUpSummary sA = facadeA.CatchUp(10_000);
+            CatchUpSummary sB = facadeB.CatchUp(10_000);
+
+            Assert.AreEqual(sA.LikesGained, sB.LikesGained);
+            Assert.AreEqual(sA.CashEarned, sB.CashEarned);
+            Assert.AreEqual(sA.FollowersGained, sB.FollowersGained);
+            Assert.AreEqual(sA.EnergyRestored, sB.EnergyRestored);
+            Assert.AreEqual(sA.PostsCompleted, sB.PostsCompleted);
+
+            Assert.AreEqual(WriteEnvelope(stateA, cfg), WriteEnvelope(stateB, cfg));
+        }
+
+        [Test]
+        public void CatchUp_RotatesTrendsCorrectlyAcrossCycles()
+        {
+            var state = new GameState { Seed = 999, Followers = 100, ClockTotalTicks = 40, Energy = 50 };
+            BalanceConfig cfg = BalanceConfig.Default();
+            TrendConfig trendCfg = TrendConfig.Default();
+            List<TopicDef> topics = Topics();
+            var ids = new List<string>();
+            foreach (TopicDef t in topics) ids.Add(t.Id);
+
+            SimulationFacade facade = MakeEnergyFacade(state, trends: trendCfg);
+            Assert.AreEqual(0, facade.Trends.CycleIndex);
+
+            int trendChangedCount = 0;
+            facade.TrendChanged += (n, p) => trendChangedCount++;
+
+            facade.CatchUp(40_000);
+
+            Assert.AreEqual(104, facade.Clock.TotalTicks);
+            Assert.AreEqual(13, facade.Clock.CurrentDay);
+            Assert.AreEqual(1, facade.Trends.CycleIndex);
+            Assert.AreEqual(TrendSelector.TrendForCycle(999, 1, ids, trendCfg), facade.Trends.CurrentTopicId);
+            Assert.AreEqual(1, trendChangedCount);
+        }
+
+        // ---- Catch-up: the binding worked example (W-E14) (tests 19-20) ----
+
+        [Test]
+        public void CatchUp_WorkedExample_ProducesExactSummary()
+        {
+            GameState state = BuildWorkedExampleFixture();
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            CatchUpSummary summary = facade.CatchUp(10_000);
+
+            Assert.AreEqual(16, summary.TicksAdvanced, "TicksAdvanced");
+            Assert.AreEqual(2, summary.DaysAdvanced, "DaysAdvanced");
+            Assert.IsFalse(summary.WasCapped);
+            Assert.AreEqual(61, summary.LikesGained, "LikesGained");
+            Assert.AreEqual(5, summary.CashEarned, "CashEarned");
+            Assert.AreEqual(7, summary.FollowersGained, "FollowersGained");
+            Assert.AreEqual(16, summary.EnergyRestored, "EnergyRestored");
+            Assert.AreEqual(0, summary.PostsCompleted, "PostsCompleted");
+
+            Assert.AreEqual(357, state.Posts[0].LikesSoFar, "LikesSoFar after");
+            Assert.AreEqual(347, state.Cash, "Cash after");
+            Assert.AreEqual(144, state.Followers, "Followers after");
+            Assert.AreEqual(46, facade.Energy.Current, "Energy after");
+        }
+
+        [Test]
+        public void CatchUp_CompletesPostsAndCountsThem()
+        {
+            GameState state = BuildWorkedExampleFixture(publishTickAbsolute: 41 - 108);
+            SimulationFacade facade = MakeEnergyFacade(state);
+
+            CatchUpSummary summary = facade.CatchUp(10_000);
+
+            Assert.AreEqual(1, summary.PostsCompleted);
+            Assert.IsTrue(state.Posts[0].IsComplete);
+        }
+
+        // ---- Save v3 (tests 21-23) ----
+
+        private const string V2FixtureNoEnergy =
+            "{\n  \"schemaVersion\": 2,\n  \"savedAtUnixMs\": 1755878400000,\n  \"ticksPerGameDay\": 8,\n  \"state\": {\n    \"seed\": 12345,\n    \"followers\": 137,\n    \"cash\": 342,\n    \"nextPostIndex\": 0,\n    \"clockTotalTicks\": 0,\n    \"ownedGearIds\": [],\n    \"recentTopicIds\": [],\n    \"posts\": []\n  }\n}";
+
+        [Test]
+        public void Migration_V2ToV3_SetsEnergyUnsetAndBumpsVersion()
+        {
+            var store = new InMemorySaveFileStore();
+            store.SeedContents(V2FixtureNoEnergy);
+            var service = new SaveService(store);
+
+            LoadResult result = service.Load(BalanceConfig.Default(), null);
+
+            Assert.AreEqual(SaveLoadOutcome.Loaded, result.Outcome);
+            Assert.AreEqual(2, result.LoadedFromVersion);
+            Assert.AreEqual(SaveService.CurrentSchemaVersion, result.State.SchemaVersion);
+            Assert.AreEqual(GameState.EnergyUnset, result.State.Energy);
+            Assert.AreEqual(12345, result.State.Seed);
+            Assert.AreEqual(137, result.State.Followers);
+            Assert.AreEqual(342, result.State.Cash);
+        }
+
+        [Test]
+        public void Migration_V2ToV3_ResolvesToFullEnergyAtServiceConstruction()
+        {
+            var store = new InMemorySaveFileStore();
+            store.SeedContents(V2FixtureNoEnergy);
+            var loadService = new SaveService(store);
+            LoadResult result = loadService.Load(BalanceConfig.Default(), null);
+
+            SimulationFacade facade = MakeEnergyFacade(result.State);
+            Assert.AreEqual(100, facade.Energy.Current);
+
+            var saveService = new SaveService(store, () => 1755878400000L);
+            saveService.Save(result.State, BalanceConfig.Default());
+            StringAssert.Contains("\"energy\": 100", store.Read());
+        }
+
+        [Test]
+        public void Save_V3_KeyOrderAndHardValidation()
+        {
+            var state = new GameState { Seed = 1, Followers = 10, Cash = 20, Energy = 46 };
+            var store = new InMemorySaveFileStore();
+            var service = new SaveService(store, () => 1755878400000L);
+            BalanceConfig cfg = BalanceConfig.Default();
+
+            service.Save(state, cfg);
+            string text = store.Read();
+            StringAssert.Contains("\"cash\": 20,\n    \"energy\": 46,\n    \"nextPostIndex\"", text);
+
+            const string negJson =
+                "{\n  \"schemaVersion\": 3,\n  \"savedAtUnixMs\": 1755878400000,\n  \"ticksPerGameDay\": 8,\n  \"state\": {\n    \"seed\": 1,\n    \"followers\": 10,\n    \"cash\": 20,\n    \"energy\": -2,\n    \"nextPostIndex\": 0,\n    \"clockTotalTicks\": 0,\n    \"ownedGearIds\": [],\n    \"recentTopicIds\": [],\n    \"posts\": []\n  }\n}";
+            var badStore = new InMemorySaveFileStore();
+            badStore.SeedContents(negJson);
+            LoadResult badResult = new SaveService(badStore).Load(cfg, null);
+            Assert.AreEqual(SaveLoadOutcome.RecoveredFromCorruption, badResult.Outcome);
+            StringAssert.Contains("energy", badResult.FailureDetail);
+
+            const string overJson =
+                "{\n  \"schemaVersion\": 3,\n  \"savedAtUnixMs\": 1755878400000,\n  \"ticksPerGameDay\": 8,\n  \"state\": {\n    \"seed\": 1,\n    \"followers\": 10,\n    \"cash\": 20,\n    \"energy\": 500,\n    \"nextPostIndex\": 0,\n    \"clockTotalTicks\": 0,\n    \"ownedGearIds\": [],\n    \"recentTopicIds\": [],\n    \"posts\": []\n  }\n}";
+            var overStore = new InMemorySaveFileStore();
+            overStore.SeedContents(overJson);
+            LoadResult overResult = new SaveService(overStore).Load(cfg, null);
+            Assert.AreEqual(SaveLoadOutcome.Loaded, overResult.Outcome);
+            Assert.AreEqual(500, overResult.State.Energy);
+            Assert.AreEqual(0, overResult.Warnings.Count);
+
+            SimulationFacade overFacade = MakeEnergyFacade(overResult.State);
+            Assert.AreEqual(100, overFacade.Energy.Current);
+        }
+
+        // ---- Guards (test 24) ----
+
+        [Test]
+        public void Energy_AddsNoRngDraws()
+        {
+            var stateWithEnergy = new GameState { Seed = 42, Followers = 100 };
+            SimulationFacade facadeWithEnergy = MakeEnergyFacade(stateWithEnergy);
+
+            var stateNoEnergy = new GameState { Seed = 42, Followers = 100 };
+            var facadeNoEnergy = new SimulationFacade(stateNoEnergy, BalanceConfig.Default(), Profile(), Topics());
+
+            ContentPiece a = facadeWithEnergy.PublishPost("gaming");
+            ContentPiece b = facadeNoEnergy.PublishPost("gaming");
+
+            Assert.AreEqual(a.Creativity, b.Creativity);
+            Assert.AreEqual(a.Freshness, b.Freshness);
+            Assert.AreEqual(a.Visuals, b.Visuals);
+            Assert.AreEqual(a.ScoreSum, b.ScoreSum);
+            Assert.AreEqual(a.RngFactor, b.RngFactor);
+            Assert.AreEqual(a.TotalLikesTarget, b.TotalLikesTarget);
+            CollectionAssert.AreEqual(a.DailyLikes, b.DailyLikes);
+        }
+
+        // Note: GameBootstrap itself (the actual wiring hazard site, S3.2b defect class)
+        // is a MonoBehaviour and not EditMode-testable directly. This proves the intent
+        // behaviourally at the Core level, mirroring NewGameFactoryTests' own approach:
+        // both session-entry-point code paths, given an EnergyConfig, wire it correctly.
+        [Test]
+        public void BothSessionEntryPointsWireEnergy()
+        {
+            EnergyConfig energyCfg = EnergyConfig.Default();
+            BalanceConfig cfg = BalanceConfig.Default();
+            EconomyConfig eco = EconomyConfig.Default();
+            var profile = new CreatorProfile { StartingFollowers = 100 };
+
+            // StartNewGame path.
+            GameState fresh = NewGameFactory.CreateFreshState(12345, profile, eco);
+            var freshFacade = new SimulationFacade(fresh, cfg, profile, Topics(), eco, null, null, energyCfg);
+            Assert.IsNotNull(freshFacade.Energy);
+            Assert.AreEqual(100, freshFacade.Energy.Current);
+
+            // ContinueGame path.
+            var store = new InMemorySaveFileStore();
+            var saveService = new SaveService(store, () => 1755878400000L);
+            saveService.Save(fresh, cfg);
+            LoadResult result = saveService.Load(cfg, new List<string> { "gaming", "cooking", "fitness" });
+            Assert.AreEqual(SaveLoadOutcome.Loaded, result.Outcome);
+
+            var loadedFacade = new SimulationFacade(result.State, cfg, profile, Topics(), eco, null, null, energyCfg);
+            Assert.IsNotNull(loadedFacade.Energy);
+            Assert.AreEqual(100, loadedFacade.Energy.Current);
+        }
+
+        private static string WriteEnvelope(GameState state, BalanceConfig cfg)
+        {
+            var env = new SaveEnvelope
+            {
+                SchemaVersion = SaveService.CurrentSchemaVersion,
+                SavedAtUnixMs = 1755878400000L,
+                TicksPerGameDay = cfg.TicksPerGameDay,
+                State = state,
+            };
+            return JsonWriter.Write(SaveCodec.Write(env), pretty: true);
+        }
+    }
+}

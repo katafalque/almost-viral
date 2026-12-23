@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21bc8885f3de8465cb0aab73a58d60aa, type: 3}
+  m_Name: Hustle_DogWalk
+  m_EditorClassIdentifier: Game.Data::Game.Data.HustleSO
+  _id: hustle_dogwalk
+  _displayName: Dog Walking
+  _description: 
+  _ticks: 1
+  _pay: 7
+  _maxUses: 0
+  _payLadder: 
+  _minFollowers: 0
+  _maxFollowers: 0
+  _flavorLineCount: 8
+  _flavorLines:
+  - Three hours, one dog, zero regrets, mild leash burn.
+  - The dog has better hair than you and no upload schedule. Living the dream.
+  - You walked a dog named Biscuit who is, locally, more famous than you are.
+  - Fresh air. Sunlight. The faint horror of being offline for three whole hours.
+  - The dog stopped at every tree. You planned an entire video between two of them.
+  - Seven dollars and a wet handshake. Business is business.
+  - You took forty photos of the dog. None are content. All are keepers.
+  - The owner tipped you in compliments. Your landlord does not accept these.
+  _icon: {fileID: 0}

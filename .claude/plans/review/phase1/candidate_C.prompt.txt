@@ -1,0 +1,15 @@
+Use the image generation tool. The attached image is our game's pixel-art style master — match its rendering style EXACTLY (high-detail modern pixel art, clean deliberate pixel clusters, anti-aliasing only inside the sprite, hue-shifted 2-3 tone shading ramps, expressive faces), but create a COMPLETELY DIFFERENT character, not the brunette woman in the reference.
+
+Subject: ONE single full-body character, front-facing relaxed confident idle stance, warm approachable smile. She is a cozy-casual lifestyle influencer and tycoon-game protagonist:
+- East Asian features, warm light skin, copper-auburn hair in a high messy bun with wispy bangs (totally different hair shape and color from the reference's long loose wavy brown hair)
+- Outfit: oversized cream cable-knit sweater half-tucked into high-waisted light blue mom jeans, cuffed at the ankle, mustard-yellow low-top sneakers
+- Signature accessories: round thin-frame glasses, small canvas tote bag on one shoulder with a mustard accent stripe
+- Vibe: warm, cozy, book-cafe aesthetic, quietly confident
+
+Style requirements: high-detail modern pixel art exactly like the reference sheet, approximately 4.5 heads tall (stylized but with real fashion presence, NOT tiny chibi, NOT realistic), expressive face with visible eyes with bright highlights, eyebrows and lips, strong readable silhouette, clean pixel clusters with no stray single-pixel noise, soft low-contrast elliptical contact shadow under her feet (never pure black), character owns saturated colors with the mustard/copper accents popping.
+
+Background: FULLY TRANSPARENT alpha background. Do NOT reproduce the reference's dark background. Do NOT bake in any checkerboard pattern. The PNG must contain only the character and her soft contact shadow, nothing else — no props, no furniture, no UI icons, no text.
+
+Negatives: not anime, not flat vector, not photorealistic, not smooth painterly rendering pretending to be pixel art, no blurry semi-transparent halo at the sprite edges, no dark background.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/candidate_C.png

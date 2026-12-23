@@ -1,0 +1,39 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="PostCardView.uss" />
+    <ui:Style src="ScorePreviewScreen.uss" />
+    <ui:Style src="ProductionScreen.uss" />
+    <ui:VisualElement name="production-root" class="screen production-screen">
+        <ui:VisualElement name="production-sheet" class="sheet production-screen__sheet">
+            <ui:VisualElement name="production-header-row" class="production-screen__header-row" picking-mode="Ignore">
+                <ui:Label text="ALLOCATE EFFORT" class="section-label production-screen__label" />
+                <ui:VisualElement name="stage-cost-chip" class="chip-muted stage-cost-chip" picking-mode="Ignore">
+                    <ui:Label name="stage-cost-label" text="— $0" class="chip-muted__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="production-legend" text="points → projected score" class="production-screen__legend" />
+            <ui:VisualElement name="budget-meter" class="production-screen__budget">
+                <ui:Label name="budget-label" text="0 / 12" class="production-screen__budget-label" />
+                <ui:VisualElement class="progress-track production-screen__budget-track">
+                    <ui:VisualElement name="budget-fill" class="progress-fill" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="budget-tier-row" class="budget-tier-row" />
+            <ui:ScrollView name="production-scroll" class="production-screen__scroll">
+                <ui:VisualElement name="production-rows" class="production-screen__rows" />
+            </ui:ScrollView>
+            <ui:VisualElement name="production-footer" class="footer-bar footer-bar--split production-screen__footer">
+                <ui:Button name="back-button" class="btn-hit production-screen__back">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label text="Back" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+                <ui:Button name="commit-button" class="btn-hit production-screen__commit">
+                    <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                        <ui:Label name="commit-label" text="+3h" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

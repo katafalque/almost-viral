@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c383d75ba7b2499885e0b72acf77b96, type: 3}
+  m_Name: PropSlot_decor_4
+  m_EditorClassIdentifier: Game.Data::Game.Data.PropSlotSO
+  _id: decor_4
+  _kind: 2
+  _anchorNativePx: {x: 536, y: 170}
+  _sortOrder: 13
+  _staticSprite: {fileID: 0}
+  _gearLineId: 
+  _milestoneId: ms_1m
+  _visibleFromStart: 0
+  _tierPlacements: []
+  _tileXNativePx: 

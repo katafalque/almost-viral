@@ -1,0 +1,16 @@
+Console check, PLAN-ui-layout-v2 Phase 2 FINAL revision round, 2026-08-24.
+Cycle exercised: new game -> create->publish (topic pick + 2.5s Creating + ScorePreview + Post,
+via DebugForce* hooks) -> Feed (live post w/ LIVE badge + DAY n/14) -> Shop -> Profile -> Home
+(reach chip + energy tray) -> 6-digit followers -> safe-area override -> 4:3 aspect (Feed/Shop/
+Profile/Home) -> event card raised+dismissed -> milestone card raised+dismissed (1,000,000
+followers crossing).
+
+Unity_ReadConsole (Types=[Error,Warning]) result: 1 entry total, present before this session
+started and unrelated to this plan:
+
+  [Warning] Account API did not become accessible within 30 seconds. This may be due to
+  network issues or editor focus.
+  (Unity.AI.Toolkit.Accounts.Services.States.ApiAccessibleState — Unity's own cloud/AI
+  Assistant package polling for account connectivity; unrelated to UI/gameplay code.)
+
+Zero errors. Zero warnings from Game.* code, USS, or UXML across the full cycle above.

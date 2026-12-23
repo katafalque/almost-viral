@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4355cc6c923174a189a90e719a95cd38, type: 3}
+  m_Name: Anim_Selfie
+  m_EditorClassIdentifier: Game.Data::Game.Data.CharacterAnimSO
+  _frames:
+  - {fileID: 21300000, guid: fa33091f2f10b4a4c8de079bf59c8850, type: 3}
+  - {fileID: 21300000, guid: 264c3db9372484f4e91d504bf514ae87, type: 3}
+  - {fileID: 21300000, guid: ea3c9e450e1394a76851fdae9bcf0b3a, type: 3}
+  _frameDurationsMs: fa000000c800000090010000
+  _loopMode: 0
+  _loopDelayMs: 400
+  _fxTriggerFrame: 2
+  _fxKind: 1

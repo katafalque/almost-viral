@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="PostCardView.uss" />
+    <ui:Style src="PolishScreen.uss" />
+    <ui:VisualElement name="polish-root" class="screen polish-screen">
+        <ui:VisualElement name="polish-scrim" class="scrim" />
+        <ui:VisualElement name="polish-sheet" class="sheet polish-screen__sheet">
+            <ui:VisualElement name="polish-header-row" class="polish-screen__header-row" picking-mode="Ignore">
+                <ui:Label text="PICK YOUR MOVE" class="section-label polish-screen__label" />
+                <ui:VisualElement name="stage-cost-chip" class="chip-muted stage-cost-chip" picking-mode="Ignore">
+                    <ui:Label name="stage-cost-label" text="— $0" class="chip-muted__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="polish-cost-caption" text="" class="polish-screen__cost-caption" />
+            <ui:ScrollView name="polish-scroll" class="polish-screen__scroll">
+                <ui:VisualElement name="polish-cards" class="polish-screen__cards" />
+            </ui:ScrollView>
+            <ui:VisualElement name="polish-footer" class="footer-bar footer-bar--center polish-screen__footer">
+                <ui:Button name="back-button" class="btn-hit polish-screen__back">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label text="Back" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

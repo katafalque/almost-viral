@@ -1,0 +1,189 @@
+==============================================================================
+REV Spec A §6.1b — optimal ladder: allocations, category scores, permille, S, M
+==============================================================================
+OK   vlog/scrappy spent==budget: 12
+OK   vlog/scrappy category scores: (6, 10, 6, 1, 9)
+OK   vlog/scrappy sumPermille: 7325
+OK   vlog/scrappy S: 22
+OK   vlog/scrappy M: 1.168
+OK   vlog/scrappy IS optimal: 7325
+OK   vlog/standard spent==budget: 13
+OK   vlog/standard category scores: (7, 10, 5, 3, 9)
+OK   vlog/standard sumPermille: 7550
+OK   vlog/standard S: 23
+OK   vlog/standard M: 1.258
+OK   vlog/standard IS optimal: 7550
+OK   vlog/premium spent==budget: 15
+OK   vlog/premium category scores: (9, 10, 7, 2, 9)
+OK   vlog/premium sumPermille: 8200
+OK   vlog/premium S: 25
+OK   vlog/premium M: 1.45
+OK   vlog/premium IS optimal: 8200
+OK   tutorial/scrappy spent==budget: 12
+FAIL tutorial/scrappy category scores: (3, 10, 6, 9, 4)   (spec (3, 10, 6, 9, 2))
+OK   tutorial/scrappy sumPermille: 7225
+OK   tutorial/scrappy S: 22
+OK   tutorial/scrappy M: 1.168
+OK   tutorial/scrappy IS optimal: 7225
+OK   tutorial/standard spent==budget: 13
+FAIL tutorial/standard category scores: (6, 10, 6, 9, 4)   (spec (6, 10, 6, 9, 2))
+OK   tutorial/standard sumPermille: 7600
+OK   tutorial/standard S: 23
+OK   tutorial/standard M: 1.258
+OK   tutorial/standard IS optimal: 7600
+OK   tutorial/premium spent==budget: 15
+FAIL tutorial/premium category scores: (6, 10, 8, 10, 4)   (spec (6, 10, 7, 10, 2))
+OK   tutorial/premium sumPermille: 8250
+OK   tutorial/premium S: 25
+OK   tutorial/premium M: 1.45
+OK   tutorial/premium IS optimal: 8250
+OK   vlog/standard tie C5V2P0E6 also 7550: 7550
+OK   optimal S identical across formats: [22, 23, 25]
+OK   Premium - Scrappy delta (vlog): 3
+OK   Premium - Scrappy delta (tutorial): 3
+
+==============================================================================
+REV Spec A §6.1b — cash under optimal play
+==============================================================================
+OK   opt scrappy F=200 out+0 likes: 504
+OK   opt scrappy F=200 out+0 cash: 32
+OK   opt standard F=200 out+0 likes: 542
+OK   opt standard F=200 out+0 cash: 34
+OK   opt standard F=200 out+15 likes: 624
+OK   opt standard F=200 out+15 cash: 40
+OK   opt scrappy F=4000 out+0 likes: 3541
+OK   opt scrappy F=4000 out+0 cash: 371
+OK   opt standard F=4000 out+0 likes: 3814
+OK   opt standard F=4000 out+0 cash: 400
+OK   opt standard F=4000 out+15 likes: 4386
+OK   opt standard F=4000 out+15 cash: 460
+OK   opt scrappy F=40000 out+0 likes: 23874
+OK   opt scrappy F=40000 out+0 cash: 3385
+OK   opt standard F=200 E[$]: 35.5
+OK   opt standard F=200 net: 10.5
+OK   opt scrappy F=200 net: 32.0
+OK   opt scrappy F=4000 net: 371.0
+OK   opt standard F=4000 E[$]: 415.0
+OK   opt standard F=4000 net: 390.0
+OK   opt standard F=40000 E[$]: 3782.75
+OK   opt standard F=40000 net: 3757.75
+OK   premium overcooked net @4000: 335
+OK   downside loses by (vs opt scrappy 371): 36
+OK   tutorial premium opt net @200: -47.2
+
+==============================================================================
+REV Spec A §6.1c — the gap ratios
+==============================================================================
+OK   1.168/1.082: 1.0795
+OK   1.258/1.168: 1.0771
+OK   1.450/1.352: 1.0725
+OK   Scrappy->Premium intuitive (1.450/1.168): 1.2414
+
+==============================================================================
+REV Spec A §6.4 conclusion 4 — optimal follower math @200
+==============================================================================
+OK   opt scrappy followers: 43.29
+OK   opt standard followers: 49.04
+
+==============================================================================
+REV Spec A test 18 — the corrected trim trace
+==============================================================================
+OK   trim trace: ['C->5', 'E->5', 'C->4']
+OK   trim result: (4, 3, 0, 5)
+OK   trim result spent: 12
+
+==============================================================================
+REV Spec B §7.4 — The Spender's Week
+==============================================================================
+OK   post A R(F=100): 300.0
+     R=300.0
+OK   post A total likes: 350
+OK   post A SplitDaily[0:6]: [74, 95, 58, 38, 26, 18]
+OK   post B R(F=114): 320.4957215447
+     R=320.4957215446889
+OK   post B total likes: 374
+OK   post B SplitDaily[0:6]: [79, 101, 62, 41, 28, 19]
+OK   post C R(F=138): 353.6414827384
+     R=353.64148273835605
+OK   post C total likes: 413
+OK   post C SplitDaily[0:6]: [87, 112, 68, 45, 31, 21]
+OK   post D R(F=158): 379.7357119795
+     R=379.73571197948377
+OK   post D total likes: 411
+  t5   publish spend -$25                      cash 35    F 100
+  t13  A d1       rate 62195   +$4    +6    cash 39    F 106
+  t21  A d2       rate 62323   +$6    +8    cash 45    F 114
+  t21  publish spend -$25                      cash 20    F 114
+  t29  A d3       rate 62493   +$4    +5    cash 24    F 119
+  t29  B d1       rate 62600   +$4    +6    cash 28    F 125
+  t37  A d4       rate 62727   +$2    +4    cash 30    F 129
+  t37  B d2       rate 62811   +$7    +9    cash 37    F 138
+  t39  publish spend -$25                      cash 12    F 138
+  t45  A d5       rate 63001   +$2    +2    cash 14    F 140
+  t45  B d3       rate 63043   +$4    +6    cash 18    F 146
+  t47  C d1       rate 63169   +$5    +7    cash 23    F 153
+  t53  A d6       rate 63315   +$1    +1    cash 24    F 154
+  t53  B d4       rate 63336   +$2    +3    cash 26    F 157
+  t55  C d2       rate 63399   +$7    +10   cash 33    F 167
+  t56  RENT $40   REFUSED                   cash 33    F 167
+OK   cash at t56 (rent refused, nothing partial): 33
+FAIL followers at t56: 167   (spec 168)
+OK   post income: 48
+OK   books: 60 + 48 - 75: 33
+OK   arrears = min(40+0,40): 40
+
+  guard checks (affordability at the Production commit):
+    t4: cash $60 vs premium $80 -> REFUSED
+OK     t4 premium refused: True
+    t20: cash $45 vs premium $80 -> REFUSED
+OK     t20 premium refused: True
+    t38: cash $37 vs premium $80 -> REFUSED
+OK     t38 premium refused: True
+    t52: cash $23 vs standard $25 -> REFUSED
+OK     t52 standard refused: True
+OK   Scrappy always allowed at t52: True
+
+==============================================================================
+REV Spec B §7.5 — the rent-as-%-of-income fade table
+==============================================================================
+OK   F=100 likes (opt scrappy S22): 350
+OK   F=100 rate: 62195
+OK   F=100 $/post: 21
+OK   F=100 $/week (x7): 147
+FAIL F=100 rent as %: 27.2   (spec 27)
+OK   F=200 likes (opt scrappy S22): 504
+OK   F=200 rate: 64285
+OK   F=200 $/post: 32
+OK   F=200 $/week (x7): 224
+FAIL F=200 rent as %: 17.9   (spec 18)
+OK   F=500 likes (opt scrappy S22): 855
+OK   F=500 rate: 70000
+OK   F=500 $/post: 59
+OK   F=500 $/week (x7): 413
+OK   F=500 rent as %: 9.7
+OK   F=2000 likes (opt scrappy S22): 2130
+OK   F=2000 rate: 90000
+OK   F=2000 $/post: 191
+OK   F=2000 $/week (x7): 1337
+OK   F=2000 rent as %: 6.0
+OK   F=10000 likes (opt scrappy S22): 7288
+OK   F=10000 rate: 124285
+OK   F=10000 $/post: 905
+OK   F=10000 $/week (x7): 6335
+OK   F=10000 rent as %: 2.1
+
+==============================================================================
+REV F-B10 — the corrected suite ledger
+==============================================================================
+OK   609 -36 +11 +27 +18 +21: 650
+OK   Spec A count unchanged: 18
+OK   Spec B count now: 21
+
+==============================================================================
+*** 6 DISCREPANCIES ***
+  - tutorial/scrappy category scores: got (3, 10, 6, 9, 4) want (3, 10, 6, 9, 2)
+  - tutorial/standard category scores: got (6, 10, 6, 9, 4) want (6, 10, 6, 9, 2)
+  - tutorial/premium category scores: got (6, 10, 8, 10, 4) want (6, 10, 7, 10, 2)
+  - followers at t56: got 167 want 168
+  - F=100 rent as %: got 27.2 want 27
+  - F=200 rent as %: got 17.9 want 18

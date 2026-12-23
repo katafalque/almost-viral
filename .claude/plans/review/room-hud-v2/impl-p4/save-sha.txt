@@ -1,0 +1,9 @@
+Save integrity — PLAN-room-hud-v2 Phase 4
+Before any Play session: byte-copy taken.
+  savegame.json        3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62
+  savegame.backup.json 3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62
+After Play session 1 (before-captures): restored, SHA re-verified 3eec1441... (byte-identical).
+During Play session 2 (audit): save mutated by genuine publish/buys (e9d2114ffa37dfb12d9c0dc3cda2ffaede73b75fd3e0d6fc48c0e20f95041045).
+After Play session 2: restored from byte-copy, SHA re-verified:
+  savegame.json        3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62
+  savegame.backup.json 3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62

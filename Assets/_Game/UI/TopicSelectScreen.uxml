@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="PostCardView.uss" />
+    <ui:Style src="AppShell.uss" />
+    <ui:Style src="TopicSelectScreen.uss" />
+    <ui:VisualElement name="topic-select-root" class="screen topic-select-screen">
+        <ui:VisualElement name="scrim" class="scrim" />
+        <ui:VisualElement name="topic-sheet" class="sheet topic-select-screen__sheet">
+            <ui:VisualElement name="grabber" class="topic-select-screen__grabber" picking-mode="Ignore" />
+            <ui:Label text="PICK A TOPIC" class="section-label topic-select-screen__label" />
+            <ui:VisualElement name="reach-chip" class="shell-chip topic-select-screen__reach-chip" picking-mode="Ignore">
+                <ui:VisualElement class="shell-chip__icon" picking-mode="Ignore" />
+                <ui:Label name="reach-chip-label" text="" class="shell-chip__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="topic-rows" class="topic-select-screen__rows" />
+            <ui:Button name="cancel-button" class="btn-hit topic-select-screen__cancel">
+                <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                    <ui:Label text="Cancel" class="btn__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

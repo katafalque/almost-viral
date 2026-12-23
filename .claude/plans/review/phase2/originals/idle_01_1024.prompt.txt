@@ -1,0 +1,15 @@
+Use the image generation tool to EDIT the provided images. The FIRST attached image is the approved pixel-art character master (silhouette and proportion authority). The SECOND attached image is frame 4 of an idle breathing animation loop (rendering/texture and identity-detail authority: this is the exact rendering family the output must belong to — same glasses frame thickness, same gold scrunchie on the bun, same sweater knit texture, same jean shading). Produce frame 1: the calm neutral resting frame the loop holds on — the end of the exhale.
+
+CHANGE ONLY THIS: starting from the SECOND image, the breath has fully settled. Chest and shoulders at rest, weight even on both feet, arms relaxed at her sides. Eyes OPEN with highlights, relaxed brows, a calm soft smile — a gentle resting expression. That is the ONLY change from the second image.
+
+SILHOUETTE LOCK — THE MOST IMPORTANT RULE: both attached images have essentially the SAME silhouette, and your output's silhouette must overlay theirs EXACTLY. The messy bun must be the SAME SIZE as in both attached images — do NOT make the bun larger, taller, or rounder. The sweater must have the SAME width and drape as in both attached images — do NOT make it boxier, wider, or longer. Do not change her height, head size, or any body proportion. If any part of the silhouette grows or shrinks, the frame is rejected.
+
+KEEP EVERYTHING ELSE UNCHANGED, exactly as in the SECOND image: same East Asian woman, same copper-auburn high messy bun with the small gold scrunchie and wispy bangs, same round gold-frame glasses with the same frame thickness as the second image, same oversized cream cable-knit sweater half-tucked, same cuffed light-blue mom jeans, same mustard low-top sneakers, same canvas tote bag with mustard stripe hanging on her arm, same warm-taupe elliptical contact shadow under her feet, same palette, same pixel density, same pixel-art style.
+
+CRITICAL PROCESS CONSTRAINT: the image generation tool's own output must already show this pose and expression. Do NOT paint, draw, stroke, or composite anything onto the image yourself afterwards — no ImageMagick -draw, no MVG paths, no manual pixel edits. Your ONLY allowed post-processing is: converting the background to true transparency and resizing to 1024x1024.
+
+REGISTRATION IS CRITICAL: keep the character at the exact same position and scale on the 1024x1024 canvas as both attached images — feet stay on the exact same baseline, horizontal position unchanged. Do not move, crop, zoom, or rescale the character.
+
+Transparent background. Character and her contact shadow ONLY — no furniture, no props other than her tote, no effects, no text, no background of any kind.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/idle_01_rev.png

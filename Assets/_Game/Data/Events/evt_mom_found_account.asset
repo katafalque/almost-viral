@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c91e09d797b244210b4901d899c64d69, type: 3}
+  m_Name: evt_mom_found_account
+  m_EditorClassIdentifier: Game.Data::Game.Data.EventSO
+  _id: evt_mom_found_account
+  _kind: 0
+  _weight: 0.8
+  _triggers: 3
+  _minFollowers: 0
+  _maxFollowers: 2000
+  _fromName: linda.hearts.u
+  _bodyText: sweetie is this you?? why didn't you tell me you were famous. i showed
+    everyone at book club. call me
+  _avatarTint: {r: 0.639, g: 0.447, b: 0.302, a: 1}
+  _avatarIcon: {fileID: 0}
+  _choices:
+  - _label: Call her back
+    _resultText: Book club follows you now. All seven of them. Fiercely.
+    _followersDelta: 18
+    _energyDelta: 10
+    _nextPostReachBonusPercent: 0
+  - _label: MOM. please. boundaries
+    _resultText: She replied 'ok famous person' with 14 emojis.
+    _followersDelta: 5
+    _energyDelta: -5
+    _nextPostReachBonusPercent: 0
+  - _label: Pretend you didn't see it
+    _resultText: She knows you saw it. Mothers always know.
+    _followersDelta: 0
+    _energyDelta: 0
+    _nextPostReachBonusPercent: 0
+  _skipChoiceIndex: -1

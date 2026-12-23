@@ -1,0 +1,65 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="ProfileScreen.uss" />
+    <ui:VisualElement name="profile-root" class="screen profile-screen">
+        <ui:VisualElement name="profile-sheet" class="sheet profile-screen__sheet">
+            <ui:ScrollView name="profile-scroll" class="profile-screen__scroll">
+                <ui:Label text="PROFILE" class="section-label" />
+
+                <ui:VisualElement name="profile-handle-row" class="profile-screen__handle-row">
+                    <ui:Label name="profile-handle-label" text="@creator" class="profile-screen__handle-label" picking-mode="Ignore" />
+                    <ui:Button name="handle-edit-button" class="btn-hit profile-screen__handle-edit">
+                        <ui:VisualElement name="handle-edit-icon" class="icon-24 profile-screen__handle-edit-icon" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+                <ui:Label name="profile-cooldown-caption" text="" class="profile-screen__cooldown-caption" />
+
+                <ui:Label name="profile-title" text="Aspiring creator" class="profile-screen__title" />
+
+                <ui:VisualElement name="stat-followers" class="profile-screen__stat-row">
+                    <ui:VisualElement class="profile-screen__stat-icon profile-screen__stat-icon--followers" picking-mode="Ignore" />
+                    <ui:Label text="FOLLOWERS" class="profile-screen__stat-label" picking-mode="Ignore" />
+                    <ui:Label name="stat-followers-value" text="0" class="profile-screen__stat-value" picking-mode="Ignore" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="stat-likes" class="profile-screen__stat-row">
+                    <ui:VisualElement class="profile-screen__stat-icon profile-screen__stat-icon--likes" picking-mode="Ignore" />
+                    <ui:Label text="TOTAL LIKES" class="profile-screen__stat-label" picking-mode="Ignore" />
+                    <ui:Label name="stat-likes-value" text="0" class="profile-screen__stat-value" picking-mode="Ignore" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="stat-posts" class="profile-screen__stat-row">
+                    <ui:VisualElement class="profile-screen__stat-icon profile-screen__stat-icon--posts" picking-mode="Ignore" />
+                    <ui:Label text="POSTS" class="profile-screen__stat-label" picking-mode="Ignore" />
+                    <ui:Label name="stat-posts-value" text="0" class="profile-screen__stat-value" picking-mode="Ignore" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="stat-live" class="profile-screen__stat-row">
+                    <ui:VisualElement class="profile-screen__stat-icon profile-screen__stat-icon--live" picking-mode="Ignore" />
+                    <ui:Label text="LIVE NOW" class="profile-screen__stat-label" picking-mode="Ignore" />
+                    <ui:Label name="stat-live-value" text="0" class="profile-screen__stat-value" picking-mode="Ignore" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="specialization-block" class="profile-screen__specialization-block">
+                    <ui:VisualElement name="specialization-badge" class="profile-screen__specialization-badge" picking-mode="Ignore" />
+                    <ui:Label name="specialization-headline" text="" class="profile-screen__specialization-headline" picking-mode="Ignore" />
+                </ui:VisualElement>
+
+                <ui:Label text="MASTERY" class="section-label" />
+                <ui:VisualElement name="mastery-list" class="profile-screen__mastery-list" />
+
+                <ui:VisualElement name="pivot-row" class="profile-screen__pivot-row">
+                    <ui:Button name="pivot-button" class="btn-hit profile-screen__pivot-button">
+                        <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                            <ui:Label name="pivot-label" text="ANNOUNCE A PIVOT" class="btn__label" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                    <ui:Label name="pivot-caption" text="" class="profile-screen__pivot-caption" />
+                </ui:VisualElement>
+
+                <ui:Label text="MILESTONES" class="section-label" />
+                <ui:VisualElement name="milestone-grid" class="profile-screen__milestones" />
+            </ui:ScrollView>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

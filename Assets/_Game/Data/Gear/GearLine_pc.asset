@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd5256a46df1a4e5f8ed97acb317b340, type: 3}
+  m_Name: GearLine_pc
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearLineSO
+  _id: pc
+  _displayName: PC / Editing
+  _roomSlotId: slot_desk_pc
+  _stockPropSpriteId: prop_pc_t0
+  _stockPropSprite: {fileID: 21300000, guid: ffc962fce565349a78ca998caae40732, type: 3}
+  _stockPropAnchorRoomPx: {x: 166, y: 348}
+  _roomPaintOrder: 20
+  _tiers:
+  - {fileID: 11400000, guid: bfcea3ff222904c918febe75c9290fc0, type: 2}
+  - {fileID: 11400000, guid: 2229a9a23d5354fe190fecf393df8a99, type: 2}

@@ -1,0 +1,3954 @@
+{
+  "success": true,
+  "command": "command run_tests",
+  "data": {
+    "command": "run_tests",
+    "parameters": {
+      "mode": "editor"
+    },
+    "result": {
+      "Summary": {
+        "Total": 559,
+        "Passed": 559,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.AmbientStateMachine_BeginSleepSequence_WalksThenSleeps",
+          "Status": "Passed",
+          "Duration": 0.0198367,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.ForceState_Sitting_ThenSetScreenHome_ReturnsToIdle",
+          "Status": "Passed",
+          "Duration": 0.0001831,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.Home_IdleDwellExpires_TransitionsToWalkWithDifferentWaypoint",
+          "Status": "Passed",
+          "Duration": 0.0014881,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.SetNight_GatedToHome_CreatingStaysSelfie",
+          "Status": "Passed",
+          "Duration": 0.0001036,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.SetScreen_Creating_TransitionsToSelfie",
+          "Status": "Passed",
+          "Duration": 0.0000693,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.SetScreen_HomeAtNight_SleepsThenWakesToIdle",
+          "Status": "Passed",
+          "Duration": 0.0000941,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.SetScreen_ScorePreview_TransitionsToIdle",
+          "Status": "Passed",
+          "Duration": 0.0000651,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.SetScreen_TopicSelect_TransitionsToThinkingOnce",
+          "Status": "Passed",
+          "Duration": 0.0006396,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.Walk_FromWaypoint1To0_MovesLeftThenArrivesExactly",
+          "Status": "Passed",
+          "Duration": 0.0001534,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.AmbientStateMachineTests.Walk_Rightwards_SetsPositiveFacingSign",
+          "Status": "Passed",
+          "Duration": 0.0000821,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CelebrationMotionTests.CelebrationMotion_ConfettiPlan_IsDeterministicAndBounded",
+          "Status": "Passed",
+          "Duration": 0.0085461,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CelebrationMotionTests.CelebrationMotion_Curves",
+          "Status": "Passed",
+          "Duration": 0.0004427,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CharacterAnimSOTests.EveryShippedCharacterAnimSO_HasConsistentFramesAndDurations",
+          "Status": "Passed",
+          "Duration": 0.0263459,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CharacterAnimSOTests.RoomArtLibrarySO_HasNoNullReferencesAndThreeFxFramesEach",
+          "Status": "Passed",
+          "Duration": 0.0087088,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.Affinity_Exact",
+          "Status": "Passed",
+          "Duration": 0.0013073,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.BudgetCapCoherence_AllKits",
+          "Status": "Passed",
+          "Duration": 0.006682,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.CancelCreation_LeavesStateUntouched",
+          "Status": "Passed",
+          "Duration": 0.009947,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.CapFor_Exact",
+          "Status": "Passed",
+          "Duration": 0.0003368,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.CardDraw_Deterministic",
+          "Status": "Passed",
+          "Duration": 0.0014003,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.CardDraw_RespectsHistoryAndTriggers",
+          "Status": "Passed",
+          "Duration": 0.001182,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.CardEffect_AppliesAfterClampAndReclamps",
+          "Status": "Passed",
+          "Duration": 0.0007295,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.CategoryScore_ExactRows",
+          "Status": "Passed",
+          "Duration": 0.0006821,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.CraftStream_IsDisjointAndReproducible",
+          "Status": "Passed",
+          "Duration": 0.0012843,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.Creation3_FullPipeline",
+          "Status": "Passed",
+          "Duration": 0.001219,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.Creation4_BurnoutCardAndAffinity",
+          "Status": "Passed",
+          "Duration": 0.000628,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.EffortBudget_Exact",
+          "Status": "Passed",
+          "Duration": 0.0001237,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.EffortYield_TableIsValid",
+          "Status": "Passed",
+          "Duration": 0.000575,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.Facade_OptOut",
+          "Status": "Passed",
+          "Duration": 0.0032422,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.Jitter_IsBounded",
+          "Status": "Passed",
+          "Duration": 0.0021078,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.PreviewEqualsPublish",
+          "Status": "Passed",
+          "Duration": 0.0017664,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.RngParity_LegacyPathUntouched",
+          "Status": "Passed",
+          "Duration": 0.0002427,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.RngParity_PlanPathPreservesU5",
+          "Status": "Passed",
+          "Duration": 0.0001997,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.ScoreSet_ExactForFourCreations",
+          "Status": "Passed",
+          "Duration": 0.0005047,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.ScoreSum_ExactForFourCreations",
+          "Status": "Passed",
+          "Duration": 0.0002188,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.Session_StateMachine",
+          "Status": "Passed",
+          "Duration": 0.0003944,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.SkillExpression_GoodAllocationBeatsBad",
+          "Status": "Passed",
+          "Duration": 0.0002511,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.StageCommit_AdvancesExactlyOneTick",
+          "Status": "Passed",
+          "Duration": 0.0002014,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.CreationTests.TryAllocate_Rejections",
+          "Status": "Passed",
+          "Duration": 0.0002659,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.Asset_BalanceConfigMatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0064515,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.Asset_EnergyConfigMatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.000611,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.BalanceConfigSO_DefaultCurveWeights_SumToOneThousandAndMatchLifetimeDays",
+          "Status": "Passed",
+          "Duration": 0.0003155,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.BalanceConfigSO_ToCore_MapsAllFields",
+          "Status": "Passed",
+          "Duration": 0.0003902,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.DataValidation_EventCatalogAssetIsWellFormed",
+          "Status": "Passed",
+          "Duration": 0.0077425,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.DataValidation_OpportunityCardCatalogAssetHasTwelveValidCards",
+          "Status": "Passed",
+          "Duration": 0.0072262,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.DataValidation_ScoringConfigAssetMatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0052483,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.DataValidation_TrendConfigAssetMatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0062181,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.EventCatalog_NewEventAsset_ParticipatesWithZeroCode",
+          "Status": "Passed",
+          "Duration": 0.0015359,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.FormatWeights_AssetsAreValid",
+          "Status": "Passed",
+          "Duration": 0.0005016,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.GearAssets_MatchSpecFGrid",
+          "Status": "Passed",
+          "Duration": 0.0080596,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.GearAssets_ValidationRules",
+          "Status": "Passed",
+          "Duration": 0.0007488,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.TopicAffinity_AuthoringRules",
+          "Status": "Passed",
+          "Duration": 0.0003801,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.TopicAffinity_RowsMatchSpecE",
+          "Status": "Passed",
+          "Duration": 0.001515,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.TopicCatalog_HasTwelveTopicsInPinnedOrder",
+          "Status": "Passed",
+          "Duration": 0.0002636,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.TopicCatalogSO_WithFourTopicsDraggedIn_ExposesFourEntries_NoCodeChange",
+          "Status": "Passed",
+          "Duration": 0.0016755,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.TopicRoster_AudienceScaleSumIsTwelve",
+          "Status": "Passed",
+          "Duration": 0.0001186,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DataValidationTests.TopicSO_ToCore_MapsFieldsFaithfully",
+          "Status": "Passed",
+          "Duration": 0.0003197,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DeterministicRngTests.NextDouble_SameSeed_ProducesIdenticalSequence",
+          "Status": "Passed",
+          "Duration": 0.0001375,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.DeterministicRngTests.NextDouble_TenThousandDraws_StaysWithinUnitInterval",
+          "Status": "Passed",
+          "Duration": 0.0206373,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.CreditDay_FullPostAtHundredFollowers_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0004972,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.CreditDay_SubDollarDay_CreditsNothingAndCarriesEverything",
+          "Status": "Passed",
+          "Duration": 0.0000724,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.CreditDay_TotalEqualsFlooredClosedForm(300,100,62195,18L,658500)",
+          "Status": "Passed",
+          "Duration": 0.0005998,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.CreditDay_TotalEqualsFlooredClosedForm(1136,1000,78000,88L,608000)",
+          "Status": "Passed",
+          "Duration": 0.0000595,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.CreditDay_TotalEqualsFlooredClosedForm(6240,10000,124285,775L,538400)",
+          "Status": "Passed",
+          "Duration": 0.0000475,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.CreditDay_ZeroLikes_IsExactNoOp",
+          "Status": "Passed",
+          "Duration": 0.0001063,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_AtHalfFollowers_IsExactlyBasePlusHalfBonus",
+          "Status": "Passed",
+          "Duration": 0.0000804,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_DoesNotOverflow_AtLargeFollowerCounts",
+          "Status": "Passed",
+          "Duration": 0.0008052,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_IsMonotonicAndStrictlyBelowCeiling",
+          "Status": "Passed",
+          "Duration": 0.0002146,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(0,60000)",
+          "Status": "Passed",
+          "Duration": 0.0004808,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(100,62195)",
+          "Status": "Passed",
+          "Duration": 0.0000873,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(1000,78000)",
+          "Status": "Passed",
+          "Duration": 0.0000797,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(4000,105000)",
+          "Status": "Passed",
+          "Duration": 0.000075,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(10000,124285)",
+          "Status": "Passed",
+          "Duration": 0.0000658,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.BothSessionEntryPointsWireEnergy",
+          "Status": "Passed",
+          "Duration": 0.0206132,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.CatchUp_CompletesPostsAndCountsThem",
+          "Status": "Passed",
+          "Duration": 0.0014676,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.CatchUp_IsAPureFunctionOfStateAndElapsed",
+          "Status": "Passed",
+          "Duration": 0.0014669,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.CatchUp_IsTickForTickIdenticalToOnlinePlay",
+          "Status": "Passed",
+          "Duration": 0.0004836,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.CatchUp_RotatesTrendsCorrectlyAcrossCycles",
+          "Status": "Passed",
+          "Duration": 0.0005658,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.CatchUp_WorkedExample_ProducesExactSummary",
+          "Status": "Passed",
+          "Duration": 0.0003566,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Energy_AddsNoRngDraws",
+          "Status": "Passed",
+          "Duration": 0.0004122,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.EnergyDisabled_WhenNoConfigSupplied",
+          "Status": "Passed",
+          "Duration": 0.0003307,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Migration_V2ToV3_ResolvesToFullEnergyAtServiceConstruction",
+          "Status": "Passed",
+          "Duration": 0.0011619,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Migration_V2ToV3_SetsEnergyUnsetAndBumpsVersion",
+          "Status": "Passed",
+          "Duration": 0.0002109,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.PublishPost_ThrowsWhenBlocked",
+          "Status": "Passed",
+          "Duration": 0.0001942,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Regen_AddsOnePerTick",
+          "Status": "Passed",
+          "Duration": 0.0000847,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Regen_ClampsAtMaxAndDiscardsOverflow",
+          "Status": "Passed",
+          "Duration": 0.0000708,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Save_V3_KeyOrderAndHardValidation",
+          "Status": "Passed",
+          "Duration": 0.0004539,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.SleepTargetTicks_FromEmpty_ClampsToSleepMaxTicks",
+          "Status": "Passed",
+          "Duration": 0.0001378,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.SleepTargetTicks_NearFull",
+          "Status": "Passed",
+          "Duration": 0.0000913,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Spend_BlockedOneShortThenAllowedAfterOneTick",
+          "Status": "Passed",
+          "Duration": 0.000158,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Spend_FifthPostBlocked",
+          "Status": "Passed",
+          "Duration": 0.000204,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.Spend_FourPostsDrainsFullBar",
+          "Status": "Passed",
+          "Duration": 0.0001985,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.TicksFor_ExactlyAtCap",
+          "Status": "Passed",
+          "Duration": 0.0001178,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.TicksFor_SubTick_And_Negative",
+          "Status": "Passed",
+          "Duration": 0.0001562,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.TicksFor_TenSeconds",
+          "Status": "Passed",
+          "Duration": 0.0002308,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.TicksFor_TwoHours_Caps",
+          "Status": "Passed",
+          "Duration": 0.0001999,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EnergyTests.TicksToAfford_ExactValues",
+          "Status": "Passed",
+          "Duration": 0.0002074,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventCatchUpTests.CatchUp_LongAbsence_LeavesExactlyOnePendingEvent",
+          "Status": "Passed",
+          "Duration": 0.0029979,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventCatchUpTests.CatchUp_ProducesIdenticalEventStateToOnlinePlay",
+          "Status": "Passed",
+          "Duration": 0.0015255,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventCatchUpTests.EventRaised_FiresAfterFacadeDayAdvanced",
+          "Status": "Passed",
+          "Duration": 0.0020187,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventEffectTests.PublishPost_ConsumesBoostExactlyOnce",
+          "Status": "Passed",
+          "Duration": 0.0025672,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventEffectTests.PublishPost_OnTrendAndBoosted_AttributesTrendAgainstBoostedBaseline",
+          "Status": "Passed",
+          "Duration": 0.0012272,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventEffectTests.PublishPost_ScoresAndRngFactor_AreUnchangedByEvents",
+          "Status": "Passed",
+          "Duration": 0.0027045,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventEffectTests.TryPublishPost_BlockedByEnergy_DoesNotConsumeBoost",
+          "Status": "Passed",
+          "Duration": 0.0005781,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_DifferentSeeds_ProduceDifferentSequences",
+          "Status": "Passed",
+          "Duration": 0.0027554,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_Eligible_DropsRecentExclusion_WhenItWouldEmptyThePool",
+          "Status": "Passed",
+          "Duration": 0.0009078,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_Eligible_FiltersTriggerFollowersAndRecent",
+          "Status": "Passed",
+          "Duration": 0.0007647,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_FireRate_IsCloseToConfiguredChance",
+          "Status": "Passed",
+          "Duration": 0.0015897,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_PickByWeight_MatchesWorkedExamples",
+          "Status": "Passed",
+          "Duration": 0.0006775,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_RollSeed_IsDisjointFromPostAndCycleSeeds",
+          "Status": "Passed",
+          "Duration": 0.003816,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_SameSeedAndKey_ReturnsSameEvent",
+          "Status": "Passed",
+          "Duration": 0.0008267,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.44d,AfterPublish,True)",
+          "Status": "Passed",
+          "Duration": 0.0013393,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.45d,AfterPublish,False)",
+          "Status": "Passed",
+          "Duration": 0.0001471,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.0d,AfterPublish,True)",
+          "Status": "Passed",
+          "Duration": 0.0000676,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.999d,AfterPublish,False)",
+          "Status": "Passed",
+          "Duration": 0.0000735,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.11d,OnDayChange,True)",
+          "Status": "Passed",
+          "Duration": 0.0000664,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.12d,OnDayChange,False)",
+          "Status": "Passed",
+          "Duration": 0.0000665,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_ClampsFollowersAndEnergy",
+          "Status": "Passed",
+          "Duration": 0.0040385,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_Collab_AcceptAppliesCost_DeclineIsSilent",
+          "Status": "Passed",
+          "Duration": 0.000998,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_CommentReply_AppliesFollowersAndEnergy",
+          "Status": "Passed",
+          "Duration": 0.0012857,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_CooldownBlocksNextEvent_AndIsStampedAtResolve",
+          "Status": "Passed",
+          "Duration": 0.0004591,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_Hater_SnarkAppliesPenalty_IgnoreIsNeutral",
+          "Status": "Passed",
+          "Duration": 0.0007001,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_NoRollWhilePending",
+          "Status": "Passed",
+          "Duration": 0.0004133,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_PublishTrigger_FiresAtMostOncePerPost",
+          "Status": "Passed",
+          "Duration": 0.0003449,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_RecentEventIds_ExcludeAndTrim",
+          "Status": "Passed",
+          "Duration": 0.00081,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_ResolveOutOfRangeIndex_FallsBackToSkipChoice",
+          "Status": "Passed",
+          "Duration": 0.0005237,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.EventServiceTests.EventService_ViralMoment_SingleChoice_AppliesBoost_AndSkipEqualsResolve",
+          "Status": "Passed",
+          "Duration": 0.0005877,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FlipbookTests.Loop_FrameEnteredFiresExactlyThreeTimesPerFullCycle",
+          "Status": "Passed",
+          "Duration": 0.0028076,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FlipbookTests.Loop_LargeCatchUpDelta_WrapsToCorrectFrameAndFiresOnce",
+          "Status": "Passed",
+          "Duration": 0.0006067,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FlipbookTests.Loop_ThreeFrames_CycleLengthIsSumOfDurations",
+          "Status": "Passed",
+          "Duration": 0.0003818,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FlipbookTests.Loop_ThreeFrames_ResolvesExpectedIndexAtEachCumulativeTime",
+          "Status": "Passed",
+          "Duration": 0.0005041,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FlipbookTests.Loop_WithLoopDelay_HoldsFinalFrameThenWraps",
+          "Status": "Passed",
+          "Duration": 0.0004157,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FlipbookTests.OneShot_ThreeFrames_FinishesAtLastFrameAndStaysThere",
+          "Status": "Passed",
+          "Duration": 0.0004472,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FlipbookTests.PingPong_ThreeFrames_ResolvesExpectedIndexAtEachCumulativeTime",
+          "Status": "Passed",
+          "Duration": 0.0004499,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.ApplyDay_ExampleA_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.000981,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.ApplyDay_ExampleB_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0003286,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.ApplyDay_ExampleC_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0003064,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.ApplyDay_ExampleE_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0002879,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.ApplyDay_FractionalDrip_EventuallyConverts",
+          "Status": "Passed",
+          "Duration": 0.0004919,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.QualityBonus_WorkedValues_MatchSpec(30,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0006422,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.QualityBonus_WorkedValues_MatchSpec(3,0.64d)",
+          "Status": "Passed",
+          "Duration": 0.0000879,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.QualityBonus_WorkedValues_MatchSpec(12,0.76d)",
+          "Status": "Passed",
+          "Duration": 0.0000655,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.Rate_WorkedValues_MatchSpec(0,0.1d)",
+          "Status": "Passed",
+          "Duration": 0.0004534,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.Rate_WorkedValues_MatchSpec(5000,0.05d)",
+          "Status": "Passed",
+          "Duration": 0.0000899,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.FollowerConversionTests.Rate_WorkedValues_MatchSpec(45000,0.01d)",
+          "Status": "Passed",
+          "Duration": 0.0000737,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GameClockTests.Advance_LongStall_CapsAt64TicksPerCallAndRetainsRemainder",
+          "Status": "Passed",
+          "Duration": 0.000511,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GameClockTests.Advance_OneGameDay_FiresEightTicksAndOneDayAdvance",
+          "Status": "Passed",
+          "Duration": 0.0004851,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GameClockTests.Advance_SubTickIncrements_AccumulatorRetainsRemainder",
+          "Status": "Passed",
+          "Duration": 0.0002526,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GameClockTests.Advance_WhilePaused_FiresNothingAndDoesNotRetroactivelyCatchUp",
+          "Status": "Passed",
+          "Duration": 0.0011525,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffectTests.Aggregate_TiersReplaceWithinLine_AndStackAcrossLines",
+          "Status": "Passed",
+          "Duration": 0.0020339,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffectTests.Aggregate_UnknownOwnedId_IsSkippedSilently",
+          "Status": "Passed",
+          "Duration": 0.0008016,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffectTests.ComputeTriangularScore_LuckyDraw_ShowsCeilingTradeoff",
+          "Status": "Passed",
+          "Duration": 0.0002349,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffectTests.ComputeTriangularScore_MedianDraw_ExactBeforeAfter",
+          "Status": "Passed",
+          "Duration": 0.0001638,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffectTests.ComputeTriangularScore_UnluckyDraw_ShowsFloorLift",
+          "Status": "Passed",
+          "Duration": 0.0001949,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffectTests.ScoreGenerator_NoModifiers_IsBitIdenticalToLegacyOverload",
+          "Status": "Passed",
+          "Duration": 0.0021067,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.CapFor_ClampsAtMaxCategoryCap",
+          "Status": "Passed",
+          "Duration": 0.0005755,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.CreationTicks_EffectiveStages",
+          "Status": "Passed",
+          "Duration": 0.0007369,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.GearEffort_MaxedKitExact",
+          "Status": "Passed",
+          "Duration": 0.0007875,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.GearEffort_MidKitMatchesSpecCPlaceholder",
+          "Status": "Passed",
+          "Duration": 0.0003278,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.GearEffort_PerItemExactRows",
+          "Status": "Passed",
+          "Duration": 0.0011121,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.GearEffort_TiersReplaceWithinLine_StackAcrossLines",
+          "Status": "Passed",
+          "Duration": 0.0010113,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.GearEffort_UnknownIdSkippedSilently",
+          "Status": "Passed",
+          "Duration": 0.0006494,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.GearService_ExposesBothAggregatesAndEventOrder",
+          "Status": "Passed",
+          "Duration": 0.0022846,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.LegacyPath_BitIdenticalWithNewGearFields",
+          "Status": "Passed",
+          "Duration": 0.0010166,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearEffortTests.PcSpeed_DayRhythmLedger",
+          "Status": "Passed",
+          "Duration": 0.0010169,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearServiceTests.TryPurchase_Duplicate_IsIdempotent",
+          "Status": "Passed",
+          "Duration": 0.0013773,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearServiceTests.TryPurchase_InsufficientFunds_ChangesNothing",
+          "Status": "Passed",
+          "Duration": 0.0006999,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearServiceTests.TryPurchase_Success_DeductsCash_AddsId_RaisesEventsInOrder",
+          "Status": "Passed",
+          "Duration": 0.0009914,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearServiceTests.TryPurchase_Tier2WithoutTier1_IsRejected",
+          "Status": "Passed",
+          "Duration": 0.0006516,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.GearServiceTests.TryPurchase_UnknownId_IsRejected",
+          "Status": "Passed",
+          "Duration": 0.0003244,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.AdjacentSeparators_Rejected",
+          "Status": "Passed",
+          "Duration": 0.0008752,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Blocklist_CatchesLeetAndSeparatorEvasion",
+          "Status": "Passed",
+          "Duration": 0.0003204,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Blocklist_FalsePositiveGuards",
+          "Status": "Passed",
+          "Duration": 0.0003811,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Blocklist_ScunthorpeIsAcceptedFalsePositive",
+          "Status": "Passed",
+          "Duration": 0.0001659,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Charset_RejectsEverythingElse",
+          "Status": "Passed",
+          "Duration": 0.0002993,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Cooldown_ExactBoundaries",
+          "Status": "Passed",
+          "Duration": 0.0007244,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Cooldown_NeverChanged_AllowsImmediately",
+          "Status": "Passed",
+          "Duration": 0.0000949,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Copy_MapIsExact",
+          "Status": "Passed",
+          "Duration": 0.0003033,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Default_IsItselfValid",
+          "Status": "Passed",
+          "Duration": 0.0000844,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Display_PrefixesAt",
+          "Status": "Passed",
+          "Duration": 0.0001108,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Edges_RejectSeparatorFirstOrLast",
+          "Status": "Passed",
+          "Duration": 0.0001282,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Length_Boundaries",
+          "Status": "Passed",
+          "Duration": 0.0001261,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Normalize_ExactValues",
+          "Status": "Passed",
+          "Duration": 0.0000968,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Reserved_ExactOnNormalized",
+          "Status": "Passed",
+          "Duration": 0.0001135,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.TryRename_Blocked_IsNoOp",
+          "Status": "Passed",
+          "Duration": 0.0003846,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.TryRename_OnCooldown_IsNoOp",
+          "Status": "Passed",
+          "Duration": 0.0001715,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.TryRename_Same_IsUnchangedAndFree",
+          "Status": "Passed",
+          "Duration": 0.0002052,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.TryRename_Success_MutatesAndFiresOnce",
+          "Status": "Passed",
+          "Duration": 0.0002934,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.IdentityTests.Whitespace_IsTrimmedNotRejected",
+          "Status": "Passed",
+          "Duration": 0.0001328,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.JsonCodecTests.Json_RoundTripsEdgeValues",
+          "Status": "Passed",
+          "Duration": 0.0022835,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(\"{a:1}\")",
+          "Status": "Passed",
+          "Duration": 0.0009812,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(\"[1,]\")",
+          "Status": "Passed",
+          "Duration": 0.0001452,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(\"{\\\"a\\\":NaN}\")",
+          "Status": "Passed",
+          "Duration": 0.0001252,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(\"{} trailing\")",
+          "Status": "Passed",
+          "Duration": 0.0001071,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.ComputeTotal_NeverDropsBelowOne",
+          "Status": "Passed",
+          "Duration": 0.0005887,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(100,9,9,9,497)",
+          "Status": "Passed",
+          "Duration": 0.0007597,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(100,4,4,4,146)",
+          "Status": "Passed",
+          "Duration": 0.0001017,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(10000,9,9,9,10346)",
+          "Status": "Passed",
+          "Duration": 0.0000791,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(10000,4,4,4,3045)",
+          "Status": "Passed",
+          "Duration": 0.0000999,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(1000,7,7,7,1229)",
+          "Status": "Passed",
+          "Duration": 0.0000904,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(497,System.Int32[])",
+          "Status": "Passed",
+          "Duration": 0.0003641,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(146,System.Int32[])",
+          "Status": "Passed",
+          "Duration": 0.0000576,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(10346,System.Int32[])",
+          "Status": "Passed",
+          "Duration": 0.0000543,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(3045,System.Int32[])",
+          "Status": "Passed",
+          "Duration": 0.0000444,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(1229,System.Int32[])",
+          "Status": "Passed",
+          "Duration": 0.0000574,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,435)",
+          "Status": "Passed",
+          "Duration": 0.0006344,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.45d,1647)",
+          "Status": "Passed",
+          "Duration": 0.0001103,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.45d,9048)",
+          "Status": "Passed",
+          "Duration": 0.0001113,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.168d,300.0d,1.0d,1.45d,508)",
+          "Status": "Passed",
+          "Duration": 0.0000901,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(0.778d,300.0d,1.0d,1.45d,338)",
+          "Status": "Passed",
+          "Duration": 0.0001016,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(0.65d,300.0d,1.0d,1.45d,283)",
+          "Status": "Passed",
+          "Duration": 0.0000946,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,300)",
+          "Status": "Passed",
+          "Duration": 0.0000993,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.0d,1136)",
+          "Status": "Passed",
+          "Duration": 0.0000932,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.0d,6240)",
+          "Status": "Passed",
+          "Duration": 0.000104,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.082d,300.0d,1.0d,1.0d,325)",
+          "Status": "Passed",
+          "Duration": 0.0000944,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,326.0d,1.0d,1.45d,473)",
+          "Status": "Passed",
+          "Duration": 0.0001031,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,1.3d,390)",
+          "Status": "Passed",
+          "Duration": 0.0006661,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,1.3d,566)",
+          "Status": "Passed",
+          "Duration": 0.000136,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.0d,0.85d,965)",
+          "Status": "Passed",
+          "Duration": 0.0000822,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.0d,1.3d,8112)",
+          "Status": "Passed",
+          "Duration": 0.0001054,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,1.0d,435)",
+          "Status": "Passed",
+          "Duration": 0.0001017,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,1.0d,300)",
+          "Status": "Passed",
+          "Duration": 0.0000805,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,300.0d,1.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0007824,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,300.0d,1.0d,1.45d)",
+          "Status": "Passed",
+          "Duration": 0.0001071,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,1135.7010852d,1.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0001118,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,1135.7010852d,1.0d,1.45d)",
+          "Status": "Passed",
+          "Duration": 0.0000923,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,6240.0d,1.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0001013,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,6240.0d,1.0d,1.45d)",
+          "Status": "Passed",
+          "Duration": 0.0001147,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.168d,300.0d,1.0d,1.45d)",
+          "Status": "Passed",
+          "Duration": 0.0000832,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(0.778d,300.0d,1.0d,1.45d)",
+          "Status": "Passed",
+          "Duration": 0.0000936,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(0.65d,300.0d,1.0d,1.45d)",
+          "Status": "Passed",
+          "Duration": 0.0001019,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.082d,300.0d,1.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0001009,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,300.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0006842,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,1135.7010852d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0000986,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,6240.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0001361,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.168d,300.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.000085,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.778d,300.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0001039,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.65d,300.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0000897,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.082d,300.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0000926,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,326.0d,1.0d)",
+          "Status": "Passed",
+          "Duration": 0.0000839,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.2d,0.0d,0.85d)",
+          "Status": "Passed",
+          "Duration": 0.0000839,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(2.0d,6240.0d,1.15d)",
+          "Status": "Passed",
+          "Duration": 0.0001037,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(27,1.658d)",
+          "Status": "Passed",
+          "Duration": 0.0005062,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(12,0.488d)",
+          "Status": "Passed",
+          "Duration": 0.0000956,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(30,2.0d)",
+          "Status": "Passed",
+          "Duration": 0.0000516,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(3,0.218d)",
+          "Status": "Passed",
+          "Duration": 0.0000608,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Reach_WorkedValues_MatchSpec(100,300.0d,0.0001d)",
+          "Status": "Passed",
+          "Duration": 0.0006226,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Reach_WorkedValues_MatchSpec(10000,6240.0d,0.0001d)",
+          "Status": "Passed",
+          "Duration": 0.0001232,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.Reach_WorkedValues_MatchSpec(1000,1135.7011d,0.0001d)",
+          "Status": "Passed",
+          "Duration": 0.0000812,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_ExampleA_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0003765,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_ExampleB_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0001616,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_ExampleC_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0001475,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_ExampleD_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0001587,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_ExampleE_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0001652,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(1)",
+          "Status": "Passed",
+          "Duration": 0.0005988,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(2)",
+          "Status": "Passed",
+          "Duration": 0.00009,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(7)",
+          "Status": "Passed",
+          "Duration": 0.0000924,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(99)",
+          "Status": "Passed",
+          "Duration": 0.0000832,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(146)",
+          "Status": "Passed",
+          "Duration": 0.0000953,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(497)",
+          "Status": "Passed",
+          "Duration": 0.0000894,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(1229)",
+          "Status": "Passed",
+          "Duration": 0.0001162,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(3045)",
+          "Status": "Passed",
+          "Duration": 0.0000835,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(10346)",
+          "Status": "Passed",
+          "Duration": 0.0000842,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(999999)",
+          "Status": "Passed",
+          "Duration": 0.0000863,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_ExampleADay14_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0002213,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_ExampleCDay2_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0001875,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(1)",
+          "Status": "Passed",
+          "Duration": 0.0005211,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(2)",
+          "Status": "Passed",
+          "Duration": 0.000078,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(7)",
+          "Status": "Passed",
+          "Duration": 0.0000817,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(99)",
+          "Status": "Passed",
+          "Duration": 0.0000749,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(146)",
+          "Status": "Passed",
+          "Duration": 0.0000742,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(497)",
+          "Status": "Passed",
+          "Duration": 0.0000693,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(1229)",
+          "Status": "Passed",
+          "Duration": 0.0000812,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(3045)",
+          "Status": "Passed",
+          "Duration": 0.0000659,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(10346)",
+          "Status": "Passed",
+          "Duration": 0.0000774,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(999999)",
+          "Status": "Passed",
+          "Duration": 0.0000663,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LocalTimeNightWindowTests.NonWrappingWindow_1To5_MatchesExpectedBoundaries",
+          "Status": "Passed",
+          "Duration": 0.0006829,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.LocalTimeNightWindowTests.WrappingWindow_22To6_MatchesExpectedBoundaries",
+          "Status": "Passed",
+          "Duration": 0.0003752,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Facade_MasteryOptOut",
+          "Status": "Passed",
+          "Duration": 0.0014978,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Hype_LikeChainExactRows",
+          "Status": "Passed",
+          "Duration": 0.0004854,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Hype_OffIsBitIdentical",
+          "Status": "Passed",
+          "Duration": 0.0214809,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.HypePermille_ExactRows",
+          "Status": "Passed",
+          "Duration": 0.0031705,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.HypeRoll_IsDeterministicAndDisjoint",
+          "Status": "Passed",
+          "Duration": 0.0045896,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.MasteryLadder_PostCountsAtCalibrationScore",
+          "Status": "Passed",
+          "Duration": 0.0008852,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.MasteryProvider_FeedsCreation",
+          "Status": "Passed",
+          "Duration": 0.001315,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.MasteryTier_ThresholdBoundaries",
+          "Status": "Passed",
+          "Duration": 0.0013491,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.MasteryXp_GainExactRows",
+          "Status": "Passed",
+          "Duration": 0.0008694,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.OffSpecChurn_ExactRows",
+          "Status": "Passed",
+          "Duration": 0.0021722,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.OffSpecChurn_GatesAndFunnel",
+          "Status": "Passed",
+          "Duration": 0.0034197,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Pivot_CooldownAndGraceBoundaries",
+          "Status": "Passed",
+          "Duration": 0.0009819,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Pivot_SoftensChurn",
+          "Status": "Passed",
+          "Duration": 0.0002413,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Pivot_TryAnnounce",
+          "Status": "Passed",
+          "Duration": 0.0006586,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Publish_GrantsXpOnBothOverloads",
+          "Status": "Passed",
+          "Duration": 0.0004193,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MasteryTests.Specialization_DerivationAndTieBreaks",
+          "Status": "Passed",
+          "Duration": 0.0005432,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneCatalogTests.Catalog_SortsAscending_AndRejectsDuplicateIds",
+          "Status": "Passed",
+          "Duration": 0.0012444,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneFacadeTests.CatchUp_CrossesThreshold_ClaimsAndSetsPending",
+          "Status": "Passed",
+          "Duration": 0.004938,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneFacadeTests.CatchUp_IsStringIdenticalToOnlinePlay_IncludingMilestones",
+          "Status": "Passed",
+          "Duration": 0.0011063,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneFacadeTests.CatchUp_MultiThreshold_AllClaimedOneCard",
+          "Status": "Passed",
+          "Duration": 0.0017385,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneFacadeTests.Facade_EventFollowerDelta_TriggersClaim",
+          "Status": "Passed",
+          "Duration": 0.0013707,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneFacadeTests.Facade_NoMilestoneCatalog_IsFullyInert",
+          "Status": "Passed",
+          "Duration": 0.0005518,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneFacadeTests.Facade_PostDayConversion_TriggersClaim",
+          "Status": "Passed",
+          "Duration": 0.0010188,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneSaveTests.Load_DuplicateClaimedMilestoneId_DedupesAndWarns",
+          "Status": "Passed",
+          "Duration": 0.0013822,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneSaveTests.Load_MigratesV0ToV4_FullChain",
+          "Status": "Passed",
+          "Duration": 0.0045636,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneSaveTests.Load_MigratesV3ToV4",
+          "Status": "Passed",
+          "Duration": 0.0005216,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneSaveTests.Load_MissingClaimedMilestoneIdsAtV4_IsCorruption",
+          "Status": "Passed",
+          "Duration": 0.0004115,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneSaveTests.Load_PendingRepairs_PendingNotClaimedIsAddedToClaimed",
+          "Status": "Passed",
+          "Duration": 0.0006219,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneSaveTests.Load_PendingRepairs_UnknownPendingIsCleared",
+          "Status": "Passed",
+          "Duration": 0.0005567,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneSaveTests.Load_UnknownClaimedMilestoneId_KeptAndWarns",
+          "Status": "Passed",
+          "Duration": 0.0006565,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.ClearPending_LeavesClaimsAndCashIntact",
+          "Status": "Passed",
+          "Duration": 0.0012247,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Ctor_Reconciles_SilentlyBackClaims",
+          "Status": "Passed",
+          "Duration": 0.0009116,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Ctor_Reconciliation_IsIdempotentOnV4Save",
+          "Status": "Passed",
+          "Duration": 0.0005062,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.CurrentTitle_IsHighestClaimed",
+          "Status": "Passed",
+          "Duration": 0.0003942,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Evaluate_BelowThreshold_ClaimsNothing",
+          "Status": "Passed",
+          "Duration": 0.000331,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Evaluate_ExactThreshold_ClaimsAndCredits",
+          "Status": "Passed",
+          "Duration": 0.0017028,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Evaluate_FollowersDrop_DoesNotUnclaimOrRefire",
+          "Status": "Passed",
+          "Duration": 0.000382,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Evaluate_MultiCross_ClaimsAllCreditsAll_PendingIsHighest",
+          "Status": "Passed",
+          "Duration": 0.0007204,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Evaluate_Repeated_IsIdempotent",
+          "Status": "Passed",
+          "Duration": 0.0004956,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.Pending_UnknownId_ReturnsNullWithoutThrowing",
+          "Status": "Passed",
+          "Duration": 0.0002825,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.MilestoneServiceTests.ZeroCode_NewMilestoneFromCatalogAlone",
+          "Status": "Passed",
+          "Duration": 0.0008155,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0008009,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(0.4f,1.03f)",
+          "Status": "Passed",
+          "Duration": 0.0000795,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(0.8f,1.06f)",
+          "Status": "Passed",
+          "Duration": 0.0000802,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(1.6f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0000755,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.TabBounceScale_ClampsOutOfRangeInput",
+          "Status": "Passed",
+          "Duration": 0.0003698,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0003353,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.2f,1.1575f)",
+          "Status": "Passed",
+          "Duration": 0.0000938,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.4f,1.18f)",
+          "Status": "Passed",
+          "Duration": 0.0001025,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.7f,1.0225f)",
+          "Status": "Passed",
+          "Duration": 0.0000741,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(1.0f,1.0f)",
+          "Status": "Passed",
+          "Duration": 0.0000744,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.ArePipsVisible_HomeTabsOrSleep",
+          "Status": "Passed",
+          "Duration": 0.000693,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.AreShellChipsVisible_HomeTabsOnly",
+          "Status": "Passed",
+          "Duration": 0.0010551,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.IsNavBarVisible_TabsOnly",
+          "Status": "Passed",
+          "Duration": 0.0002368,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.IsRoomVisible_WorkedCases",
+          "Status": "Passed",
+          "Duration": 0.0003232,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.IsTabScreen_ConceptProductionPolish_AreFalse",
+          "Status": "Passed",
+          "Duration": 0.0002194,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.IsTabScreen_HomeFeedShopProfileOnly",
+          "Status": "Passed",
+          "Duration": 0.0004159,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.IsTabScreen_Username_IsFalse",
+          "Status": "Passed",
+          "Duration": 0.0001288,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.IsTopBarVisible_EverythingButTitle",
+          "Status": "Passed",
+          "Duration": 0.0001979,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.ModeFor_ConceptProductionPolish_AreModal",
+          "Status": "Passed",
+          "Duration": 0.000432,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.ModeFor_MapsEveryScreenKind",
+          "Status": "Passed",
+          "Duration": 0.0004469,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.ModeFor_Username_IsTitle",
+          "Status": "Passed",
+          "Duration": 0.0001451,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.TabFor_NonTabKind_Throws",
+          "Status": "Passed",
+          "Duration": 0.0008368,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.TabFor_ScreenFor_RoundTrip",
+          "Status": "Passed",
+          "Duration": 0.0003411,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NavPolicyTests.TabFor_Username_Throws",
+          "Status": "Passed",
+          "Duration": 0.0003087,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NewGameFactoryTests.CreateFreshState_IsPristine",
+          "Status": "Passed",
+          "Duration": 0.0006108,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NewGameFactoryTests.FreshState_Defaults",
+          "Status": "Passed",
+          "Duration": 0.0004801,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NewGameFactoryTests.NewGameOverwrite_HasSaveRemainsTrue",
+          "Status": "Passed",
+          "Duration": 0.0017931,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NewGameFactoryTests.NewGameOverwrite_ProducesLoadableFreshSave_AndNoBackup",
+          "Status": "Passed",
+          "Duration": 0.0016404,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.NumberFormatterTests.NumberFormatter_HudFollowers",
+          "Status": "Passed",
+          "Duration": 0.0021116,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.AdvanceTicks_WorksWhilePaused",
+          "Status": "Passed",
+          "Duration": 0.0007044,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Burnout_ApplyExactValues",
+          "Status": "Passed",
+          "Duration": 0.0004237,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Burnout_ConsumesNoRng",
+          "Status": "Passed",
+          "Duration": 0.0016061,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Burnout_KFromRollingWindow",
+          "Status": "Passed",
+          "Duration": 0.0007693,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Burnout_LikeTotals",
+          "Status": "Passed",
+          "Duration": 0.0003944,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Burnout_MidnightIsNotAnEscape",
+          "Status": "Passed",
+          "Duration": 0.0003133,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Burnout_PermilleTableClamps",
+          "Status": "Passed",
+          "Duration": 0.000527,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.CatchUp_CapUnchanged",
+          "Status": "Passed",
+          "Duration": 0.0004403,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.CatchUp_StillTickForTickIdentical",
+          "Status": "Passed",
+          "Duration": 0.0008473,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.GameTime_IsNight",
+          "Status": "Passed",
+          "Duration": 0.0004037,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.GameTime_TickAndHour",
+          "Status": "Passed",
+          "Duration": 0.0005015,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.GameTime_TicksUntilTickOfDay",
+          "Status": "Passed",
+          "Duration": 0.0004064,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.OneGameDayOfRegenBuysOnePost",
+          "Status": "Passed",
+          "Duration": 0.0003252,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Pacing_OptOut",
+          "Status": "Passed",
+          "Duration": 0.0004742,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.PausedClock_DiscardsRealTime",
+          "Status": "Passed",
+          "Duration": 0.0002484,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.Publish_StampsBurnoutPermilleAndEffectiveSum",
+          "Status": "Passed",
+          "Duration": 0.0004073,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.SameDaySecondPost_ThenBlocked",
+          "Status": "Passed",
+          "Duration": 0.000677,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.SleepEndsAtWakeTick",
+          "Status": "Passed",
+          "Duration": 0.0004855,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.SteadyState_WakesFull",
+          "Status": "Passed",
+          "Duration": 0.0002784,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.PacingTests.ThreeDayNarrative_Ledger",
+          "Status": "Passed",
+          "Duration": 0.0033448,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ProfileStatsTests.EmptyList_ReturnsZeros",
+          "Status": "Passed",
+          "Duration": 0.0009458,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ProfileStatsTests.PostsLive_CountsIncompleteOnly",
+          "Status": "Passed",
+          "Duration": 0.000672,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ProfileStatsTests.PostsPublished_CountsAllPosts",
+          "Status": "Passed",
+          "Duration": 0.0001508,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ProfileStatsTests.TotalLikes_AccumulatesAsLong_NoIntOverflow",
+          "Status": "Passed",
+          "Duration": 0.0003749,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ProfileStatsTests.TotalLikes_SumsAllPosts",
+          "Status": "Passed",
+          "Duration": 0.000146,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomAnchorsTests.DioramaTop_PrimaryTarget_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0004222,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomAnchorsTests.DioramaTop_ShortAspect_HeadClampActive",
+          "Status": "Passed",
+          "Duration": 0.0001441,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomAnchorsTests.DioramaTop_TabletAspect_HeadClampActive",
+          "Status": "Passed",
+          "Duration": 0.000127,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomAnchorsTests.StandingCanvasY_IsFloorAnchorMinusContentHeight",
+          "Status": "Passed",
+          "Duration": 0.0001456,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomAnchorsTests.ToPercent_BedAnchor_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0004179,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomAnchorsTests.ToPercent_IdleAnchor_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0001977,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomAnchorsTests.ToPercent_SleepingAnchor_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0001922,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.Clamp_AboveMax_Is387",
+          "Status": "Passed",
+          "Duration": 0.000434,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.Clamp_BelowZero_IsZero",
+          "Status": "Passed",
+          "Duration": 0.0001611,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.DesiredCam_InsideDeadzone_HoldsCamera",
+          "Status": "Passed",
+          "Duration": 0.0002476,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.DesiredCam_PastLeftEdge_PushesLeft",
+          "Status": "Passed",
+          "Duration": 0.0001329,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.DesiredCam_PastRightEdge_PushesRight",
+          "Status": "Passed",
+          "Duration": 0.000158,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.Follow_LargeDt_NeverOvershoots",
+          "Status": "Passed",
+          "Duration": 0.0007163,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.Follow_ThreeSteps_MatchWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0002173,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.Snap_100",
+          "Status": "Passed",
+          "Duration": 0.0001804,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.Snap_322",
+          "Status": "Passed",
+          "Duration": 0.0001322,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.Snap_545",
+          "Status": "Passed",
+          "Duration": 0.0001512,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomCameraMathTests.TranslateXPx_IsWholeDevicePixels",
+          "Status": "Passed",
+          "Duration": 0.0002396,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomPropSelectionTests.SpriteIdForTier_MicWorkedValues_MatchSpec(null,0,null)",
+          "Status": "Passed",
+          "Duration": 0.0010613,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomPropSelectionTests.SpriteIdForTier_MicWorkedValues_MatchSpec(null,1,\"prop_mic_t1\")",
+          "Status": "Passed",
+          "Duration": 0.0000894,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(\"prop_ringlight\",0,\"prop_ringlight\")",
+          "Status": "Passed",
+          "Duration": 0.0004061,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(\"prop_ringlight\",1,\"prop_ringlight_t1\")",
+          "Status": "Passed",
+          "Duration": 0.0000877,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(\"prop_ringlight\",2,\"prop_ringlight_t2\")",
+          "Status": "Passed",
+          "Duration": 0.000076,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(\"prop_ringlight\",3,\"prop_ringlight_t2\")",
+          "Status": "Passed",
+          "Duration": 0.0000865,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomSlotPlacementTests.NoOverride_UsesSlotAnchorAndSort",
+          "Status": "Passed",
+          "Duration": 0.0011771,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomSlotPlacementTests.Tier0_NoStock_Hidden",
+          "Status": "Passed",
+          "Duration": 0.0002471,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomSlotPlacementTests.Tier0_WithStock_VisibleStockIndexMinusOne",
+          "Status": "Passed",
+          "Duration": 0.0002817,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomSlotPlacementTests.TierAboveMax_ClampsToLastTier",
+          "Status": "Passed",
+          "Duration": 0.000183,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomSlotPlacementTests.TierOverride_AppliesAnchorAndSort",
+          "Status": "Passed",
+          "Duration": 0.0005398,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomSortOrderTests.DeskGroup_IsStrictlyOrdered",
+          "Status": "Passed",
+          "Duration": 0.0003491,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomSortOrderTests.Rug_IsBehindEveryPhysicalProp",
+          "Status": "Passed",
+          "Duration": 0.000217,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.DioramaTopPx_FourThree",
+          "Status": "Passed",
+          "Duration": 0.0004383,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.DioramaTopPx_Reference",
+          "Status": "Passed",
+          "Duration": 0.000159,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.DioramaTopPx_SixteenNine",
+          "Status": "Passed",
+          "Duration": 0.0001271,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.Scale_ReferenceDevice_IsFive",
+          "Status": "Passed",
+          "Duration": 0.000136,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.ToPercent_Bed_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0003981,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.ToPercent_Desk_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0002072,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.ToPercent_PcTier0_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0002375,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.ToPercent_PcTier2_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0002091,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomV2MetricsTests.ToPercent_SharedAnchorAcrossTiers_KeepsBaseRow",
+          "Status": "Passed",
+          "Duration": 0.0001941,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomWaypointTests.EveryWaypoint_FramesCharacterFully",
+          "Status": "Passed",
+          "Duration": 0.0007232,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.RoomWaypointTests.Waypoints_AreAscendingAndInsideCanvas",
+          "Status": "Passed",
+          "Duration": 0.0004009,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SafeAreaMetricsTests.DifferentScreenAndPanelResolution_ScalesProportionally",
+          "Status": "Passed",
+          "Duration": 0.0009969,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SafeAreaMetricsTests.FullBleed_NoInsets",
+          "Status": "Passed",
+          "Duration": 0.0002561,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SafeAreaMetricsTests.SamePanelAndScreen_NotchAndHomeIndicator",
+          "Status": "Passed",
+          "Duration": 0.0001625,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SafeAreaMetricsTests.ZeroScreenSize_ReturnsAllZero",
+          "Status": "Passed",
+          "Duration": 0.0002441,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_CorruptJson_BacksUpAndReportsRecovery",
+          "Status": "Passed",
+          "Duration": 0.001437,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_DailyLikesShorterThanLifetime_IsCorruption",
+          "Status": "Passed",
+          "Duration": 0.0015235,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_DuplicatePostIndex_IsCorruption",
+          "Status": "Passed",
+          "Duration": 0.0011572,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_FutureVersion_BacksUpAndStartsFresh",
+          "Status": "Passed",
+          "Duration": 0.0009054,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(\"\")",
+          "Status": "Passed",
+          "Duration": 0.0009526,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(\"null\")",
+          "Status": "Passed",
+          "Duration": 0.0001374,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(\"[1,2,3]\")",
+          "Status": "Passed",
+          "Duration": 0.0001176,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(\"{}\")",
+          "Status": "Passed",
+          "Duration": 0.0002269,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(\" binary\")",
+          "Status": "Passed",
+          "Duration": 0.0001173,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(\"{\\\"schemaVersion\\\":\\\"one\\\",\\\"state\\\":{}}\")",
+          "Status": "Passed",
+          "Duration": 0.0002202,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveIntegrationTests.Load_NoFile_ReturnsNoSaveFound",
+          "Status": "Passed",
+          "Duration": 0.0006643,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveIntegrationTests.RestoredClockAndPosts_ContinueTicking",
+          "Status": "Passed",
+          "Duration": 0.0049678,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveIntegrationTests.SaveLoadCycle_DoesNotPerturbDeterminism",
+          "Status": "Passed",
+          "Duration": 0.0018539,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveIntegrationTests.WriteAtomic_LeavesNoTempFileAndPreservesOldFileOnFailure",
+          "Status": "Passed",
+          "Duration": 0.0050077,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.LegacyPost_LikeOutputBitIdentical",
+          "Status": "Passed",
+          "Duration": 0.0017895,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.Load_MigratesV1PayloadToCurrentVersion",
+          "Status": "Passed",
+          "Duration": 0.0023788,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.Load_MigratesVersionZeroPayloadToCurrentVersion",
+          "Status": "Passed",
+          "Duration": 0.0020945,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.Load_MissingSchemaVersion_TreatedAsVersionZero",
+          "Status": "Passed",
+          "Duration": 0.0004736,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.Migration_DiscardsInlineTickLikesAndRecomputes",
+          "Status": "Passed",
+          "Duration": 0.0014215,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.Migration_V4ToV5_AddsMasteryDefaults",
+          "Status": "Passed",
+          "Duration": 0.0013009,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.Migration_V4ToV5_AddsUsernameDefaults",
+          "Status": "Passed",
+          "Duration": 0.0012659,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveMigrationTests.Migration_V4ToV5_PostsGainProductionEngagement",
+          "Status": "Passed",
+          "Duration": 0.0010874,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Gear_AddsNoSaveKeys",
+          "Status": "Passed",
+          "Duration": 0.0023214,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Load_RecomputesTickLikesFromDailyLikes",
+          "Status": "Passed",
+          "Duration": 0.0014679,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Save_OmitsDerivedFields",
+          "Status": "Passed",
+          "Duration": 0.0012033,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Save_ProducesExpectedJsonText",
+          "Status": "Passed",
+          "Duration": 0.000884,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Save_ThenLoad_RoundTripsEveryFieldExactly",
+          "Status": "Passed",
+          "Duration": 0.0021027,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Save_V5_AuthoritativeKeyOrderAndRoundTrip",
+          "Status": "Passed",
+          "Duration": 0.0032581,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Save_V5_KeyOrderAndRoundTrip",
+          "Status": "Passed",
+          "Duration": 0.0010762,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.Save_V5_PostKeyOrderAndRoundTrip",
+          "Status": "Passed",
+          "Duration": 0.0015747,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.SaveLoad_RoundTripsCashAndGear",
+          "Status": "Passed",
+          "Duration": 0.0014204,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.SaveLoad_RoundTripsEventFields",
+          "Status": "Passed",
+          "Duration": 0.0016827,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveRoundTripTests.SaveLoad_RoundTripsTrendFields",
+          "Status": "Passed",
+          "Duration": 0.0014312,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_BadEventState_IsRepairedWithWarnings",
+          "Status": "Passed",
+          "Duration": 0.0030621,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_BadTrendBonus_IsRepairedWithWarning_ExceedsTotal",
+          "Status": "Passed",
+          "Duration": 0.0015153,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_BadTrendBonus_IsRepairedWithWarning_Negative",
+          "Status": "Passed",
+          "Duration": 0.0010782,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_NegativeCash_IsCorruption",
+          "Status": "Passed",
+          "Duration": 0.0009251,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_NextPostIndexBehindMaxPostIndex_IsRepaired",
+          "Status": "Passed",
+          "Duration": 0.0009168,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_PreEventV3Payload_DefaultsEventFieldsAndStaysV3",
+          "Status": "Passed",
+          "Duration": 0.0014064,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_PreTrendV2Payload_DefaultsTrendFieldsAndMigratesToV3",
+          "Status": "Passed",
+          "Duration": 0.0016643,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_TicksPerDayChanged_WarnsAndRecomputesWithCurrentConfig",
+          "Status": "Passed",
+          "Duration": 0.001195,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_UnknownGearId_KeepsItAndWarns",
+          "Status": "Passed",
+          "Duration": 0.0018098,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.Load_UnknownTopicId_KeepsPostAndWarns",
+          "Status": "Passed",
+          "Duration": 0.0012025,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.SoftRepair_BadUsernameAndTick",
+          "Status": "Passed",
+          "Duration": 0.0028997,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SaveValidationTests.SoftRepair_MasteryAndPivot",
+          "Status": "Passed",
+          "Duration": 0.0016998,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.ComputeFreshness_HalfResistanceLag1Repeat_PenaltyRoundsToTwo",
+          "Status": "Passed",
+          "Duration": 0.0006917,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.ComputeFreshness_WorkedSequence_MatchesSpec",
+          "Status": "Passed",
+          "Duration": 0.0010755,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.5d,0.5d,6,6)",
+          "Status": "Passed",
+          "Duration": 0.0007544,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.9d,0.85d,9,9)",
+          "Status": "Passed",
+          "Duration": 0.0000917,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.1d,0.2d,3,3)",
+          "Status": "Passed",
+          "Duration": 0.0000731,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.99d,0.99d,10,10)",
+          "Status": "Passed",
+          "Duration": 0.0000746,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.0d,0.0d,2,2)",
+          "Status": "Passed",
+          "Duration": 0.0000756,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.Generate_DifferentHistory_SameRngState_CreativityAndVisualsUnaffected",
+          "Status": "Passed",
+          "Duration": 0.001127,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoreGeneratorTests.Generate_TenThousandSeeds_ScoresAlwaysClamped",
+          "Status": "Passed",
+          "Duration": 0.2170601,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.FreshnessCrossover_DocumentedSofteningAtMaxedQ",
+          "Status": "Passed",
+          "Duration": 0.0010946,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.FreshnessCrossover_HoldsAtQEight",
+          "Status": "Passed",
+          "Duration": 0.0017019,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.Migration_MeanFill_SumPreserving_Exhaustive",
+          "Status": "Passed",
+          "Duration": 0.0061283,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.Migration_MeanFill_SumPreserving_Rows",
+          "Status": "Passed",
+          "Duration": 0.0002031,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.MinEffectiveScoreSum_IsFive",
+          "Status": "Passed",
+          "Duration": 0.0003469,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.Regression_OldNineVsNewMax",
+          "Status": "Passed",
+          "Duration": 0.0009222,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.ScoreCategory_OrderIsPinned",
+          "Status": "Passed",
+          "Duration": 0.000234,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.ScoreSum_ExactRows",
+          "Status": "Passed",
+          "Duration": 0.0006299,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.ScoreSum_UniformVectorIsThriceTheValue",
+          "Status": "Passed",
+          "Duration": 0.0021762,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ScoringTests.WeightedSumPermille_ExactRows",
+          "Status": "Passed",
+          "Duration": 0.0005773,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.ChipLabel_NegativePercent",
+          "Status": "Passed",
+          "Duration": 0.0005728,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.ChipLabel_PositivePercent",
+          "Status": "Passed",
+          "Duration": 0.0001732,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.ChipLabel_Zero_IsEmpty",
+          "Status": "Passed",
+          "Duration": 0.0001187,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.DayLabel_WorkedValues",
+          "Status": "Passed",
+          "Duration": 0.0002931,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.HintLabel_IsConstantCopy",
+          "Status": "Passed",
+          "Duration": 0.0001489,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.TooltipBody_NegativePercent",
+          "Status": "Passed",
+          "Duration": 0.000276,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.TooltipBody_PositivePercent",
+          "Status": "Passed",
+          "Duration": 0.0001224,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShellChipTextTests.TooltipBody_Zero_IsEmpty",
+          "Status": "Passed",
+          "Duration": 0.0001158,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.0f,0)",
+          "Status": "Passed",
+          "Duration": 0.000882,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.02f,15)",
+          "Status": "Passed",
+          "Duration": 0.0000987,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.04f,0)",
+          "Status": "Passed",
+          "Duration": 0.0000837,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.06f,-10)",
+          "Status": "Passed",
+          "Duration": 0.0001044,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.24f,0)",
+          "Status": "Passed",
+          "Duration": 0.0000673,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.3f,0)",
+          "Status": "Passed",
+          "Duration": 0.0000786,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.CashCreditedWhileShopOpen_FlipsInsufficientToAffordable_AndRaisesStatesChangedOnce",
+          "Status": "Passed",
+          "Duration": 0.0056685,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Visuals,0.3f,-0.6f,\"+0.3 Visuals, steadier scores\")",
+          "Status": "Passed",
+          "Duration": 0.0005936,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Visuals,0.7f,0.0f,\"+0.7 Visuals\")",
+          "Status": "Passed",
+          "Duration": 0.0000836,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Creativity,0.8f,-1.3f,\"+0.8 Creativity, steadier scores\")",
+          "Status": "Passed",
+          "Duration": 0.0000505,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Creativity,1.6f,0.0f,\"+1.6 Creativity\")",
+          "Status": "Passed",
+          "Duration": 0.000053,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.OwnedTiersFromLoadedState_RenderAsOwnedOnFirstBuild",
+          "Status": "Passed",
+          "Duration": 0.0004676,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.Purchase_AlreadyOwnedAndUnknownId_AreSurfacedAndInert",
+          "Status": "Passed",
+          "Duration": 0.0007102,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.Purchase_InsufficientFunds_RaisesResult_AndLeavesEveryStateUnchanged",
+          "Status": "Passed",
+          "Duration": 0.0015593,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.Purchase_Success_MarksRowOwned_UnlocksTier2_AndNeverPublishesIntermediateInsufficient",
+          "Status": "Passed",
+          "Duration": 0.0003313,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.Purchase_Tier2WithoutTier1_RaisesPrerequisiteMissing",
+          "Status": "Passed",
+          "Duration": 0.0004877,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(True,1,1,120,0,Owned)",
+          "Status": "Passed",
+          "Duration": 0.0005864,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,0,1,120,120,Affordable)",
+          "Status": "Passed",
+          "Duration": 0.0000907,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,0,1,120,119,Insufficient)",
+          "Status": "Passed",
+          "Duration": 0.0000757,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,0,2,480,99999,Locked)",
+          "Status": "Passed",
+          "Duration": 0.0000823,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,1,2,480,480,Affordable)",
+          "Status": "Passed",
+          "Duration": 0.0000753,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.Row_LockHint_NamesThePreviousTier",
+          "Status": "Passed",
+          "Duration": 0.0003859,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.Row_PriceFormatted_UsesDollarAndDigitGrouping",
+          "Status": "Passed",
+          "Duration": 0.0010821,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.ShopViewModelTests.Rows_AreOrderedByCatalogLineThenAscendingTier",
+          "Status": "Passed",
+          "Duration": 0.0007921,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.Overlap_SimultaneousPublish_DayBoundaryProcessedInPublishOrder",
+          "Status": "Passed",
+          "Duration": 0.0022641,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.Overlap_TwoPosts_AdvanceDeterministicallyInPublishOrder",
+          "Status": "Passed",
+          "Duration": 0.0026546,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.PublishPost_MidCurve_DoesNotAlterEarlierPostsArrays",
+          "Status": "Passed",
+          "Duration": 0.0007468,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.PublishPost_OffTrend_StampsNothingAndMatchesLegacyTotal",
+          "Status": "Passed",
+          "Duration": 0.0006217,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.PublishPost_OnTrend_StampsFlagAndExactBonus",
+          "Status": "Passed",
+          "Duration": 0.000561,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.PublishPost_SameSeedAndTopicSequence_ProducesIdenticalDailyLikes",
+          "Status": "Passed",
+          "Duration": 0.0023343,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.PublishPost_ScoresAndRngFactor_AreUnchangedByTrends",
+          "Status": "Passed",
+          "Duration": 0.002321,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.ScorePreview_PeekIsUnaffectedByTrend",
+          "Status": "Passed",
+          "Duration": 0.0016352,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.SimulationFacadeTests.TrendChanged_FiresBeforeFacadeDayAdvanced",
+          "Status": "Passed",
+          "Duration": 0.0007014,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.BeginModal_EndModal_RoundTripsFromNonHomeTab",
+          "Status": "Passed",
+          "Duration": 0.000787,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.BeginModal_TwiceThenEndModal_ReturnsFirstRecordedTab",
+          "Status": "Passed",
+          "Duration": 0.0002769,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.EndModal_WithoutBeginModal_ReturnsHome",
+          "Status": "Passed",
+          "Duration": 0.0001936,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.NewRouter_StartsOnHome_NotInModal",
+          "Status": "Passed",
+          "Duration": 0.0001921,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.TrySwitch_InModalMode_Fails",
+          "Status": "Passed",
+          "Duration": 0.0001813,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.TrySwitch_InSleepOrTitleMode_Fails",
+          "Status": "Passed",
+          "Duration": 0.0001572,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.TrySwitch_InTabsMode_Succeeds",
+          "Status": "Passed",
+          "Duration": 0.000186,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TabRouterTests.TrySwitch_SameTab_IsNoOp",
+          "Status": "Passed",
+          "Duration": 0.000121,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.HasSave_Cancel_DoesNotStart",
+          "Status": "Passed",
+          "Duration": 0.0010361,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.HasSave_Confirm_StartsNewGameOnce",
+          "Status": "Passed",
+          "Duration": 0.0004016,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.HasSave_ContinueEnabled",
+          "Status": "Passed",
+          "Duration": 0.0001903,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.HasSave_TapContinue_RequestsOnce_NoDialog",
+          "Status": "Passed",
+          "Duration": 0.0005164,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.HasSave_TapNewGame_OpensConfirmOnly",
+          "Status": "Passed",
+          "Duration": 0.000499,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.NoSave_ContinueDisabled_NoDialog",
+          "Status": "Passed",
+          "Duration": 0.0001689,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.NoSave_TapContinue_IsNoOp",
+          "Status": "Passed",
+          "Duration": 0.0002012,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.NoSave_TapNewGame_StartsImmediately",
+          "Status": "Passed",
+          "Duration": 0.0003154,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMenuModelTests.SetHasSave_EnablesContinue",
+          "Status": "Passed",
+          "Duration": 0.0001638,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMotionTests.HeartSpawnPoints_CycleAndAvoidReservedZones",
+          "Status": "Passed",
+          "Duration": 0.0017067,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMotionTests.KeyartTint_IsIdentityAtRestAndBreathes",
+          "Status": "Passed",
+          "Duration": 0.001037,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TitleMotionTests.WordmarkBob_QuantizedToNativePixels",
+          "Status": "Passed",
+          "Duration": 0.0039566,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendSelectorTests.TrendSelector_DifferentSeeds_ProduceDifferentSequences",
+          "Status": "Passed",
+          "Duration": 0.0011927,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendSelectorTests.TrendSelector_EmptyCatalog_ReturnsNullAndIsInert",
+          "Status": "Passed",
+          "Duration": 0.0007167,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendSelectorTests.TrendSelector_NeverRepeatsImmediately_ThreeTopics",
+          "Status": "Passed",
+          "Duration": 0.0056342,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendSelectorTests.TrendSelector_SameSeedAndCycle_ReturnsSameTopic",
+          "Status": "Passed",
+          "Duration": 0.0008488,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendSelectorTests.TrendSelector_SingleTopic_AlwaysThatTopic",
+          "Status": "Passed",
+          "Duration": 0.0005564,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendSelectorTests.TrendSelector_TwoTopics_StrictlyAlternates",
+          "Status": "Passed",
+          "Duration": 0.0020095,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendSelectorTests.TrendSelector_WeightsBiasSelection",
+          "Status": "Passed",
+          "Duration": 0.0034853,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendServiceTests.TrendService_FirstTrendExistsAtDayZero",
+          "Status": "Passed",
+          "Duration": 0.0009918,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendServiceTests.TrendService_LoadMidCycle_DerivesSameTrendAsUninterruptedRun",
+          "Status": "Passed",
+          "Duration": 0.0004502,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendServiceTests.TrendService_RotatesOnCycleBoundaryOnly",
+          "Status": "Passed",
+          "Duration": 0.0021946,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendTensionTests.FreshnessTension_CrossoverBandEndpoints_MatchSpec",
+          "Status": "Passed",
+          "Duration": 0.0004054,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendTensionTests.FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.0d)",
+          "Status": "Passed",
+          "Duration": 0.000683,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendTensionTests.FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.082d)",
+          "Status": "Passed",
+          "Duration": 0.0000964,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendTensionTests.FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.168d)",
+          "Status": "Passed",
+          "Duration": 0.0000772,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.TrendTensionTests.FreshnessTension_RideTwoBeatsRideThree_MatchesWorkedExample",
+          "Status": "Passed",
+          "Duration": 0.0020954,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "Game.Tests.WalletTests.Wallet_Credit_RaisesEventWithDelta_AndZeroIsSilent",
+          "Status": "Passed",
+          "Duration": 0.0022963,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 16.1,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": null,
+      "success": true,
+      "command": "run_tests",
+      "result": null,
+      "executionTimeMs": 16100,
+      "message": null,
+      "error": null,
+      "errorDetails": null,
+      "executedAt": "2026-08-25T15:09:28.908598Z"
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "/Users/alperen/Documents/Katafalk/Influence"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

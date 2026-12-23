@@ -1,0 +1,11 @@
+Use the image generation tool to EDIT the provided character sprite. Two reference images are attached: the front-facing pixel-art character master (identity and style authority) and idle frame 1 (rendering family, pose and registration baseline — match its pixel density, palette, rendering style, scale and position exactly).
+
+TASK: Frame 1 of a short "thinking / pondering" loop that plays while she picks a video topic. Same character, same front / slight three-quarter view, same standing spot, feet planted exactly as in the idle reference. Change ONLY this: her right hand is raised to her chin, index finger resting lightly on her cheek near the chin (classic pondering gesture), elbow bent in front of her torso; her head is tilted slightly; her eyes look up and to the upper-left of the frame, a thoughtful pondering expression with softly pursed lips; her left arm stays relaxed at her side with the canvas tote on that shoulder as in the reference. She holds NOTHING — no phone.
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun with gold scrunchie, wispy bangs, round gold-frame glasses (same frame weight as the references), gold earring, oversized cream cable-knit sweater half-tucked, cuffed light-blue mom jeans, mustard low-top sneakers, canvas tote bag with mustard stripe, warm-taupe elliptical contact shadow under the feet. Same palette, same pixel density, same proportions (~4.5 heads tall, standing height identical to the idle reference).
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No furniture, no effects, no thought bubble, no thought dots, no question marks, no sparkles — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show the hand-on-chin pose and the upward gaze — do NOT draw, paint, patch, or composite anything over the generated image afterward. Character stays centered at the same position and scale as the idle reference; feet on the same baseline; in-place, no travel.
+
+Save the result to think_01_raw.png in the working directory.

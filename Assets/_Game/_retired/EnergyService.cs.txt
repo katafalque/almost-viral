@@ -1,0 +1,106 @@
+using System;
+
+namespace Game.Core
+{
+    /// <summary>
+    /// Pacing gate on publishing (SPEC-energy.md §2). Pure integer arithmetic — draws
+    /// zero RNG (test 24a). Regen rides GameClock.Ticked, so it advances identically
+    /// online and during offline catch-up (AdvanceTicks fires the same event).
+    /// Constructed AFTER PostSimulator by SimulationFacade so that, within one tick,
+    /// likes/cash/followers land before EnergyChanged fires (event-order stability
+    /// only — no shared state between the two).
+    /// </summary>
+    public sealed class EnergyService
+    {
+        private readonly GameState _state;
+        private readonly EnergyConfig _cfg;
+
+        public int Current => _state.Energy;
+        public int Max => _cfg.MaxEnergy;
+        public int CostPerPost => _cfg.CostPerPost;
+        public bool CanPost => Current >= CostPerPost;
+        public int PostsAffordable => Current / CostPerPost;
+        public float Fill01 => Current / (float)Max;
+
+        /// <summary>Not in spec §8's API list; added alongside SleepTargetTicks because
+        /// Presentation's SleepFlowState needs both to drive the Asleep phase's exit
+        /// condition and clock-speed multiplier without duplicating EnergyConfig.</summary>
+        public int SleepMaxTicks => _cfg.SleepMaxTicks;
+        public double SleepClockSpeed => _cfg.SleepClockSpeed;
+
+        public event Action<int, int> EnergyChanged; // newValue, delta
+
+        public EnergyService(GameState state, EnergyConfig cfg, GameClock clock)
+        {
+            _state = state;
+            _cfg = cfg;
+
+            // SPEC-energy.md §6.2: the sentinel (-1, same value as the field default) is
+            // resolved to full here — this one line covers a migrated save, a brand-new
+            // game, AND a designer lowering MaxEnergy on an existing save (clamp, not
+            // sentinel-replace, for any non-negative value).
+            _state.Energy = _state.Energy < 0 ? _cfg.MaxEnergy : Math.Min(_state.Energy, _cfg.MaxEnergy);
+
+            clock.Ticked += OnTicked;
+        }
+
+        private void OnTicked(int absoluteTick)
+        {
+            int before = _state.Energy;
+            int after = Math.Min(_cfg.MaxEnergy, before + _cfg.RegenPerTick);
+            if (after == before) return;
+
+            _state.Energy = after;
+            EnergyChanged?.Invoke(after, after - before);
+        }
+
+        /// <summary>ceil((posts*Cost - Current) / RegenPerTick), floored at 0.</summary>
+        public int TicksToAfford(int posts = 1)
+        {
+            int needed = posts * _cfg.CostPerPost - Current;
+            if (needed <= 0) return 0;
+            return (needed + _cfg.RegenPerTick - 1) / _cfg.RegenPerTick;
+        }
+
+        /// <summary>Ticks needed to reach full from Current (ceil, RegenPerTick-aware),
+        /// clamped to EnergyConfig.SleepMaxTicks (SPEC-energy.md §4.2 tests 9/10). Pure
+        /// arithmetic — informational only, the sleep phase's own exit condition is
+        /// "Energy == Max OR ticks >= SleepMaxTicks", evaluated independently.</summary>
+        public int SleepTargetTicks()
+        {
+            int needed = Max - Current;
+            if (needed <= 0) return 0;
+            int ticksNeeded = (needed + _cfg.RegenPerTick - 1) / _cfg.RegenPerTick;
+            return Math.Min(ticksNeeded, _cfg.SleepMaxTicks);
+        }
+
+        /// <summary>SPEC-events.md §7: clamps to [0, Max], raises EnergyChanged with the
+        /// ACTUAL delta (silent when the actual delta is 0, e.g. delta &gt; 0 while already
+        /// at Max — the Wallet.Credit(0) precedent), and returns the actual delta.</summary>
+        public int ApplyDelta(int delta)
+        {
+            if (delta == 0) return 0;
+
+            int before = _state.Energy;
+            int after = Math.Max(0, Math.Min(_cfg.MaxEnergy, before + delta));
+            int actual = after - before;
+            if (actual == 0) return 0;
+
+            _state.Energy = after;
+            EnergyChanged?.Invoke(after, actual);
+            return actual;
+        }
+
+        /// <summary>Spends CostPerPost if affordable. Returns false (no mutation) otherwise
+        /// — callers must check CanPost/TrySpendForPost's own return, never spend blind.</summary>
+        public bool TrySpendForPost()
+        {
+            if (!CanPost) return false;
+
+            int before = _state.Energy;
+            _state.Energy = before - _cfg.CostPerPost;
+            EnergyChanged?.Invoke(_state.Energy, _state.Energy - before);
+            return true;
+        }
+    }
+}

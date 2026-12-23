@@ -1,0 +1,351 @@
+{
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/raw/gear_3x3.png",
+  "rows": 3,
+  "cols": 3,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "spr-prop-pc-t0",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        341,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        63,
+        123,
+        304,
+        328
+      ],
+      "padded_crop_bbox": [
+        55,
+        115,
+        312,
+        333
+      ],
+      "edge_touch": false,
+      "output_size": [
+        257,
+        218
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-prop-pc-t0/prop.png"
+    },
+    {
+      "index": 1,
+      "label": "spr-prop-pc-t1",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        341,
+        0,
+        682,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        47,
+        111,
+        333,
+        325
+      ],
+      "padded_crop_bbox": [
+        39,
+        103,
+        333,
+        333
+      ],
+      "edge_touch": true,
+      "output_size": [
+        294,
+        230
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-prop-pc-t1/prop.png"
+    },
+    {
+      "index": 2,
+      "label": "spr-prop-pc-t2",
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        682,
+        0,
+        1023,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        0,
+        148,
+        298,
+        318
+      ],
+      "padded_crop_bbox": [
+        0,
+        140,
+        306,
+        326
+      ],
+      "edge_touch": true,
+      "output_size": [
+        306,
+        186
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-prop-pc-t2/prop.png"
+    },
+    {
+      "index": 3,
+      "label": "spr-prop-mic-t1",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        341,
+        341,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        122,
+        81,
+        227,
+        306
+      ],
+      "padded_crop_bbox": [
+        114,
+        73,
+        235,
+        314
+      ],
+      "edge_touch": false,
+      "output_size": [
+        121,
+        241
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-prop-mic-t1/prop.png"
+    },
+    {
+      "index": 4,
+      "label": "spr-prop-mic-t2",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        341,
+        341,
+        682,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        31,
+        43,
+        263,
+        316
+      ],
+      "padded_crop_bbox": [
+        23,
+        35,
+        271,
+        324
+      ],
+      "edge_touch": false,
+      "output_size": [
+        248,
+        289
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-prop-mic-t2/prop.png"
+    },
+    {
+      "index": 5,
+      "label": "spr-prop-phone-t1",
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        682,
+        341,
+        1023,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        58,
+        78,
+        192,
+        306
+      ],
+      "padded_crop_bbox": [
+        50,
+        70,
+        200,
+        314
+      ],
+      "edge_touch": false,
+      "output_size": [
+        150,
+        244
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-prop-phone-t1/prop.png"
+    },
+    {
+      "index": 6,
+      "label": "spr-decor-mug",
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        682,
+        341,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        105,
+        86,
+        265,
+        229
+      ],
+      "padded_crop_bbox": [
+        97,
+        78,
+        273,
+        237
+      ],
+      "edge_touch": false,
+      "output_size": [
+        176,
+        159
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-decor-mug/prop.png"
+    },
+    {
+      "index": 7,
+      "label": "spr-decor-books",
+      "grid": [
+        2,
+        1
+      ],
+      "source_box": [
+        341,
+        682,
+        682,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        32,
+        87,
+        272,
+        233
+      ],
+      "padded_crop_bbox": [
+        24,
+        79,
+        280,
+        241
+      ],
+      "edge_touch": false,
+      "output_size": [
+        256,
+        162
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-decor-books/prop.png"
+    },
+    {
+      "index": 8,
+      "label": "spr-decor-succulent",
+      "grid": [
+        2,
+        2
+      ],
+      "source_box": [
+        682,
+        682,
+        1023,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        67,
+        61,
+        196,
+        229
+      ],
+      "padded_crop_bbox": [
+        59,
+        53,
+        204,
+        237
+      ],
+      "edge_touch": false,
+      "output_size": [
+        145,
+        184
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/gear/spr-decor-succulent/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [
+    "spr-prop-pc-t1",
+    "spr-prop-pc-t2"
+  ]
+}

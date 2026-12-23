@@ -1,0 +1,163 @@
+{
+  "input": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/raw/frames_2x2.png",
+  "rows": 2,
+  "cols": 2,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 100,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "spr-decor-frame-1",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        203,
+        128,
+        383,
+        450
+      ],
+      "padded_crop_bbox": [
+        195,
+        120,
+        391,
+        458
+      ],
+      "edge_touch": false,
+      "output_size": [
+        196,
+        338
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/frames/spr-decor-frame-1/prop.png"
+    },
+    {
+      "index": 1,
+      "label": "spr-decor-frame-2",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        119,
+        127,
+        301,
+        450
+      ],
+      "padded_crop_bbox": [
+        111,
+        119,
+        309,
+        458
+      ],
+      "edge_touch": false,
+      "output_size": [
+        198,
+        339
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/frames/spr-decor-frame-2/prop.png"
+    },
+    {
+      "index": 2,
+      "label": "spr-decor-frame-3",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        203,
+        52,
+        383,
+        376
+      ],
+      "padded_crop_bbox": [
+        195,
+        44,
+        391,
+        384
+      ],
+      "edge_touch": false,
+      "output_size": [
+        196,
+        340
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/frames/spr-decor-frame-3/prop.png"
+    },
+    {
+      "index": 3,
+      "label": "spr-decor-frame-4",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        119,
+        52,
+        301,
+        376
+      ],
+      "padded_crop_bbox": [
+        111,
+        44,
+        309,
+        384
+      ],
+      "edge_touch": false,
+      "output_size": [
+        198,
+        340
+      ],
+      "status": "accepted",
+      "image": "/Users/alperen/Documents/Katafalk/Influence/.claude/plans/review/room-hud-v2/work-r3s2/extract/frames/spr-decor-frame-4/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": []
+}

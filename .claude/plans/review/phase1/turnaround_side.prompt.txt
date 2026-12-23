@@ -1,0 +1,13 @@
+Use the image generation tool to EDIT the FIRST attached image. The first attached image is our approved character master (identity authority). The second attached image is our game's pixel-art style master (style authority) — match its rendering style EXACTLY: high-detail modern pixel art, clean deliberate pixel clusters, anti-aliasing only inside the sprite, hue-shifted 2-3 tone shading ramps, expressive rendering. Same pixel density as the character master.
+
+Task: rotate the SAME character to a STRICT SIDE PROFILE view, facing LEFT (the viewer sees her left side). Same relaxed confident idle stance energy as the master — standing upright, arms relaxed. This is a turnaround frame for animation: same height, same proportions (~4.5 heads tall), feet at the same ground level.
+
+UNCHANGED identity lock — keep every one of these exactly as in the first image: East Asian woman with warm light skin; copper-auburn hair in a high messy bun with wispy bangs (in profile the bun silhouette reads clearly at the back-top of the head, wispy strands at the nape); round thin gold-frame glasses (in profile the lens rim and gold temple arm along the visible side of her face must read clearly); oversized cream cable-knit sweater half-tucked; high-waisted light-blue mom jeans cuffed at the ankle; mustard-yellow low-top sneakers; canvas tote bag with mustard accent stripe hanging from her LEFT shoulder — the near shoulder, so the tote hangs visibly at her side toward the viewer; soft warm-taupe low-contrast elliptical contact shadow under her feet. Same exact palette, same rendering style, same pixel density, same overall size in frame.
+
+Style requirements: high-detail modern pixel art exactly like both references, strong readable silhouette (the messy bun and glasses must make her instantly recognizable in profile), clean pixel clusters with no stray single-pixel noise, expressive visible eye with a bright highlight on the visible side of the face.
+
+Background: FULLY TRANSPARENT alpha background. Do NOT use any dark background. Do NOT bake in any checkerboard pattern. The PNG must contain only the character and her soft contact shadow — no props beyond her tote, no furniture, no UI icons, no text.
+
+Negatives: not anime, not flat vector, not photorealistic, not smooth painterly rendering pretending to be pixel art, no blurry semi-transparent halo at the sprite edges, no dark background, no 3/4 view — a true side profile.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/turnaround_side.png

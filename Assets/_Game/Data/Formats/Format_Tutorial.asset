@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93831ca73f6994e47b098b889b7a4ef0, type: 3}
+  m_Name: Format_Tutorial
+  m_EditorClassIdentifier: Game.Data::Game.Data.FormatSO
+  _id: tutorial
+  _displayName: Tutorial
+  _icon: {fileID: 21300000, guid: 14b0f2d0dbc444690b3b24dea60c8296, type: 3}
+  _accentColor: {r: 1, g: 1, b: 1, a: 1}
+  _flavorText: 
+  _weightCreativity: 125
+  _weightVisuals: 175
+  _weightProduction: 300
+  _weightEngagement: 150
+  _biasCreativity: 0
+  _biasVisuals: 0
+  _biasProduction: 0.5
+  _biasEngagement: -0.5
+  _baseCostCash: 18

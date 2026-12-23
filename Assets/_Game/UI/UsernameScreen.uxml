@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="UsernameScreen.uss" />
+    <ui:VisualElement name="username-root" class="screen username-screen">
+        <ui:VisualElement name="username-scrim" class="scrim username-screen__scrim" />
+        <ui:VisualElement name="username-backdrop" class="username-screen__backdrop" picking-mode="Ignore" />
+        <ui:VisualElement name="username-sheet" class="sheet username-screen__sheet">
+            <ui:VisualElement name="username-content" class="username-screen__content">
+                <ui:Label text="WHAT SHOULD WE CALL YOU?" class="section-label" />
+                <ui:Label name="handle-preview" text="@" class="username-screen__preview" />
+                <ui:TextField name="handle-field" max-length="15" class="username-screen__field" />
+                <ui:Label name="handle-error" text="" class="username-screen__error" />
+            </ui:VisualElement>
+            <ui:VisualElement name="username-footer" class="footer-bar footer-bar--split">
+                <ui:Button name="skip-button" class="btn-hit username-screen__skip">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label name="skip-label" text="Skip for now" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+                <ui:Button name="confirm-button" class="btn-hit username-screen__confirm">
+                    <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                        <ui:Label text="Looks good" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,351 @@
+{
+  "input": "extract/gear_3x3-alpha.png",
+  "rows": 3,
+  "cols": 3,
+  "threshold": 100,
+  "edge_threshold": 150,
+  "component_mode": "all",
+  "component_padding": 8,
+  "min_component_area": 60,
+  "edge_touch_margin": 0,
+  "accepted": [
+    {
+      "index": 0,
+      "label": "pc-t0",
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        341,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        70,
+        99,
+        297,
+        301
+      ],
+      "padded_crop_bbox": [
+        62,
+        91,
+        305,
+        309
+      ],
+      "edge_touch": false,
+      "output_size": [
+        243,
+        218
+      ],
+      "status": "accepted",
+      "image": "extract/packs/pc-t0/prop.png"
+    },
+    {
+      "index": 1,
+      "label": "pc-t1",
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        341,
+        0,
+        682,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        42,
+        94,
+        269,
+        292
+      ],
+      "padded_crop_bbox": [
+        34,
+        86,
+        277,
+        300
+      ],
+      "edge_touch": false,
+      "output_size": [
+        243,
+        214
+      ],
+      "status": "accepted",
+      "image": "extract/packs/pc-t1/prop.png"
+    },
+    {
+      "index": 2,
+      "label": "pc-t2",
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        682,
+        0,
+        1023,
+        341
+      ],
+      "component_mode": "all",
+      "component_count": 2,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        0,
+        115,
+        288,
+        286
+      ],
+      "padded_crop_bbox": [
+        0,
+        107,
+        296,
+        294
+      ],
+      "edge_touch": true,
+      "output_size": [
+        296,
+        187
+      ],
+      "status": "accepted",
+      "image": "extract/packs/pc-t2/prop.png"
+    },
+    {
+      "index": 3,
+      "label": "mic-t1",
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        341,
+        341,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        125,
+        60,
+        229,
+        278
+      ],
+      "padded_crop_bbox": [
+        117,
+        52,
+        237,
+        286
+      ],
+      "edge_touch": false,
+      "output_size": [
+        120,
+        234
+      ],
+      "status": "accepted",
+      "image": "extract/packs/mic-t1/prop.png"
+    },
+    {
+      "index": 4,
+      "label": "mic-t2",
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        341,
+        341,
+        682,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        58,
+        54,
+        266,
+        298
+      ],
+      "padded_crop_bbox": [
+        50,
+        46,
+        274,
+        306
+      ],
+      "edge_touch": false,
+      "output_size": [
+        224,
+        260
+      ],
+      "status": "accepted",
+      "image": "extract/packs/mic-t2/prop.png"
+    },
+    {
+      "index": 5,
+      "label": "phone-t1",
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        682,
+        341,
+        1023,
+        682
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        84,
+        54,
+        194,
+        283
+      ],
+      "padded_crop_bbox": [
+        76,
+        46,
+        202,
+        291
+      ],
+      "edge_touch": false,
+      "output_size": [
+        126,
+        245
+      ],
+      "status": "accepted",
+      "image": "extract/packs/phone-t1/prop.png"
+    },
+    {
+      "index": 6,
+      "label": "plant",
+      "grid": [
+        2,
+        0
+      ],
+      "source_box": [
+        0,
+        682,
+        341,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        77,
+        0,
+        272,
+        237
+      ],
+      "padded_crop_bbox": [
+        69,
+        0,
+        280,
+        245
+      ],
+      "edge_touch": true,
+      "output_size": [
+        211,
+        245
+      ],
+      "status": "accepted",
+      "image": "extract/packs/plant/prop.png"
+    },
+    {
+      "index": 7,
+      "label": "mug",
+      "grid": [
+        2,
+        1
+      ],
+      "source_box": [
+        341,
+        682,
+        682,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        66,
+        74,
+        237,
+        228
+      ],
+      "padded_crop_bbox": [
+        58,
+        66,
+        245,
+        236
+      ],
+      "edge_touch": false,
+      "output_size": [
+        187,
+        170
+      ],
+      "status": "accepted",
+      "image": "extract/packs/mug/prop.png"
+    },
+    {
+      "index": 8,
+      "label": "magazines",
+      "grid": [
+        2,
+        2
+      ],
+      "source_box": [
+        682,
+        682,
+        1023,
+        1023
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        15,
+        92,
+        258,
+        222
+      ],
+      "padded_crop_bbox": [
+        7,
+        84,
+        266,
+        230
+      ],
+      "edge_touch": false,
+      "output_size": [
+        259,
+        146
+      ],
+      "status": "accepted",
+      "image": "extract/packs/magazines/prop.png"
+    }
+  ],
+  "rejected": [],
+  "edge_touch_props": [
+    "pc-t2",
+    "plant"
+  ]
+}

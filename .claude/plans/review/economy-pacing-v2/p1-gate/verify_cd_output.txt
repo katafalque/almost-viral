@@ -1,0 +1,120 @@
+==============================================================================
+SPEC C §7.2 — the SPAM timeline as literally tabulated (ticks 5,9,13,17,21)
+==============================================================================
+OK   t5 k: 0
+OK   t5 permille: 1000
+OK   t5 S_eff: 21
+OK   t5 M: 1.082
+OK   t5 likes: 466
+OK   t9 k: 1
+OK   t9 permille: 650
+OK   t9 S_eff: 14
+OK   t9 M: 0.592
+OK   t9 likes: 255
+FAIL t13 k: 1   (spec 2)
+FAIL t17 k: 1   (spec 2)
+FAIL t21 k: 1   (spec 2)
+
+--- the same cadence with the REAL 3.5-tick spacing (alternating 3/4) ---
+    [(5, 0), (8, 1), (12, 2), (15, 2), (19, 2), (22, 2), (26, 2), (29, 2)]
+OK   steady-state k under alternating 3/4 spacing: 2
+
+==============================================================================
+SPEC C §12 test 11 — the cadence the TEST pins
+==============================================================================
+OK   k at ticks 0,3,6,9,12: [0, 1, 2, 2, 2]
+OK   permille at those k: [1000, 650, 400, 400, 400]
+OK   k at ticks 0,8,16: [0, 0, 0]
+
+==============================================================================
+SPEC C §7.3 — the hourly table
+==============================================================================
+OK   spam per-post likes (k=2, S_eff 8): 141
+OK   paced per-post likes (k=0, S 21): 466
+OK   posts/hr spam: 180
+OK   posts/hr paced: 94
+OK   ticks/hr spam: 630
+OK   ticks/hr paced: 752
+OK   days/hr spam: 78.8
+OK   days/hr paced: 94.0
+OK   likes/hr spam: 25380
+OK   likes/hr paced: 43804
+OK   likes ratio: 1.7259
+OK   spam cash/post: 9
+OK   paced cash/post: 29
+OK   cash/hr spam: 1620
+OK   cash/hr paced: 2726
+OK   qB(8): 0.70667
+OK   followers/post spam: 9.58
+OK   followers/post paced: 39.43
+OK   followers/hr spam: 1725
+OK   followers/hr paced: 3706
+OK   follower ratio: 2.149
+OK   spam post worth % of paced: 30.3
+
+==============================================================================
+SPEC C §7.3 — freshness fatigue
+==============================================================================
+OK   F after 4 repeats: 1
+OK   Vlog sumPermille at F=1: 4800
+OK   S at F=1: 14
+OK   S_eff at F=1, k=2: 6
+OK   M at S_eff 6: 0.272
+OK   as % of paced: 25.1
+
+==============================================================================
+SPEC C §7.4 — hustle-idle crossover
+==============================================================================
+OK   hustle loop $/cycle (cafe+walk): 31
+OK   hustle $/hr at ~18s/cycle: 6200
+FAIL R(600): 818.9   (spec 819.9)
+FAIL likes at F=600 paced: 886   (spec 887)
+OK   rate(600): 71739
+OK   cash at F=600 paced: 63
+     crossover: paced hourly at F=600 = 94 x $63 = $5922  vs hustle $6200
+
+==============================================================================
+SPEC C §8.2 — tint composites over #8C6243 (140,98,67)
+==============================================================================
+OK   tint noon a=0: (140, 98, 67)
+OK   tint 06:00: (156, 112, 76)
+OK   tint 18:00: (161, 105, 72)
+OK   tint 00:00: (103, 80, 76)
+
+==============================================================================
+SPEC D §4 — the gift table
+==============================================================================
+OK   GiftFor(100): 20
+OK   GiftFor(63): 12
+OK   GiftFor(50): 10
+OK   GiftFor(7): 1
+OK   GiftFor(3): 0
+OK   GiftFor(-1): 0
+OK   GiftFor(250): 20
+OK   MaxGiftCash == GiftFor(intmax): 20
+
+==============================================================================
+SPEC D §3.1 — lastBillDay = currentDay
+==============================================================================
+OK   day(243/8): 30
+OK   day(26/8): 3
+OK   day(20/8): 2
+OK   day(0/8): 0
+
+==============================================================================
+SPEC C §11.6 — the suite ledger
+==============================================================================
+OK   retired total: 36
+OK   re-homed total: 11
+OK   new C+D: 27
+OK   after C+D: 611
+OK   phase-2 exit target: 649
+OK   step-1 intermediate: 587
+
+==============================================================================
+*** 5 DISCREPANCIES ***
+  - t13 k: got 1 want 2
+  - t17 k: got 1 want 2
+  - t21 k: got 1 want 2
+  - R(600): got 818.9 want 819.9
+  - likes at F=600 paced: got 886 want 887

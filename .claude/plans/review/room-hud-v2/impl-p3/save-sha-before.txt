@@ -1,0 +1,2 @@
+3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62  /Users/alperen/Library/Application Support/Katafalk/Almost Viral/savegame.json
+3eec144159c7fd9d62fd7fc21f18224c03ad4da57ed0385277140e5b30d51d62  /private/tmp/claude-501/-Users-alperen-Documents-Katafalk-Influence/74d98ad1-fbe3-4646-b7fd-531398c94d30/scratchpad/savegame.backup.json

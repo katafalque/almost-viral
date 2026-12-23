@@ -1,0 +1,14 @@
+Pixel art video game background for a cozy mobile tycoon game, portrait 1024x1536.
+Chunky visible pixels, clean pixel clusters, flat shading with 2-3 tones per surface, muted pastel palette, soft cozy twilight interior light (warm, inviting, not dark), subtle dark-color pixel outlines, cozy pixel interior style. NOT smooth painting, NOT vector art, NOT 3D render, no gradients. The attached reference image defines pixel density and rendering style ONLY — do NOT copy its dark background, its characters, or any of its content.
+
+Subject: a completely EMPTY cozy ATTIC bedroom interior in flat frontal projection, portrait, full bleed to all four edges. Straight-on orthographic front view, no perspective depth.
+
+Architecture: the back wall is muted dusty lavender-gray, around #C4BAD1 with #B2A7C2 shading, filling most of the image; from the top two corners, two flat diagonal attic ceiling slopes in warm cream descend toward the image sides, each edged with an exposed honey-wood beam, drawn flat with no perspective; the wall has a slim darker baseboard at the bottom.
+
+Window: one round porthole window with a chunky cream frame and a deep cream sill, centered high on the back wall between the slopes; soft dusk sky in muted apricot-to-periwinkle through the glass with one tiny star.
+
+Floor: pale gray-washed wide wooden planks in cool taupe, around #B8A99A with #A6968A shading, filling roughly the lower 38% of the image.
+
+Wall decor (sparse): a small cluster of polaroid photos taped to the wall with pastel washi tape strips, triangle pennant bunting in muted mustard, blush and cream strung between the two wooden beams, and a few tiny warm glowing star-shaped fairy lights along one ceiling slope.
+
+The room is EMPTY: no furniture, no plants, no rug, no people, no animals, no text, no logos, no UI. The bottom 15% of the image is plain uncluttered floor. Keep the window and all decor inside the central 65% of the image width because the left and right sides will be cropped.

@@ -1,0 +1,260 @@
+/* App shell — bottom nav + center [+] + the two floating Home chips.
+   SPEC-ui-layout-v2.md §4.3/§4.4. #shell-root itself carries no layout box of its
+   own (every child is position:absolute) — it is stretched to fill the panel by
+   UIRootController.StretchToFill on its TemplateContainer wrapper. */
+
+.app-shell {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+/* ============================================================
+   Bottom nav
+   ============================================================ */
+
+.app-shell__nav-root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--color-navbar);
+    padding-bottom: 0; /* C#: AppShellView.SetSafeBottom */
+}
+
+.app-shell__nav-bar {
+    height: 200px;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_navbar.png");
+    background-size: auto;
+    -unity-slice-left: 4;
+    -unity-slice-right: 4;
+    -unity-slice-top: 6;
+    -unity-slice-bottom: 2;
+    -unity-slice-scale: 5px;
+    flex-direction: row;
+}
+
+.nav-tab {
+    flex-grow: 1;
+    flex-basis: 0;
+    height: 100%;
+    background-color: transparent;
+    border-width: 0;
+    border-radius: 0;
+    padding-top: 60px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.app-shell__nav-slot-create {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+.nav-tab__icon {
+    width: 80px;
+    height: 80px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.nav-tab__dot {
+    width: 30px;
+    height: 20px;
+    margin-top: 12px;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_nav_dot.png");
+    -unity-background-scale-mode: scale-to-fit;
+    display: none;
+}
+
+.nav-tab--active .nav-tab__dot {
+    display: flex;
+}
+
+/* Per-tab active/inactive icon pairs (SPEC-ui-layout-v2.md §4.3). */
+#nav-tab-home .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_home_inactive.png"); }
+#nav-tab-home.nav-tab--active .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_home_active.png"); }
+
+#nav-tab-feed .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_feed_inactive.png"); }
+#nav-tab-feed.nav-tab--active .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_feed_active.png"); }
+
+#nav-tab-shop .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_shop_inactive.png"); }
+#nav-tab-shop.nav-tab--active .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_shop_active.png"); }
+
+#nav-tab-profile .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_profile_inactive.png"); }
+#nav-tab-profile.nav-tab--active .nav-tab__icon { background-image: url("/Assets/_Game/Art/UIPixel/icon_nav_profile_active.png"); }
+
+/* ============================================================
+   Center [+] — sibling AFTER nav-root so it paints above the bar and can
+   overhang its top edge (classic center-action FAB).
+   ============================================================ */
+
+.app-shell__create-button {
+    position: absolute;
+    left: 50%;
+    translate: -50% 0;
+    bottom: 78px; /* C#: AppShellView.SetSafeBottom (default = safeBottom(0) + 78) */
+    width: 180px;
+    height: 180px;
+    background-color: transparent;
+    border-width: 0;
+    border-radius: 0;
+    padding: 0;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_btn_create.png");
+    /* Plain (non-sliced) full-art image — background-size:auto renders at native
+       texture size (36x36), not stretched to the 180x180 box. scale-to-fit matches
+       every other non-sliced icon in this project (top-bar chip icons, nav-tab icons). */
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.app-shell__create-button:active {
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_btn_create_pressed.png");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.app-shell__create-icon {
+    display: none; /* the [+] glyph is baked into ui_btn_create.png — no separate icon layer */
+}
+
+/* ============================================================
+   Shell chips (reach / burnout hint / curve-running) + tooltip
+   ============================================================ */
+
+.chip-hit {
+    position: absolute;
+    min-height: 132px;
+    /* PLAN-room-hud-v2 Phase 3 item 2: the wallet dock took the chips' old row
+       (bottom 199); both chips sit one dock-row up so the dock and the left
+       (trend/REST/burnout) chip never collide at any safe-area inset. 287 =
+       HudDockMetrics.ChipRowBottomOffsetPx (199 + 80 + 8), test-pinned. Side
+       benefit: the raised row also clears the [+] button's overhang that long
+       hint/burnout labels used to graze. */
+    bottom: 287px; /* C#: AppShellView.SetSafeBottom (default = safeBottom(0) + 287) */
+    background-color: transparent;
+    border-width: 0;
+    border-radius: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-shell__chip-hit-left {
+    left: 30px;
+}
+
+.app-shell__chip-hit-right {
+    right: 30px;
+}
+
+/* REVISION defect 4 (PLAN-ui-layout-v2 Phase 2 revision round): same fix as
+   .top-bar__chip in Theme.uss — ui_chip_info.png / ui_chip_reach.png are both
+   48x16 native with a true 1px border on every edge, not the 4px this class
+   was sliced at. 4px grabbed 3 columns of fill into the cap, and the missing
+   top/bottom slice folded the horizontal border rows into the stretched middle,
+   producing a solid dark slab at each end instead of a rounded cream capsule. */
+/* REVISION defect A (PLAN-ui-layout-v2 Phase 2 FINAL revision round): same root cause and
+   fix as .top-bar__chip in Theme.uss — ui_chip_info.png / ui_chip_reach.png import as
+   textureType=Sprite (8) with spriteBorder (0,0,0,0) (no border authored in the Sprite
+   Editor), so 9-slicing them via USS -unity-slice-* does not reliably paint (verified:
+   bare icon+text, capsule never rendered, reach chip illegible over the floor). Switched
+   to the same non-sliced stretch-to-fill technique already proven on .hud-bar__wallet-dock
+   (HudBar.uss), which uses this exact texture family and paints correctly. */
+.shell-chip {
+    flex-direction: row;
+    flex-shrink: 0;
+    height: 80px;
+    background-color: transparent;
+    -unity-background-scale-mode: stretch-to-fill;
+    padding-left: 15px;
+    /* Extra right padding (not the mockup's literal 15px): the pixel font's measured
+       vs. rendered glyph width is slightly off for this legacy dynamic-font path
+       (Theme.uss's own header already flags this font as a known-problematic area) —
+       15px let the last glyph visually crowd the chip's right cap. */
+    padding-right: 40px;
+    align-items: center;
+    display: none;
+}
+
+.shell-chip--reach,
+.shell-chip--hint,
+.shell-chip--burnout,
+.shell-chip--curve {
+    display: flex;
+}
+
+.shell-chip--reach {
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_reach.png");
+}
+
+.shell-chip--reach .shell-chip__label {
+    color: var(--color-text-on-gold);
+}
+
+.shell-chip--reach .shell-chip__icon {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_arrow_up_right.png");
+}
+
+.shell-chip--hint,
+.shell-chip--burnout,
+.shell-chip--curve {
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_info.png");
+}
+
+.shell-chip--hint .shell-chip__label,
+.shell-chip--burnout .shell-chip__label,
+.shell-chip--curve .shell-chip__label {
+    color: var(--color-text-primary);
+}
+
+.shell-chip--hint .shell-chip__icon {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_plus.png");
+}
+
+/* SPEC-content-pacing.md §7: burnout chip on the [+] slot, priority REST > burnout
+   > reach (RefreshLeftChip). Reuses the existing icon_flame.png (already in the kit,
+   the TRENDING chip's own flame) -- no new asset needed. */
+.shell-chip--burnout .shell-chip__icon {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_flame.png");
+}
+
+.shell-chip--curve .shell-chip__icon {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_day_chip.png");
+}
+
+.shell-chip__icon {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    margin-right: 8px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.shell-chip__label {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.shell-chip-tooltip {
+    display: none;
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    margin-bottom: 15px;
+    width: 700px;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_info.png");
+    /* REVISION defect A: same Sprite/zero-border stretch-to-fill fix as .shell-chip above. */
+    -unity-background-scale-mode: stretch-to-fill;
+    padding: 20px;
+}
+
+.shell-chip-tooltip__label {
+    font-size: var(--font-caption);
+    color: var(--color-text-primary);
+    white-space: normal;
+}

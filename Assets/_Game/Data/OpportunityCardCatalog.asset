@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9ecb5f4b5cb24cbfa2af6f637a82eea, type: 3}
+  m_Name: OpportunityCardCatalog
+  m_EditorClassIdentifier: Game.Data::Game.Data.OpportunityCardCatalogSO
+  _cards:
+  - {fileID: 11400000, guid: b7a68f9bd9c3e4ad7a3fdb29ccc823c0, type: 2}
+  - {fileID: 11400000, guid: e4796576a4453472d801460f3d433a2c, type: 2}
+  - {fileID: 11400000, guid: 47985a970885b4c1fab291312e1ebe3c, type: 2}
+  - {fileID: 11400000, guid: 5b942247af0a04525a48e14d21e78c4a, type: 2}
+  - {fileID: 11400000, guid: ea86f1cfbb007440f98248abb83bfef2, type: 2}
+  - {fileID: 11400000, guid: 29b0c392b52154aa6a55d79699df2469, type: 2}
+  - {fileID: 11400000, guid: e235eeb617b87441f9298244b9da73a9, type: 2}
+  - {fileID: 11400000, guid: 23386e379cea84ebd905b7d487195d24, type: 2}
+  - {fileID: 11400000, guid: 9183fbee186e940398400d573dbcd3c4, type: 2}
+  - {fileID: 11400000, guid: 73f070824089c431f8728c0f66c309a0, type: 2}
+  - {fileID: 11400000, guid: 3cb7923ac38fe42af969becf550bc2aa, type: 2}
+  - {fileID: 11400000, guid: 200bbbdd38ae84e1696d5906ec3731ce, type: 2}

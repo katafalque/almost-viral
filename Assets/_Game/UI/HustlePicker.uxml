@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="HustlePicker.uss" />
+    <ui:VisualElement name="hustle-overlay" class="hustle-overlay" picking-mode="Position">
+        <ui:VisualElement name="hustle-scrim" class="scrim" />
+        <ui:VisualElement name="hustle-card" class="sheet hustle-card">
+            <ui:Label text="SIDE HUSTLES" class="section-label" />
+            <ui:Label name="hustle-ticks-label" text="" class="hustle-card__ticks" />
+            <ui:ScrollView name="hustle-rows-scroll" class="hustle-card__scroll">
+                <ui:VisualElement name="hustle-rows" class="hustle-card__rows" />
+            </ui:ScrollView>
+            <ui:VisualElement name="hustle-footer" class="footer-bar footer-bar--center">
+                <ui:Button name="hustle-close-button" class="btn-hit">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label text="Close" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,451 @@
+{
+  "version": "2.17",
+  "children": [
+    {
+      "type": "frame",
+      "id": "mxmzr",
+      "x": 0,
+      "y": 0,
+      "name": "Live Post Screen",
+      "clip": true,
+      "width": 430,
+      "height": 932,
+      "fill": "$bg",
+      "layout": "none",
+      "children": [
+        {
+          "type": "text",
+          "id": "kIu4T",
+          "x": 20,
+          "y": 115,
+          "name": "Publishing Label",
+          "fill": "$text-secondary",
+          "content": "PUBLISHING",
+          "fontFamily": "$font",
+          "fontSize": 11,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "frame",
+          "id": "rebuD",
+          "x": 0,
+          "y": 0,
+          "name": "Top Bar",
+          "width": 430,
+          "height": 91,
+          "fill": "$surface",
+          "stroke": "$hairline",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ARkbJ",
+              "name": "Status Bar Safe Area",
+              "width": "fill_container",
+              "height": 47
+            },
+            {
+              "type": "frame",
+              "id": "A3QUEY",
+              "name": "Top Bar Content",
+              "width": "fill_container",
+              "height": 44,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QolTu",
+                  "name": "Profile",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CBo8p",
+                      "name": "Avatar",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "#D9CFC6",
+                      "cornerRadius": 16,
+                      "stroke": "$hairline",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "path",
+                          "id": "iOG41",
+                          "name": "Profile Glyph",
+                          "geometry": "M12 12.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8m-7 8c0-3.6 3.1-6 7-6s7 2.4 7 6",
+                          "viewBox": [
+                            0,
+                            0,
+                            24,
+                            24
+                          ],
+                          "fill": "#00000000",
+                          "width": 16,
+                          "height": 16,
+                          "stroke": "$text-secondary",
+                          "strokeWidth": 2,
+                          "strokeLinejoin": "round",
+                          "strokeLinecap": "round"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "kuuxy",
+                      "name": "Handle",
+                      "fill": "$text-primary",
+                      "content": "@creator",
+                      "fontFamily": "$font",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "j4biOe",
+                  "name": "Follower Stat",
+                  "layout": "vertical",
+                  "gap": 1,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eP2HA",
+                      "name": "Follower Count",
+                      "fill": "$text-primary",
+                      "content": "1,248",
+                      "fontFamily": "$font",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u3qgjk",
+                      "name": "Follower Label",
+                      "fill": "$text-secondary",
+                      "content": "followers",
+                      "fontFamily": "$font",
+                      "fontSize": 11,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GXxxd",
+          "x": 20,
+          "y": 140,
+          "name": "Post Card",
+          "clip": true,
+          "width": 390,
+          "fill": "$surface",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "dNeQZ",
+              "name": "Card Header",
+              "width": "fill_container",
+              "height": 60,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "E6ER0",
+                  "name": "Identity",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "W1FAo",
+                      "name": "Avatar",
+                      "width": 32,
+                      "height": 32,
+                      "fill": "$avatar",
+                      "cornerRadius": 16,
+                      "stroke": "$hairline",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "viB2L",
+                          "name": "Person Glyph",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "user",
+                          "library": "lucide",
+                          "fill": "$text-secondary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "j4m4l",
+                      "name": "Handle",
+                      "fill": "$text-primary",
+                      "content": "@creator",
+                      "fontFamily": "$font",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "fEL0H",
+                  "name": "Day Chip",
+                  "height": 22,
+                  "fill": "$thumb",
+                  "cornerRadius": 11,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "cQz8w",
+                      "name": "Day Label",
+                      "fill": "$text-secondary",
+                      "content": "Day 3/14",
+                      "fontFamily": "$font",
+                      "fontSize": 12
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "M4zXQq",
+              "name": "Media",
+              "width": "fill_container",
+              "height": 390,
+              "fill": "$thumb",
+              "layout": "vertical",
+              "gap": 10,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "b5ESuh",
+                  "name": "Controller Icon",
+                  "geometry": "M6 11l4 0m-2-2l0 4m7-1l0.01 0m2.99-2l0.01 0m-0.69-5h-10.64a4 4 0 0 0-3.978 3.59c-0.006 0.052-0.01 0.101-0.017 0.152-0.081 0.674-0.685 5.714-0.685 7.258a3 3 0 0 0 3 3c1 0 1.5-0.5 2-1l1.414-1.414a2 2 0 0 1 1.414-0.586h4.344a2 2 0 0 1 1.414 0.586l1.414 1.414c0.5 0.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-0.604-6.584-0.685-7.258a4 4 0 0 0-3.995-3.742z",
+                  "viewBox": [
+                    0,
+                    0,
+                    24,
+                    24
+                  ],
+                  "width": 48,
+                  "height": 48,
+                  "stroke": "$text-secondary",
+                  "strokeWidth": 2.5,
+                  "strokeLinejoin": "round",
+                  "strokeLinecap": "round"
+                },
+                {
+                  "type": "text",
+                  "id": "czmGA",
+                  "name": "Media Caption",
+                  "fill": "$text-secondary",
+                  "content": "content preview",
+                  "fontFamily": "$font",
+                  "fontSize": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "vR870",
+                  "layoutPosition": "absolute",
+                  "x": 12,
+                  "y": 12,
+                  "name": "Live Badge",
+                  "width": 34,
+                  "height": 18,
+                  "fill": "$accent",
+                  "cornerRadius": 9,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FPk7Q",
+                      "name": "Live Label",
+                      "fill": "$surface",
+                      "content": "LIVE",
+                      "fontFamily": "$font",
+                      "fontSize": 10,
+                      "fontWeight": "700",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xCpmR",
+              "name": "Card Footer",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 6,
+              "padding": [
+                14,
+                16,
+                16,
+                16
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e5g0C",
+                  "name": "Like Row",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "path",
+                      "id": "Lpqsw",
+                      "name": "Heart Icon",
+                      "geometry": "M12 21.35l-1.45-1.32c-5.15-4.67-8.55-7.75-8.55-11.53 0-3.08 2.42-5.5 5.5-5.5 1.74 0 3.41 0.81 4.5 2.09 1.09-1.28 2.76-2.09 4.5-2.09 3.08 0 5.5 2.42 5.5 5.5 0 3.78-3.4 6.86-8.55 11.54l-1.45 1.31z",
+                      "viewBox": [
+                        0,
+                        0,
+                        24,
+                        24
+                      ],
+                      "fill": "$accent",
+                      "width": 24,
+                      "height": 24
+                    },
+                    {
+                      "type": "text",
+                      "id": "huTU3",
+                      "name": "Like Count",
+                      "fill": "$accent",
+                      "content": "1,847",
+                      "fontFamily": "$font",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "I0Zadt",
+                  "name": "Follower Gain",
+                  "fill": "$accent",
+                  "content": "+58 followers so far",
+                  "fontFamily": "$font",
+                  "fontSize": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "vCSFK",
+          "x": 174,
+          "y": 834,
+          "name": "Skip Button",
+          "height": 56,
+          "fill": "$surface",
+          "cornerRadius": 28,
+          "stroke": "$hairline",
+          "strokeWidth": 1,
+          "strokeAlignment": "inner",
+          "padding": [
+            0,
+            24
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zKq4k",
+              "name": "Skip Label",
+              "fill": "$text-primary",
+              "content": "Skip",
+              "fontFamily": "$font",
+              "fontSize": 16,
+              "fontWeight": "600"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg": {
+      "type": "color",
+      "value": "#FAF9F7"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "hairline": {
+      "type": "color",
+      "value": "#ECE8E3"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#2B2723"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#8C8680"
+    },
+    "accent": {
+      "type": "color",
+      "value": "#E8607D"
+    },
+    "thumb": {
+      "type": "color",
+      "value": "#EFECE8"
+    },
+    "font": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "avatar": {
+      "type": "color",
+      "value": "#D9CFC6"
+    }
+  },
+  "fileToken": "778bf290-0d5d-41a4-a214-4c8bd5a81ee5"
+}

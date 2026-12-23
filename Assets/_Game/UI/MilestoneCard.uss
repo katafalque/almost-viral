@@ -1,0 +1,86 @@
+/* SPEC-milestones.md §7.5: the biggest moment in the game — overlay -> scrim ->
+   .sheet card, verbatim EventCardView shell pattern. Deliberately does NOT
+   auto-dismiss (explicit tap only, unlike EventCardView's 1.4s auto-dismiss).
+   milestone-scrim is the FOURTH "scrim" element in the project — every Q<> in
+   MilestoneCardView is scoped to the card root (S2.4b/S5.3b lesson). */
+
+.milestone-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: none;
+}
+
+.milestone-card {
+    position: absolute;
+    left: 60px;
+    right: 60px;
+    top: 50%;
+    translate: 0 -50%;
+    bottom: auto;
+    padding: 80px;
+    align-items: center;
+}
+
+.milestone-card__kicker-chip {
+    align-self: center;
+    margin-bottom: var(--space-16);
+}
+
+.milestone-card__icon {
+    width: 300px;
+    height: 300px;
+    margin-bottom: var(--space-16);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.milestone-card__headline {
+    font-size: var(--font-stat-lg);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-bottom: var(--space-12);
+}
+
+.milestone-card__title-row {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    -unity-text-align: middle-center;
+    margin-bottom: var(--space-8);
+}
+
+.milestone-card__flavor {
+    display: none;
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-bottom: var(--space-12);
+}
+
+.milestone-card__cash-row {
+    display: none;
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-8);
+}
+
+.milestone-card__decor-row {
+    display: none;
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-20);
+}
+
+.milestone-card__btn {
+    width: 420px;
+}
+
+.milestone-card__btn > .btn {
+    width: 100%;
+}

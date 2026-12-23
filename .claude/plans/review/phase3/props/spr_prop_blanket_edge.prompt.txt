@@ -1,0 +1,14 @@
+Use the image generation tool to create a pixel-art game sprite of a COZY LOW PLATFORM BED, straight-on side view (camera level with the mattress).
+
+DESIGN: The bed is long and LOW — total width about 3x its total height. A simple rounded warm-wood platform frame (oak #875E40 to #92603E family) with short stubby legs. On the LEFT end: a rounded warm-wood HEADBOARD, a little taller than the bedding. A soft muted-cream pillow rests against the headboard. The mattress has a muted cream fitted sheet, its top surface reading as one clean horizontal line. A THICK PUFFY dusty-terracotta duvet/comforter (#B87253 family, hue-shifted 2-3 tone shading) covers the RIGHT two-thirds of the bed: it has real mounded volume like a fluffy comforter (clearly rounded and puffy, NOT flat), its folded top edge faces LEFT toward the pillow, and it drapes down over the front face of the mattress. The blanket, sheet and wood each use their own clean 2-3 tone ramp.
+
+GROUND CONTACT: a soft warm-taupe elliptical contact shadow directly under the bed, low contrast, never black.
+
+FRAMING: the bed spans nearly the full image width, centered, side view only, headboard LEFT.
+STYLE (both attached reference images are law): the first attached image is the pixel-art style master — match its pixel density feel, deliberate pixel clusters, hard edges, and hue-shifted 2-3 tone shading ramps per material exactly. The second attached image is the game's room background — this prop must look NATIVE to that room: same muted cozy palette family (sage-green wall #959785, warm oak wood #875E40-#A2724D, dusty terracotta #B87253, muted cream, mustard accents), same flat even lighting, saturation one small step ABOVE the room but still muted (the player character owns the most saturated colors — this prop must not out-pop a character). Clean modern stylized pixel art. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi, no dithering except deliberate texture. Never pure black or pure white fills. Straight-on diorama view exactly like the room background — camera at eye level, NO perspective, NO 3/4 top-down angle, NO vanishing lines.
+
+CONSTRAINTS: isolated subject on a fully TRANSPARENT background — no floor, no wall, no room, no characters, no people, no text. The image_gen output must itself be final — do NOT draw, paint, patch, or composite anything over the generated image afterward.
+
+Save the result to bed_raw.png in the working directory.
+
+[PROVENANCE NOTE — spr_prop_blanket_edge] This sprite was NOT its own generation. It is the duvet region cut pixel-identically from spr_prop_bed.png (material-gated mask: terracotta core r>=170 & r-g>=65, constrained growth r-g>=58, plus adjacent dark outline px; leaked frame-highlight tail trimmed at x<52,y>=44). Canvas is identical to the bed canvas (200x69); place at the same origin as the bed and the slice tiles onto the bed exactly. Content bbox (51,19)-(197,54).

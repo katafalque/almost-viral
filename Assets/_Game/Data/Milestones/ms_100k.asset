@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 811eac577cab94a28a6ab2f46e6e93e6, type: 3}
+  m_Name: ms_100k
+  m_EditorClassIdentifier: Game.Data::Game.Data.MilestoneSO
+  _id: ms_100k
+  _followerThreshold: 100000
+  _title: Main Character
+  _cardHeadline: 100,000 FOLLOWERS
+  _flavorText: You are the main character. Statistically.
+  _cashBonus: 25000
+  _decorSpriteId: decor_plaque_100k
+  _decorSprite: {fileID: 21300000, guid: 3204c54af42b8471f9684c2e7398bc79, type: 3}
+  _decorAnchorRoomPx: {x: 208, y: 290}
+  _decorPaintOrder: 5
+  _cardIcon: {fileID: 0}

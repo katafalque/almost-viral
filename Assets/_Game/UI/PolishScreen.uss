@@ -1,0 +1,115 @@
+/* Polish screen (SPEC-content-creation.md §10) — stage 3. 3 cards in a portrait
+   column rendered inside frame_opportunity_card.png's 9-slice (48x64 native, margins
+   12/12/12/12 per the Phase 3 art manifest); skip card always last and visually
+   plainer (lower opacity, no gold-diamond frame tint). Tapping a card commits the
+   stage directly -- no separate commit button (matches CreationSession.Commit()'s
+   own Polish->Ready contract: TryChooseCard then CommitCreationStage).
+
+   REVISION (PLAN-room-hud-v2 Phase 4): (a) the floating Back CTA (position:absolute
+   over the scroll viewport -- the standing pick-hazard pattern) is now a .footer-bar
+   (Theme.uss) as the sheet's last flex child, same as Concept/Production/ScorePreview;
+   (b) new cost caption under the title states the card tap's time cost in words
+   (item 2 -- Polish has no commit button to carry it); (c) the content-container
+   selector switched from the dead `>` chain to a descendant selector -- Unity 6000.5
+   nests the viewport inside #unity-content-and-vertical-scroll-container, so the old
+   chain never matched and the 100px side padding + 240px clearance never applied
+   (cards rendered full-bleed, verified live); (d) scroll margin-bottom keeps the
+   viewport itself clear of the bottom-left wallet dock's rect (fold-in c: viewport
+   inset, not padding compensation). */
+
+.polish-screen__sheet {
+    top: 14%;
+}
+
+.polish-screen__label {
+    padding-top: var(--space-16);
+    flex-grow: 1;
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 2: same title+chip row pattern as Concept/Production.
+   Real bug found and fixed in the evidence pass: .polish-screen__sheet carries NO
+   horizontal padding (unlike Concept/Production's own sheets), so the running-cost
+   chip rendered flush against the panel's right edge with zero clearance (screenshot
+   evidence -- the chip's box touched x=1290 exactly at the reference resolution).
+   Padding scoped to this row only, not the whole sheet, so the card column (which
+   already manages its own edge spacing) is untouched. */
+.polish-screen__header-row {
+    flex-direction: row;
+    align-items: center;
+    /* padding-right only: .polish-screen__label already carries its own left padding
+       via the shared .section-label class (Theme.uss) -- adding it here too would
+       double the title's left margin versus Concept/Production, whose sheets already
+       have sheet-level horizontal padding this screen never had. */
+    padding-right: var(--space-20);
+}
+
+/* Phase 4 item 2: "Picking a move finishes the edit (3h)" — set by PolishScreenView.
+   SetCostCaption from CreationStageLabels.PolishCostCaption. */
+.polish-screen__cost-caption {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    align-self: center;
+    margin-bottom: var(--space-8);
+}
+
+/* margin-bottom: the wallet dock capsule (HudDockMetrics: top 2491, height 80 at the
+   reference panel) overlaps the sheet's bottom-left; the footer below only reaches up
+   to ~2580, so without this inset the scroll viewport's bottom ~90px sit under the
+   dock's rect. 100px ends the viewport above the dock top at every safe-bottom. */
+.polish-screen__scroll {
+    flex-grow: 1;
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-20);
+}
+
+.polish-screen__scroll .unity-scroll-view__content-container {
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-bottom: var(--space-16); /* breathing room only — .footer-bar owns real layout space */
+}
+
+.polish-screen__cards {
+    flex-direction: column;
+}
+
+.polish-card {
+    min-height: 260px;
+    margin-bottom: var(--space-16);
+    padding: var(--space-16);
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixelFrames/frame_opportunity_card.png");
+    background-size: auto;
+    -unity-slice-left: 12;
+    -unity-slice-top: 12;
+    -unity-slice-right: 12;
+    -unity-slice-bottom: 12;
+    -unity-slice-scale: 5px;
+    justify-content: center;
+}
+
+.polish-card--skip {
+    opacity: 0.7;
+}
+
+.polish-card__title {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-8);
+    white-space: normal;
+}
+
+.polish-card__body {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    white-space: normal;
+}
+
+.polish-screen__footer {
+    /* .footer-bar (Theme.uss) already lays out Back, centered; nothing extra needed. */
+}
+
+.compact .polish-screen__sheet {
+    top: auto;
+    height: 2260px;
+}

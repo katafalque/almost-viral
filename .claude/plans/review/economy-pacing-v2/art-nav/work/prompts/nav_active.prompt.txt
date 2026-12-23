@@ -1,0 +1,17 @@
+Use the attached reference image (a strip of 6 existing in-game pixel-art UI icons: a coin, a sun/day chip, a flame, a padlock, a filled house nav icon, and a filled shop-bag nav icon) as the exact visual style and palette reference. Match its pixel density, outline weight, corner bevel treatment, and shading technique precisely.
+
+Generate a raw sprite sheet: exactly 4 equal cells in a 2x2 grid, solid flat magenta #FF00FF background filling the entire canvas with no gradients, no vignette, no border, no text, no labels.
+
+Each cell contains one small flat 2D pixel-art UI icon, front-facing, centered, occupying about 55-65% of its cell with generous magenta padding on all sides, same icon scale in every cell, nothing crossing a cell edge.
+
+Style contract (must match reference exactly): chunky hard-edged pixel art, NOT smooth vector, NOT anti-aliased, NOT photorealistic, NOT painterly. Flat 2-3 tone shading per shape only (base tone + one shadow tone + optional small highlight), no gradients, no dithering, no noise, no drop shadows, no glow, no outline-only/hollow shapes -- every icon shape must be fully filled/solid. Every icon has a continuous outline stroke in color #4B2B20 (dark warm brown), roughly one pixel-unit thick at the icon's native pixel grid, with beveled/cut corner pixels for a soft rounded silhouette (never a razor-sharp right-angle corner). Use ONLY this palette: outline #4B2B20, cream base fill #F9E8C4, cream highlight #FFF6E3, gold accent fill #F1AB23, gold shadow #B87E2C, muted tan #D1BD9B. Do not introduce any color outside this palette.
+
+Cell contents, read left-to-right then top-to-bottom:
+1. Top-left -- HOME icon: a simple pixel-art house glyph, triangular pitched roof (gold #F1AB23 fill with #B87E2C shadow on one slope) sitting on a cream #F9E8C4 square body, one small centered gold #F1AB23 doorway rectangle near the bottom. Fully filled shape, dark outline all around.
+2. Top-right -- FEED icon: a 2x2 grid of four small rounded-corner photo tiles representing a content feed, alternating cream #F9E8C4 and gold #F1AB23 fills, a thin dark #4B2B20 outline around the whole icon and separating each tile, tiles evenly sized and gapped.
+3. Bottom-left -- SHOP icon: a simple pixel-art tote/shopping bag glyph, trapezoid bag body in cream #F9E8C4, a small arched gold #F1AB23 handle on top, one gold #F1AB23 rectangle "item" pop centered on the bag face. Fully filled shape, dark outline all around.
+4. Bottom-right -- PROFILE icon: a simple pixel-art person bust glyph -- a rounded circular head in cream #F9E8C4 sitting directly on a rounded trapezoid shoulder/torso base also in cream #F9E8C4, one small gold #F1AB23 dot accent at the neckline/collar. No face details (no eyes/mouth), this is a generic silhouette icon, not a portrait. Fully filled shape, dark outline all around.
+
+These four icons are the ACTIVE/SELECTED state of a bottom navigation bar -- they should read as bright, warm, and "on," matching the saturation and shine of the coin/sun/flame reference icons.
+
+Restate: solid magenta #FF00FF background, exact 2x2 grid, no text, no UI chrome, no cell borders, same scale and pixel density in every cell, fully filled shapes only (no hollow outline-only icons).

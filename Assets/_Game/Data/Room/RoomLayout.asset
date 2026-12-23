@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcf3457bf2c364cd9a39fd5aa7ec4ca5, type: 3}
+  m_Name: RoomLayout
+  m_EditorClassIdentifier: Game.Data::Game.Data.RoomLayoutSO
+  _canvasNativeWidth: 645
+  _canvasNativeHeight: 560
+  _shellSprite: {fileID: 21300000, guid: 8b2fa326f34e547f8877260cc9797914, type: 3}
+  _slots:
+  - {fileID: 11400000, guid: d717e79dcbc8343ffaae1c8e2b5aa76e, type: 2}
+  - {fileID: 11400000, guid: 79ca1d80607ce4cd4b7b2a153af8cd23, type: 2}
+  - {fileID: 11400000, guid: b565efc751d8043eda9ed09089c2cae4, type: 2}
+  - {fileID: 11400000, guid: 57447502db5aa4e2fb8a0e0e21c8ad38, type: 2}
+  - {fileID: 11400000, guid: ed332c8da332644bdbfeae2128e14f3d, type: 2}
+  - {fileID: 11400000, guid: 26614e25bf4e44aaaae9454bd8e16010, type: 2}
+  - {fileID: 11400000, guid: fbdf9540322e741cf989be45f23bd708, type: 2}
+  - {fileID: 11400000, guid: e8a44cca4468146d0b7c341fc6c83069, type: 2}
+  - {fileID: 11400000, guid: e6528fa24149e4be9ab1a4f1e67f735f, type: 2}
+  - {fileID: 11400000, guid: 2ea37b48057e845e7b8a7258d468879a, type: 2}
+  - {fileID: 11400000, guid: 57eba0489295e43b0aaaff2ce1241afe, type: 2}
+  - {fileID: 11400000, guid: 5cd8150df788443d59264970df4b0339, type: 2}
+  - {fileID: 11400000, guid: a7cb908464600439e9ae0d5c89fda1f3, type: 2}
+  - {fileID: 11400000, guid: 7fe2d1bd3bdde4a5581ef6927db4c448, type: 2}
+  - {fileID: 11400000, guid: feff6015bce86444bb5f59c118bd2ce6, type: 2}
+  - {fileID: 11400000, guid: be857eb2397e94b27b38e83a95f272be, type: 2}
+  - {fileID: 11400000, guid: b899a1da33b1d4e29b28b36a6f1fb3a0, type: 2}
+  - {fileID: 11400000, guid: 5e734d376218d4f78b931c0dce8f88f3, type: 2}
+  - {fileID: 11400000, guid: 3c029ea97e447497ca55389b29e66da3, type: 2}
+  _waypointsNativeX:
+  - 118
+  - 210
+  - 285
+  - 470
+  _characterFloorNativeY: 470
+  _charDeskAnchorNativePx: {x: 470, y: 450}
+  _charBedAnchorNativePx: {x: 110, y: 399}

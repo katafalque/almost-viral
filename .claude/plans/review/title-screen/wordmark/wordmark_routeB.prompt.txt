@@ -1,0 +1,7 @@
+Route B: no generation. Rendered from Assets/_Game/UI/Fonts/monogram-extended.ttf via PIL
+(fontmode aliased, size 16): "Almost" at 2x pixel scale (mustard #E8A33D, 1px #5A392B outline),
+"VIRAL" at 5x pixel scale (coral #D9576B, highlight #EE8596 top rows, shadow #A83E52 bottom rows,
+1px #5A392B outline, bounce offsets [0,-2,0,-2,0]). Hand-built ornaments: 2 four-point cream
+sparkles + 2 small cream sparkles, almost-full progress-bar underline (brown outline, cream track,
+mustard fill 86%, mustard-hi top row), coral pixel heart goal marker at bar end.
+Canvas 160x60 native. Rebuild script embedded in session history.

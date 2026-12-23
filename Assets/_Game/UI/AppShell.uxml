@@ -1,0 +1,45 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="AppShell.uss" />
+    <ui:VisualElement name="shell-root" class="app-shell" picking-mode="Ignore">
+        <ui:VisualElement name="nav-root" class="app-shell__nav-root" picking-mode="Position">
+            <ui:VisualElement name="nav-bar" class="app-shell__nav-bar">
+                <ui:Button name="nav-tab-home" class="nav-tab">
+                    <ui:VisualElement class="nav-tab__icon" picking-mode="Ignore" />
+                    <ui:VisualElement class="nav-tab__dot" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="nav-tab-feed" class="nav-tab">
+                    <ui:VisualElement class="nav-tab__icon" picking-mode="Ignore" />
+                    <ui:VisualElement class="nav-tab__dot" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:VisualElement name="nav-slot-create" class="app-shell__nav-slot-create" picking-mode="Ignore" />
+                <ui:Button name="nav-tab-shop" class="nav-tab">
+                    <ui:VisualElement class="nav-tab__icon" picking-mode="Ignore" />
+                    <ui:VisualElement class="nav-tab__dot" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:Button name="nav-tab-profile" class="nav-tab">
+                    <ui:VisualElement class="nav-tab__icon" picking-mode="Ignore" />
+                    <ui:VisualElement class="nav-tab__dot" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="create-button" class="app-shell__create-button">
+            <ui:VisualElement class="app-shell__create-icon" picking-mode="Ignore" />
+        </ui:Button>
+        <ui:Button name="shell-chip-left-hit" class="chip-hit app-shell__chip-hit-left">
+            <ui:VisualElement name="shell-chip-left" class="shell-chip" picking-mode="Ignore">
+                <ui:VisualElement name="shell-chip-left-icon" class="shell-chip__icon" picking-mode="Ignore" />
+                <ui:Label name="shell-chip-left-label" text="" class="shell-chip__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:VisualElement name="reach-tooltip" class="shell-chip-tooltip" picking-mode="Ignore">
+                <ui:Label name="reach-tooltip-label" text="" class="shell-chip-tooltip__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:Button>
+        <ui:Button name="shell-chip-right-hit" class="chip-hit app-shell__chip-hit-right">
+            <ui:VisualElement name="shell-chip-right" class="shell-chip shell-chip--curve" picking-mode="Ignore">
+                <ui:VisualElement name="shell-chip-right-icon" class="shell-chip__icon" picking-mode="Ignore" />
+                <ui:Label name="shell-chip-right-label" text="" class="shell-chip__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

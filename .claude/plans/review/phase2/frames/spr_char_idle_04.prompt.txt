@@ -1,0 +1,11 @@
+Use the image generation tool to EDIT the provided images. The FIRST attached image is the approved pixel-art character master, which is also frame 1 of an idle breathing animation loop (identity authority AND the neutral pose this loop returns to). The SECOND attached image is frame 3 of the loop (pose/motion authority — the pose to start from: inhale peak, eyes closed in a blink). Produce frame 4, the final frame that closes the loop.
+
+CHANGE ONLY THIS (exhale, returning to neutral): starting from the SECOND image's pose, her eyes OPEN again with highlights (same open eyes as the master), and her chest and shoulders lower back down to the neutral height of the FIRST image — the breath releases. Her weight settles back evenly on both feet. The resulting pose should be ALMOST IDENTICAL to the first image (the master), just a breath's-end moment, so that this frame loops seamlessly back into frame 1. Same soft smile.
+
+KEEP EVERYTHING ELSE UNCHANGED: same East Asian woman, same copper-auburn high messy bun with wispy bangs, same round gold-frame glasses, same oversized cream cable-knit sweater half-tucked, same cuffed light-blue mom jeans, same mustard low-top sneakers, same canvas tote bag with mustard stripe hanging on her arm, same warm-taupe elliptical contact shadow under her feet, same palette, same pixel density, same pixel-art style, same proportions.
+
+REGISTRATION IS CRITICAL: keep the character at the exact same position and scale on the 1024x1024 canvas as both attached images — feet stay on the exact same baseline, horizontal position unchanged. Do not move, crop, zoom, or rescale the character.
+
+Transparent background. Character and her contact shadow ONLY — no furniture, no props other than her tote, no effects, no text, no background of any kind.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/idle_04.png

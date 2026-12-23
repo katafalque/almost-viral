@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd5256a46df1a4e5f8ed97acb317b340, type: 3}
+  m_Name: GearLine_ringlight
+  m_EditorClassIdentifier: Game.Data::Game.Data.GearLineSO
+  _id: ringlight
+  _displayName: Ring Light
+  _roomSlotId: slot_ringlight
+  _stockPropSpriteId: 
+  _stockPropSprite: {fileID: 0}
+  _stockPropAnchorRoomPx: {x: 128, y: 254}
+  _roomPaintOrder: 10
+  _tiers:
+  - {fileID: 11400000, guid: 98d80e3190b3d454cad3214cf1237c06, type: 2}
+  - {fileID: 11400000, guid: 27949a4ac60fb492c85678ce5ae3c8aa, type: 2}

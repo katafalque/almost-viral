@@ -1,0 +1,200 @@
+/* Top HUD layer — PLAN-room-hud-v2 Phase 3 slim-down. #hud-root is now a full-panel
+   layer (UIRootController.StretchToFill on the wrapper; the layer itself is also
+   stretched so the bottom-left wallet dock has a real box to anchor against), holding
+   two absolutely-positioned children: #top-banner (the ONE-row slim banner, flush at
+   the very top edge) and #wallet-dock (SPEC-economy-time.md §3.3: the dock survives
+   energy's removal, bottom-left above the nav — Phase 4 fills it with the
+   wallet-delta chip). Everything here is picking-mode Ignore in the UXML — the HUD is
+   display-only, and a full-panel layer painted above the screens would otherwise be a
+   tap-swallow hazard (the 6th encounter with that class; guilty until proven). */
+
+.hud-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hud-bar__avatar-glyph-icon {
+    background-image: url("/Assets/_Game/Art/Pixel/UI/spr_avatar_neutral.png");
+    /* Phase 3 item 4: real portrait replaces the tinted placeholder silhouette —
+       neutralize Theme.uss's .top-bar__avatar-glyph tint (this sheet loads after
+       Theme.uss, same specificity, so this wins). */
+    -unity-background-image-tint-color: rgba(255, 255, 255, 1);
+}
+
+.hud-bar__chip-icon--followers {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_stat_followers.png");
+}
+
+.hud-bar__chip-icon--coin {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_stat_coin.png");
+}
+
+.hud-bar__cash-stat {
+    margin-left: 12px;
+}
+
+/* Phase 3 item 1: ONE row — identity is now a ROW (title inline after the handle,
+   ellipsized) instead of the old two-line column. flex-grow claims the middle space so
+   the clock/stat chips pin right. min-width 0 lets the row actually shrink the title
+   instead of overflowing the chips off the bar. */
+.hud-bar__identity-stack {
+    flex-direction: row;
+    align-items: center;
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.hud-bar__title {
+    display: none;
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-secondary);
+    margin-left: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex-shrink: 1;
+}
+
+/* Phase 3 item 1 — DECIDED: VARIANT A (clock merged into the banner row). Measured
+   on-device (impl-p3): A consumes 84px total; B (clock docked under the right edge)
+   consumed 148px on the right column (banner 84 + 8 gap + 56 chip). A wins on the
+   plan's stated criterion (less height) and the stress capture shows no clipping.
+   The B mockup rules (.hud-bar--clock-docked) were stripped after the decision.
+   Same capsule family as .top-bar__chip (ui_chip_info stretch-to-fill — the proven
+   non-sliced technique, see Theme.uss .top-bar__chip revision-A note). */
+.hud-bar__clock-chip {
+    flex-direction: row;
+    flex-shrink: 0;
+    height: 56px;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_info.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    align-items: center;
+    padding-left: 12px;
+    padding-right: 24px;
+    margin-right: 12px;
+}
+
+.hud-bar__clock-chip-icon {
+    width: 48px;
+    height: 48px;
+    margin-right: 6px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.hud-bar__clock-chip-label {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+}
+
+/* ============================================================
+   Wallet dock — Phase 3 item 2: permanent single home, bottom-left
+   above the nav, beside/above the shell-chip row. `top` is driven
+   by HudBarView.SetDockLayout via HudDockMetrics.DockTopPx (never
+   above the room-art seam, EditMode-tested); the USS value is only
+   the pre-first-layout default for the reference panel.
+   Capsule = the proven plain stretch-to-fill ui_chip_info technique.
+   SPEC-economy-time.md §3.3: the energy pip track that used to live
+   here is gone with energy; the capsule itself survives empty this
+   dispatch — Phase 4 (plan Phase 4 item 1, out of scope here) fills
+   it with the wallet-delta chip ("+$34" green / "-$120" red).
+   ============================================================ */
+.hud-bar__wallet-dock {
+    position: absolute;
+    left: 30px;
+    top: 2491px;
+    height: 80px;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_info.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 1: the wallet-delta chip -- today's net
+   (+$34 green / -$120 red), fed by DayRolloverService.Live via HudBarView.SetWalletDelta.
+   Same icon reuse as the top-bar cash chip (icon_stat_coin) so the two visually rhyme. */
+.hud-bar__wallet-dock-icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    margin-right: 10px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.hud-bar__wallet-dock-stack {
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+}
+
+.hud-bar__wallet-dock-label {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    white-space: nowrap;
+}
+
+.hud-bar__wallet-dock-label--positive {
+    color: var(--color-positive);
+}
+
+.hud-bar__wallet-dock-label--negative {
+    color: var(--color-accent);
+}
+
+.hud-bar__wallet-dock-caption {
+    font-size: 18px;
+    color: var(--color-text-secondary);
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 3: the side-hustle entry affordance (a small
+   phone-app-style icon button, per SPEC-economy-income.md §8's "implementer proposes
+   the prop" — a genuinely new pixel-art room prop is out of scope for this dispatch,
+   so this is a HUD icon button instead). Mirrors #wallet-dock's position (right 30px
+   vs its left 30px) at the EXACT SAME `top` (HudBarView.SetDockLayout sets both from
+   the one HudDockMetrics.DockTopPx call) so it inherits that row's already-verified
+   clearance from the shell chips and the create button's overhang — zero new collision
+   surface, not a guess. */
+.hud-bar__hustle-entry-button {
+    position: absolute;
+    right: 30px;
+    top: 2491px; /* pre-first-layout default, mirrors .hud-bar__wallet-dock's own */
+    width: 80px;
+    height: 80px;
+    min-height: 0;
+}
+
+.hud-bar__hustle-entry-capsule {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_info.png");
+    background-size: auto;
+    -unity-slice-left: 5;
+    -unity-slice-top: 5;
+    -unity-slice-right: 5;
+    -unity-slice-bottom: 5;
+    -unity-slice-scale: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hud-bar__hustle-entry-icon {
+    width: 44px;
+    height: 44px;
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_hustle.png");
+    -unity-background-scale-mode: scale-to-fit;
+}

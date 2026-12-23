@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="ShopScreen.uss" />
+    <ui:VisualElement name="shop-root" class="screen shop-screen">
+        <ui:VisualElement name="scrim" class="scrim" />
+        <ui:VisualElement name="shop-sheet" class="sheet shop-screen__sheet">
+            <ui:VisualElement name="bills-section" class="bills-section">
+                <ui:Label text="BILLS" class="section-label" />
+                <ui:VisualElement name="bills-next-row" class="bills-row">
+                    <ui:VisualElement name="bills-next-icon" class="icon-16 bills-row__icon" picking-mode="Ignore" />
+                    <ui:Label name="bills-next-label" text="NEXT: $0 · IN 0 DAYS" class="bills-row__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="bills-arrears-row" class="bills-row bills-row--arrears">
+                    <ui:Label name="bills-arrears-label" text="" class="bills-row__label bills-row__label--arrears" picking-mode="Ignore" />
+                    <ui:Button name="bills-pay-button" class="btn-hit bills-pay-button">
+                        <ui:VisualElement class="btn btn-primary bills-pay-button__inner" picking-mode="Ignore">
+                            <ui:Label name="bills-pay-label" text="PAY $0" class="btn__label" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:Button>
+                </ui:VisualElement>
+                <ui:Label name="bills-history-header" text="HISTORY" class="section-label bills-history-header" picking-mode="Ignore" />
+                <ui:VisualElement name="bills-history" class="bills-history" />
+            </ui:VisualElement>
+            <ui:Label text="GEAR SHOP" class="section-label" />
+            <ui:ScrollView name="shop-lines" class="shop-screen__scroll" />
+            <ui:Label text="New gear only affects posts you make from now on." class="shop-screen__footer" />
+        </ui:VisualElement>
+        <ui:Button name="close-button" class="btn-hit floating-cta">
+            <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                <ui:Label text="Close" class="btn__label" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,11 @@
+Use the attached reference image as the exact silhouette and layout reference. It is a 2x2 sheet of 4 accepted pixel-art nav icons on a white background: top-left HOME (house), top-right FEED (2x2 photo grid), bottom-left SHOP (tote bag), bottom-right PROFILE (person bust). These are the ACTIVE/full-color versions.
+
+Generate a new raw sprite sheet: exactly 4 equal cells in a 2x2 grid, solid flat magenta #FF00FF background filling the entire canvas with no gradients, no vignette, no border, no text, no labels.
+
+In each cell, redraw the exact same icon from the same grid position in the reference (same silhouette, same proportions, same outline shape, same negative-space gaps such as the bag handle opening) -- do not change the shapes, do not redesign them, do not add or remove details. The ONLY change is recoloring: this is the INACTIVE/UNSELECTED state of the same bottom navigation bar, so every icon must be rendered as a single, flat, muted, low-contrast fill instead of the bright active colors.
+
+Recolor rule: keep the dark outline stroke exactly as in the reference, color #4B2B20, same thickness and beveled corners. Fill the ENTIRE interior of every shape (all areas that were cream OR gold in the reference) with ONE single flat muted tone, color #D1BD9B (a soft muted warm tan (the same muted tan already used as a shadow tone in the existing icon set)), completely flat -- no shading, no secondary tone, no highlight, no gradient, no dithering, no texture noise. The icon must still read as fully filled/solid, never hollow/outline-only.
+
+Chunky hard-edged low-resolution pixel art, matching the reference's pixel density and grid exactly, as if authored on a native 16x16 pixel grid then scaled up. Every visible "pixel" is a large, crisp, flat square block. Any negative-space gap or hole (like the bag handle's opening) must stay large and unmistakable, at least 3 grid-pixel-units wide/tall, matching the reference.
+
+Restate: solid magenta #FF00FF background, exact 2x2 grid matching the reference's four icon positions and silhouettes exactly, no text, no UI chrome, no cell borders, same scale in every cell, only two colors per icon (#4B2B20 outline + #D1BD9B flat fill), fully filled shapes only.

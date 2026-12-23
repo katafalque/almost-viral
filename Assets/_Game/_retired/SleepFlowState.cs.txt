@@ -1,0 +1,199 @@
+using System;
+using Game.Core;
+using Game.Presentation.Views;
+using UnityEngine.UIElements;
+
+namespace Game.Presentation.Flow
+{
+    /// <summary>
+    /// SPEC-energy.md §4.2: owns a private 3-phase enum machine (WalkingToBed -> Asleep
+    /// -> Waking), matching the project's existing enum+transition-table style
+    /// (AmbientStateMachine precedent) rather than a class-per-state scaffold — three
+    /// linear, mutually-exclusive phases inside one flow state don't earn that. Taken
+    /// from state-machine-architect: transition logic lives inside the phase handler
+    /// (never in the caller), a single PhaseChanged hook for debugging, types/enums
+    /// never strings, the context object (UIRootController) carries the shared data.
+    /// </summary>
+    public sealed class SleepFlowState : IFlowState
+    {
+        public enum Phase { WalkingToBed, Asleep, Waking }
+
+        private const float WalkTimeoutSeconds = 2.0f;
+
+        private readonly UIRootController _ctrl;
+
+        private Phase _phase;
+        private float _phaseElapsed;
+        private float _originalClockSpeed;
+        private int _startTick;
+        private SimSnapshot _snapshotBefore;
+        private bool _reachedBed;
+        private bool _wakeTapped;
+
+        /// <summary>Debugging hook per state-machine-architect's "single PhaseChanged
+        /// hook" guidance.</summary>
+        public event Action<Phase> PhaseChanged;
+
+        public SleepFlowState(UIRootController ctrl)
+        {
+            _ctrl = ctrl;
+        }
+
+        public void Enter()
+        {
+            _originalClockSpeed = _ctrl.Facade.Clock.Speed;
+            _snapshotBefore = SimSnapshot.Capture(_ctrl.Facade.State, _ctrl.Facade.Energy);
+            _reachedBed = false;
+            _wakeTapped = false;
+
+            _ctrl.ShowScreen(ScreenKind.Sleep);
+            _ctrl.Ambient.ReachedBed += OnReachedBed;
+            _ctrl.Ambient.BeginSleepSequence();
+
+            EnterPhase(Phase.WalkingToBed);
+        }
+
+        public void Exit()
+        {
+            _ctrl.Ambient.ReachedBed -= OnReachedBed;
+            DeactivateWakeCatcher();
+
+            // Unconditional per SPEC-energy.md §4.2 — whichever phase we exit from
+            // (including a mid-sleep OnApplicationPause force-exit), Speed is restored.
+            _ctrl.Facade.Clock.Speed = _originalClockSpeed;
+        }
+
+        public void Tick(float deltaTime)
+        {
+            _phaseElapsed += deltaTime;
+
+            switch (_phase)
+            {
+                case Phase.WalkingToBed:
+                    if (_reachedBed || _phaseElapsed >= WalkTimeoutSeconds) EnterAsleep();
+                    break;
+                case Phase.Asleep:
+                    TickAsleep();
+                    break;
+                case Phase.Waking:
+                    break; // waits for the summary card's Dismissed tap (UIRootController).
+            }
+        }
+
+        private void OnReachedBed() => _reachedBed = true;
+
+        private void EnterAsleep()
+        {
+            EnterPhase(Phase.Asleep);
+            _startTick = _ctrl.Facade.Clock.TotalTicks;
+
+            EnergyService energy = _ctrl.Facade.Energy;
+            _ctrl.Facade.Clock.Speed = energy != null ? (float)energy.SleepClockSpeed : 1f;
+
+            ActivateWakeCatcher();
+        }
+
+        private void TickAsleep()
+        {
+            EnergyService energy = _ctrl.Facade.Energy;
+            GameClock clock = _ctrl.Facade.Clock;
+            int ticksSlept = clock.TotalTicks - _startTick;
+            bool full = energy == null || energy.Current >= energy.Max;
+            bool tickCapped = energy != null && ticksSlept >= energy.SleepMaxTicks;
+
+            if (ShouldWake(ticksSlept,
+                    GameTime.TickOfDay(clock.TotalTicks, clock.TicksPerGameDay),
+                    _ctrl.Facade.DayCycle.WakeTickOfDay,
+                    full, tickCapped, _wakeTapped))
+            {
+                EnterWaking();
+            }
+        }
+
+        /// <summary>
+        /// SPEC-content-pacing.md §5: the sleep exit rule — first of "morning" / bar
+        /// full / tick cap / tap-to-wake. Pure and static so it is unit-testable
+        /// (SleepWakeRuleTests).
+        ///
+        /// PLAN-room-hud-v2 Phase 5.2 item 4 (5.1's TIMELINE B-EDGE): the wake-tick arm
+        /// requires at least one tick actually slept — a REST tapped exactly at the
+        /// 06:00 wake tick used to find tickOfDay == WakeTickOfDay on its very first
+        /// check and wake instantly with 0 ticks slept and 0 energy restored. With the
+        /// guard, that entry sleeps through to the next morning (or bar-full/cap/tap,
+        /// whichever first) — the same "sleep away the rest of the day" §5 clause 2
+        /// already gives every other daytime entry. The full/cap/tap arms are
+        /// deliberately NOT guarded: a night bed-tap at a full bar still exits
+        /// immediately (spec-conformant, out of 5.2's ruled scope).
+        /// </summary>
+        public static bool ShouldWake(int ticksSlept, int tickOfDay, int wakeTickOfDay,
+            bool energyFull, bool tickCapped, bool wakeTapped)
+        {
+            bool atWakeTick = ticksSlept >= 1 && tickOfDay == wakeTickOfDay;
+            return atWakeTick || energyFull || tickCapped || wakeTapped;
+        }
+
+        private void EnterWaking()
+        {
+            DeactivateWakeCatcher();
+            EnterPhase(Phase.Waking);
+
+            // Restored here (not just in Exit()) so the character/clock read correctly
+            // for the whole time the "Good morning" card is up.
+            _ctrl.Facade.Clock.Speed = _originalClockSpeed;
+
+            int ticksAdvanced = _ctrl.Facade.Clock.TotalTicks - _startTick;
+            SimSnapshot after = SimSnapshot.Capture(_ctrl.Facade.State, _ctrl.Facade.Energy);
+            CatchUpSummary summary = BuildSummary(_snapshotBefore, after, ticksAdvanced, _ctrl.Facade.Clock.TicksPerGameDay);
+
+            _ctrl.ShowScreen(ScreenKind.Home); // ambient re-derives; re-enters idle at the bed waypoint.
+            _ctrl.ShowSleepSummary(summary);
+        }
+
+        private void ActivateWakeCatcher()
+        {
+            VisualElement catcher = _ctrl.SleepWakeCatcher;
+            catcher.style.display = DisplayStyle.Flex;
+            catcher.pickingMode = PickingMode.Position;
+            catcher.RegisterCallback<ClickEvent>(OnWakeCatcherTapped);
+        }
+
+        private void DeactivateWakeCatcher()
+        {
+            VisualElement catcher = _ctrl.SleepWakeCatcher;
+            catcher.UnregisterCallback<ClickEvent>(OnWakeCatcherTapped);
+            catcher.style.display = DisplayStyle.None;
+            catcher.pickingMode = PickingMode.Ignore;
+        }
+
+        private void OnWakeCatcherTapped(ClickEvent evt) => _wakeTapped = true;
+
+        private void EnterPhase(Phase phase)
+        {
+            _phase = phase;
+            _phaseElapsed = 0f;
+            PhaseChanged?.Invoke(phase);
+        }
+
+#if UNITY_EDITOR
+        /// <summary>Gate-evidence hook mirroring UIRootController's DebugForce*
+        /// precedent — compiled out of every non-editor build.</summary>
+        public void DebugForceWakeTap() => _wakeTapped = true;
+
+        public Phase DebugCurrentPhase => _phase;
+#endif
+
+        private static CatchUpSummary BuildSummary(SimSnapshot before, SimSnapshot after, int ticksAdvanced, int ticksPerGameDay)
+        {
+            return new CatchUpSummary(
+                ticksAdvanced,
+                ticksPerGameDay > 0 ? ticksAdvanced / ticksPerGameDay : 0,
+                wasCapped: false,
+                realSecondsAway: 0L,
+                likesGained: (int)(after.TotalLikes - before.TotalLikes),
+                cashEarned: after.Cash - before.Cash,
+                followersGained: after.Followers - before.Followers,
+                energyRestored: after.Energy - before.Energy,
+                postsCompleted: after.CompletedPosts - before.CompletedPosts);
+        }
+    }
+}

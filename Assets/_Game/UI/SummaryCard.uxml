@@ -1,0 +1,17 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="SummaryCard.uss" />
+    <ui:VisualElement name="summary-overlay" class="summary-overlay">
+        <ui:VisualElement name="summary-scrim" class="scrim" />
+        <ui:VisualElement name="summary-card" class="sheet summary-card">
+            <ui:Label name="summary-title" text="Good morning" class="summary-card__title" />
+            <ui:Label name="summary-subtitle" text="" class="summary-card__subtitle" />
+            <ui:VisualElement name="summary-rows" class="summary-card__rows" />
+            <ui:Button name="summary-button" class="btn-hit summary-card__btn">
+                <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                    <ui:Label text="Let's go" class="btn__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

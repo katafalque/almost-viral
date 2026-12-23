@@ -1,0 +1,14 @@
+Pixel art video game background for a cozy mobile tycoon game, portrait 1024x1536.
+Crisp chunky pixel art with hard pixel edges and clean pixel clusters, flat shading with 2-3 tones per surface, muted pastel palette, soft warm morning light. NOT smooth painting, NOT vector art, NOT 3D render, no gradients, no soft airbrushed texture, no speckle noise on the wall. The attached reference image defines pixel density and rendering style ONLY — do NOT copy its dark background, its characters, or any of its content.
+
+Subject: a completely EMPTY cozy bedroom interior in flat frontal projection: one back wall filling roughly the upper 62% of the image, a floor band filling the lower 38%. Straight-on orthographic front view — no perspective depth, no side walls, no ceiling, full bleed to all four edges.
+
+Back wall: pale muted peach-blush plaster, around #F0DCC6 flat fill with #E4CCB2 shading — LIGHT and desaturated, not orange. A slim ivory picture-rail molding runs horizontally across the full width of the wall near its top, and a slim ivory baseboard runs where wall meets floor.
+
+Window: one tall arched window (rounded top) with an ivory-white chunky frame and a small sill, centered horizontally on the wall; fan-shaped muntins in the arch, four tall panes below; flat pale blue morning sky and one small pixel cloud through the glass; one sheer white curtain gathered and tied to the right side of the window.
+
+Floor: honey-blond herringbone wood parquet, zigzag pattern, muted warm tan around #D9B98C with #C7A578 shading, chunky readable planks.
+
+Wall decor (sparse, ALL of it inside the central 60% of the image width): a scalloped paper garland in muted blush, sage and cream running continuously along the picture rail, and exactly two small framed pictures hanging from the picture rail on visible thin ribbons, one on each side of the window at the same height.
+
+The room is EMPTY: no furniture, no plants, no rug, no people, no animals, no text, no logos, no UI. The bottom 15% of the image is plain uncluttered floor. The left and right 20% of the image must contain only plain wall, garland continuation, and plain floor, because the sides will be cropped — no cut-off hanging objects there.

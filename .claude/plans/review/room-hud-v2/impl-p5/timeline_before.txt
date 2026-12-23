@@ -1,0 +1,17 @@
+PLAN-room-hud-v2 Phase 5.2 — BEFORE timeline (pre-change code, captured 2026-08-25 via Unity Pipeline eval_file
+against the warm 6000.5.5f1 Editor, real shipped classes, no Play mode). Reproduces 5.1's TIMELINE C + B-EDGE.
+Note vs 5.1: UIRootController's LocalTimeNightWindow construction site moved from :146 to :151 after Phases 2-4.
+
+=== BEFORE (pre-5.2 code): TIMELINE C — ambient pose authority = DEVICE local time (UIRootController.cs:151 LocalTimeNightWindow) ===
+  Device 23:30 / game 09:00(tick 3, tod 3, gameNight=False) -> ambient = Sleeping   <-- SLEEPING under a SUN clock chip (chip reads game clock, RefreshClockChip)
+  Device 14:00 / game 21:00(tick 15, tod 7, gameNight=True) -> ambient = Idle   <-- AWAKE under a MOON clock chip; no zzz, no nudge of any kind
+
+=== BEFORE: game-night nudge state ===
+  At game 21:00 on Home with full energy: TickBedSparkle gates on !Energy.CanPost only (UIRootController.TickBedSparkle) -> NO sparkle;
+  ambient pose = device-time authority (above) -> typically Idle/Walk; zzz FX only fire from the Sleeping flipbook -> NO zzz. Player signal = moon glyph on the clock chip ONLY.
+
+=== BEFORE: bed tap while unavailable (day + full energy) ===
+  OnRestOrBedClicked: if (!IsBedAvailable()) return;  -> silent early-return, no shake wired (Spec B section 5 'disabled shake' missing).
+
+=== BEFORE: TIMELINE B-EDGE — REST at exactly the 06:00 wake tick (SleepFlowState.TickAsleep replicated) ===
+  Enter Asleep at 06:00(tick 10, tod 2, gameNight=False) energy=20: first TickAsleep finds atWakeTick=True full=False -> INSTANT WAKE, 0 ticks slept, 0 energy restored.

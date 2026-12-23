@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="0" testcasecount="404" result="Passed" passed="404" failed="0" skipped="0" inconclusive="0" engine="Unity TestRunnerApi (live ITestResultAdaptor, EditMode)">
+  <test-suite name="Almost Viral" fullname="Almost Viral" result="Passed" duration="12.3996673" passed="404" failed="0" skipped="0" inconclusive="0">
+    <test-suite name="Game.Tests.dll" fullname="/Users/alperen/Documents/Katafalk/Influence/Library/ScriptAssemblies/Game.Tests.dll" result="Passed" duration="12.2943149" passed="404" failed="0" skipped="0" inconclusive="0">
+      <test-suite name="Game" fullname="Game" result="Passed" duration="12.202123" passed="404" failed="0" skipped="0" inconclusive="0">
+        <test-suite name="Tests" fullname="Game.Tests" result="Passed" duration="11.9969586" passed="404" failed="0" skipped="0" inconclusive="0">
+          <test-suite name="AmbientStateMachineTests" fullname="Game.Tests.AmbientStateMachineTests" result="Passed" duration="0.1563021" passed="10" failed="0" skipped="0" inconclusive="0">
+            <test-case name="AmbientStateMachine_BeginSleepSequence_WalksThenSleeps" fullname="Game.Tests.AmbientStateMachineTests.AmbientStateMachine_BeginSleepSequence_WalksThenSleeps" result="Passed" duration="0.031091" />
+            <test-case name="ForceState_Sitting_ThenSetScreenHome_ReturnsToIdle" fullname="Game.Tests.AmbientStateMachineTests.ForceState_Sitting_ThenSetScreenHome_ReturnsToIdle" result="Passed" duration="0.000418" />
+            <test-case name="Home_IdleDwellExpires_TransitionsToWalkWithDifferentWaypoint" fullname="Game.Tests.AmbientStateMachineTests.Home_IdleDwellExpires_TransitionsToWalkWithDifferentWaypoint" result="Passed" duration="0.004098" />
+            <test-case name="SetNight_GatedToHome_CreatingStaysSelfie" fullname="Game.Tests.AmbientStateMachineTests.SetNight_GatedToHome_CreatingStaysSelfie" result="Passed" duration="0.0002196" />
+            <test-case name="SetScreen_Creating_TransitionsToSelfie" fullname="Game.Tests.AmbientStateMachineTests.SetScreen_Creating_TransitionsToSelfie" result="Passed" duration="0.0001869" />
+            <test-case name="SetScreen_HomeAtNight_SleepsThenWakesToIdle" fullname="Game.Tests.AmbientStateMachineTests.SetScreen_HomeAtNight_SleepsThenWakesToIdle" result="Passed" duration="0.0002342" />
+            <test-case name="SetScreen_ScorePreview_TransitionsToIdle" fullname="Game.Tests.AmbientStateMachineTests.SetScreen_ScorePreview_TransitionsToIdle" result="Passed" duration="0.0001763" />
+            <test-case name="SetScreen_TopicSelect_TransitionsToThinkingOnce" fullname="Game.Tests.AmbientStateMachineTests.SetScreen_TopicSelect_TransitionsToThinkingOnce" result="Passed" duration="0.0014469" />
+            <test-case name="Walk_FromWaypoint1To0_MovesLeftThenArrivesExactly" fullname="Game.Tests.AmbientStateMachineTests.Walk_FromWaypoint1To0_MovesLeftThenArrivesExactly" result="Passed" duration="0.0004491" />
+            <test-case name="Walk_Rightwards_SetsPositiveFacingSign" fullname="Game.Tests.AmbientStateMachineTests.Walk_Rightwards_SetsPositiveFacingSign" result="Passed" duration="0.0002273" />
+          </test-suite>
+          <test-suite name="CelebrationMotionTests" fullname="Game.Tests.CelebrationMotionTests" result="Passed" duration="0.151737" passed="2" failed="0" skipped="0" inconclusive="0">
+            <test-case name="CelebrationMotion_ConfettiPlan_IsDeterministicAndBounded" fullname="Game.Tests.CelebrationMotionTests.CelebrationMotion_ConfettiPlan_IsDeterministicAndBounded" result="Passed" duration="0.0089119" />
+            <test-case name="CelebrationMotion_Curves" fullname="Game.Tests.CelebrationMotionTests.CelebrationMotion_Curves" result="Passed" duration="0.0004059" />
+          </test-suite>
+          <test-suite name="CharacterAnimSOTests" fullname="Game.Tests.CharacterAnimSOTests" result="Passed" duration="0.2398618" passed="2" failed="0" skipped="0" inconclusive="0">
+            <test-case name="EveryShippedCharacterAnimSO_HasConsistentFramesAndDurations" fullname="Game.Tests.CharacterAnimSOTests.EveryShippedCharacterAnimSO_HasConsistentFramesAndDurations" result="Passed" duration="0.0393652" />
+            <test-case name="RoomArtLibrarySO_HasNoNullReferencesAndThreeFxFramesEach" fullname="Game.Tests.CharacterAnimSOTests.RoomArtLibrarySO_HasNoNullReferencesAndThreeFxFramesEach" result="Passed" duration="0.0095572" />
+          </test-suite>
+          <test-suite name="DataValidationTests" fullname="Game.Tests.DataValidationTests" result="Passed" duration="0.0878668" passed="7" failed="0" skipped="0" inconclusive="0">
+            <test-case name="BalanceConfigSO_DefaultCurveWeights_SumToOneThousandAndMatchLifetimeDays" fullname="Game.Tests.DataValidationTests.BalanceConfigSO_DefaultCurveWeights_SumToOneThousandAndMatchLifetimeDays" result="Passed" duration="0.0008016" />
+            <test-case name="BalanceConfigSO_ToCore_MapsAllFields" fullname="Game.Tests.DataValidationTests.BalanceConfigSO_ToCore_MapsAllFields" result="Passed" duration="0.0004939" />
+            <test-case name="DataValidation_EventCatalogAssetIsWellFormed" fullname="Game.Tests.DataValidationTests.DataValidation_EventCatalogAssetIsWellFormed" result="Passed" duration="0.019944" />
+            <test-case name="DataValidation_TrendConfigAssetMatchesSpec" fullname="Game.Tests.DataValidationTests.DataValidation_TrendConfigAssetMatchesSpec" result="Passed" duration="0.0076459" />
+            <test-case name="EventCatalog_NewEventAsset_ParticipatesWithZeroCode" fullname="Game.Tests.DataValidationTests.EventCatalog_NewEventAsset_ParticipatesWithZeroCode" result="Passed" duration="0.0016002" />
+            <test-case name="TopicCatalogSO_WithFourTopicsDraggedIn_ExposesFourEntries_NoCodeChange" fullname="Game.Tests.DataValidationTests.TopicCatalogSO_WithFourTopicsDraggedIn_ExposesFourEntries_NoCodeChange" result="Passed" duration="0.0046209" />
+            <test-case name="TopicSO_ToCore_MapsFieldsFaithfully" fullname="Game.Tests.DataValidationTests.TopicSO_ToCore_MapsFieldsFaithfully" result="Passed" duration="0.0010128" />
+          </test-suite>
+          <test-suite name="DeterministicRngTests" fullname="Game.Tests.DeterministicRngTests" result="Passed" duration="0.1292902" passed="2" failed="0" skipped="0" inconclusive="0">
+            <test-case name="NextDouble_SameSeed_ProducesIdenticalSequence" fullname="Game.Tests.DeterministicRngTests.NextDouble_SameSeed_ProducesIdenticalSequence" result="Passed" duration="0.0006023" />
+            <test-case name="NextDouble_TenThousandDraws_StaysWithinUnitInterval" fullname="Game.Tests.DeterministicRngTests.NextDouble_TenThousandDraws_StaysWithinUnitInterval" result="Passed" duration="0.0665894" />
+          </test-suite>
+          <test-suite name="EconomyMathTests" fullname="Game.Tests.EconomyMathTests" result="Passed" duration="0.4345899" passed="14" failed="0" skipped="0" inconclusive="0">
+            <test-case name="CreditDay_FullPostAtHundredFollowers_MatchesWorkedExample" fullname="Game.Tests.EconomyMathTests.CreditDay_FullPostAtHundredFollowers_MatchesWorkedExample" result="Passed" duration="0.0014697" />
+            <test-case name="CreditDay_SubDollarDay_CreditsNothingAndCarriesEverything" fullname="Game.Tests.EconomyMathTests.CreditDay_SubDollarDay_CreditsNothingAndCarriesEverything" result="Passed" duration="0.0002141" />
+            <test-suite name="CreditDay_TotalEqualsFlooredClosedForm" fullname="Game.Tests.EconomyMathTests.CreditDay_TotalEqualsFlooredClosedForm" result="Passed" duration="0.0984421" passed="3" failed="0" skipped="0" inconclusive="0">
+              <test-case name="CreditDay_TotalEqualsFlooredClosedForm(300,100,62195,18L,658500)" fullname="Game.Tests.EconomyMathTests.CreditDay_TotalEqualsFlooredClosedForm(300,100,62195,18L,658500)" result="Passed" duration="0.001066" />
+              <test-case name="CreditDay_TotalEqualsFlooredClosedForm(1136,1000,78000,88L,608000)" fullname="Game.Tests.EconomyMathTests.CreditDay_TotalEqualsFlooredClosedForm(1136,1000,78000,88L,608000)" result="Passed" duration="0.0001055" />
+              <test-case name="CreditDay_TotalEqualsFlooredClosedForm(6240,10000,124285,775L,538400)" fullname="Game.Tests.EconomyMathTests.CreditDay_TotalEqualsFlooredClosedForm(6240,10000,124285,775L,538400)" result="Passed" duration="9.67E-05" />
+            </test-suite>
+            <test-case name="CreditDay_ZeroLikes_IsExactNoOp" fullname="Game.Tests.EconomyMathTests.CreditDay_ZeroLikes_IsExactNoOp" result="Passed" duration="0.0002343" />
+            <test-case name="RateMicrosPerLike_AtHalfFollowers_IsExactlyBasePlusHalfBonus" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_AtHalfFollowers_IsExactlyBasePlusHalfBonus" result="Passed" duration="0.0001732" />
+            <test-case name="RateMicrosPerLike_DoesNotOverflow_AtLargeFollowerCounts" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_DoesNotOverflow_AtLargeFollowerCounts" result="Passed" duration="0.0032237" />
+            <test-case name="RateMicrosPerLike_IsMonotonicAndStrictlyBelowCeiling" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_IsMonotonicAndStrictlyBelowCeiling" result="Passed" duration="0.0004168" />
+            <test-suite name="RateMicrosPerLike_WorkedValues_MatchSpec" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec" result="Passed" duration="0.1951551" passed="5" failed="0" skipped="0" inconclusive="0">
+              <test-case name="RateMicrosPerLike_WorkedValues_MatchSpec(0,60000)" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(0,60000)" result="Passed" duration="0.000657" />
+              <test-case name="RateMicrosPerLike_WorkedValues_MatchSpec(100,62195)" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(100,62195)" result="Passed" duration="8.04E-05" />
+              <test-case name="RateMicrosPerLike_WorkedValues_MatchSpec(1000,78000)" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(1000,78000)" result="Passed" duration="6.82E-05" />
+              <test-case name="RateMicrosPerLike_WorkedValues_MatchSpec(4000,105000)" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(4000,105000)" result="Passed" duration="7.83E-05" />
+              <test-case name="RateMicrosPerLike_WorkedValues_MatchSpec(10000,124285)" fullname="Game.Tests.EconomyMathTests.RateMicrosPerLike_WorkedValues_MatchSpec(10000,124285)" result="Passed" duration="7.27E-05" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="EnergyTests" fullname="Game.Tests.EnergyTests" result="Passed" duration="0.141332" passed="24" failed="0" skipped="0" inconclusive="0">
+            <test-case name="BothSessionEntryPointsWireEnergy" fullname="Game.Tests.EnergyTests.BothSessionEntryPointsWireEnergy" result="Passed" duration="0.0164371" />
+            <test-case name="CatchUp_CompletesPostsAndCountsThem" fullname="Game.Tests.EnergyTests.CatchUp_CompletesPostsAndCountsThem" result="Passed" duration="0.0023551" />
+            <test-case name="CatchUp_IsAPureFunctionOfStateAndElapsed" fullname="Game.Tests.EnergyTests.CatchUp_IsAPureFunctionOfStateAndElapsed" result="Passed" duration="0.001593" />
+            <test-case name="CatchUp_IsTickForTickIdenticalToOnlinePlay" fullname="Game.Tests.EnergyTests.CatchUp_IsTickForTickIdenticalToOnlinePlay" result="Passed" duration="0.000724" />
+            <test-case name="CatchUp_RotatesTrendsCorrectlyAcrossCycles" fullname="Game.Tests.EnergyTests.CatchUp_RotatesTrendsCorrectlyAcrossCycles" result="Passed" duration="0.0012023" />
+            <test-case name="CatchUp_WorkedExample_ProducesExactSummary" fullname="Game.Tests.EnergyTests.CatchUp_WorkedExample_ProducesExactSummary" result="Passed" duration="0.0009624" />
+            <test-case name="Energy_AddsNoRngDraws" fullname="Game.Tests.EnergyTests.Energy_AddsNoRngDraws" result="Passed" duration="0.0019733" />
+            <test-case name="EnergyDisabled_WhenNoConfigSupplied" fullname="Game.Tests.EnergyTests.EnergyDisabled_WhenNoConfigSupplied" result="Passed" duration="0.0009179" />
+            <test-case name="Migration_V2ToV3_ResolvesToFullEnergyAtServiceConstruction" fullname="Game.Tests.EnergyTests.Migration_V2ToV3_ResolvesToFullEnergyAtServiceConstruction" result="Passed" duration="0.0026419" />
+            <test-case name="Migration_V2ToV3_SetsEnergyUnsetAndBumpsVersion" fullname="Game.Tests.EnergyTests.Migration_V2ToV3_SetsEnergyUnsetAndBumpsVersion" result="Passed" duration="0.0005313" />
+            <test-case name="PublishPost_ThrowsWhenBlocked" fullname="Game.Tests.EnergyTests.PublishPost_ThrowsWhenBlocked" result="Passed" duration="0.0047547" />
+            <test-case name="Regen_AddsOnePerTick" fullname="Game.Tests.EnergyTests.Regen_AddsOnePerTick" result="Passed" duration="0.0002314" />
+            <test-case name="Regen_ClampsAtMaxAndDiscardsOverflow" fullname="Game.Tests.EnergyTests.Regen_ClampsAtMaxAndDiscardsOverflow" result="Passed" duration="0.0001818" />
+            <test-case name="Save_V3_KeyOrderAndHardValidation" fullname="Game.Tests.EnergyTests.Save_V3_KeyOrderAndHardValidation" result="Passed" duration="0.001103" />
+            <test-case name="SleepTargetTicks_FromEmpty_ClampsToSleepMaxTicks" fullname="Game.Tests.EnergyTests.SleepTargetTicks_FromEmpty_ClampsToSleepMaxTicks" result="Passed" duration="0.0003538" />
+            <test-case name="SleepTargetTicks_NearFull" fullname="Game.Tests.EnergyTests.SleepTargetTicks_NearFull" result="Passed" duration="0.0002188" />
+            <test-case name="Spend_BlockedOneShortThenAllowedAfterOneTick" fullname="Game.Tests.EnergyTests.Spend_BlockedOneShortThenAllowedAfterOneTick" result="Passed" duration="0.0004199" />
+            <test-case name="Spend_FifthPostBlocked" fullname="Game.Tests.EnergyTests.Spend_FifthPostBlocked" result="Passed" duration="0.000518" />
+            <test-case name="Spend_FourPostsDrainsFullBar" fullname="Game.Tests.EnergyTests.Spend_FourPostsDrainsFullBar" result="Passed" duration="0.0004575" />
+            <test-case name="TicksFor_ExactlyAtCap" fullname="Game.Tests.EnergyTests.TicksFor_ExactlyAtCap" result="Passed" duration="0.0002496" />
+            <test-case name="TicksFor_SubTick_And_Negative" fullname="Game.Tests.EnergyTests.TicksFor_SubTick_And_Negative" result="Passed" duration="0.0003864" />
+            <test-case name="TicksFor_TenSeconds" fullname="Game.Tests.EnergyTests.TicksFor_TenSeconds" result="Passed" duration="0.0002187" />
+            <test-case name="TicksFor_TwoHours_Caps" fullname="Game.Tests.EnergyTests.TicksFor_TwoHours_Caps" result="Passed" duration="0.0002629" />
+            <test-case name="TicksToAfford_ExactValues" fullname="Game.Tests.EnergyTests.TicksToAfford_ExactValues" result="Passed" duration="0.0003616" />
+          </test-suite>
+          <test-suite name="EventCatchUpTests" fullname="Game.Tests.EventCatchUpTests" result="Passed" duration="0.1617309" passed="3" failed="0" skipped="0" inconclusive="0">
+            <test-case name="CatchUp_LongAbsence_LeavesExactlyOnePendingEvent" fullname="Game.Tests.EventCatchUpTests.CatchUp_LongAbsence_LeavesExactlyOnePendingEvent" result="Passed" duration="0.0020573" />
+            <test-case name="CatchUp_ProducesIdenticalEventStateToOnlinePlay" fullname="Game.Tests.EventCatchUpTests.CatchUp_ProducesIdenticalEventStateToOnlinePlay" result="Passed" duration="0.0024394" />
+            <test-case name="EventRaised_FiresAfterFacadeDayAdvanced" fullname="Game.Tests.EventCatchUpTests.EventRaised_FiresAfterFacadeDayAdvanced" result="Passed" duration="0.0012748" />
+          </test-suite>
+          <test-suite name="EventEffectTests" fullname="Game.Tests.EventEffectTests" result="Passed" duration="0.1946359" passed="4" failed="0" skipped="0" inconclusive="0">
+            <test-case name="PublishPost_ConsumesBoostExactlyOnce" fullname="Game.Tests.EventEffectTests.PublishPost_ConsumesBoostExactlyOnce" result="Passed" duration="0.0012364" />
+            <test-case name="PublishPost_OnTrendAndBoosted_AttributesTrendAgainstBoostedBaseline" fullname="Game.Tests.EventEffectTests.PublishPost_OnTrendAndBoosted_AttributesTrendAgainstBoostedBaseline" result="Passed" duration="0.0005093" />
+            <test-case name="PublishPost_ScoresAndRngFactor_AreUnchangedByEvents" fullname="Game.Tests.EventEffectTests.PublishPost_ScoresAndRngFactor_AreUnchangedByEvents" result="Passed" duration="0.0013441" />
+            <test-case name="TryPublishPost_BlockedByEnergy_DoesNotConsumeBoost" fullname="Game.Tests.EventEffectTests.TryPublishPost_BlockedByEnergy_DoesNotConsumeBoost" result="Passed" duration="0.0002754" />
+          </test-suite>
+          <test-suite name="EventSelectorTests" fullname="Game.Tests.EventSelectorTests" result="Passed" duration="0.2007535" passed="13" failed="0" skipped="0" inconclusive="0">
+            <test-case name="EventSelector_DifferentSeeds_ProduceDifferentSequences" fullname="Game.Tests.EventSelectorTests.EventSelector_DifferentSeeds_ProduceDifferentSequences" result="Passed" duration="0.0032373" />
+            <test-case name="EventSelector_Eligible_DropsRecentExclusion_WhenItWouldEmptyThePool" fullname="Game.Tests.EventSelectorTests.EventSelector_Eligible_DropsRecentExclusion_WhenItWouldEmptyThePool" result="Passed" duration="0.0008764" />
+            <test-case name="EventSelector_Eligible_FiltersTriggerFollowersAndRecent" fullname="Game.Tests.EventSelectorTests.EventSelector_Eligible_FiltersTriggerFollowersAndRecent" result="Passed" duration="0.000887" />
+            <test-case name="EventSelector_FireRate_IsCloseToConfiguredChance" fullname="Game.Tests.EventSelectorTests.EventSelector_FireRate_IsCloseToConfiguredChance" result="Passed" duration="0.0020399" />
+            <test-case name="EventSelector_PickByWeight_MatchesWorkedExamples" fullname="Game.Tests.EventSelectorTests.EventSelector_PickByWeight_MatchesWorkedExamples" result="Passed" duration="0.0007601" />
+            <test-case name="EventSelector_RollSeed_IsDisjointFromPostAndCycleSeeds" fullname="Game.Tests.EventSelectorTests.EventSelector_RollSeed_IsDisjointFromPostAndCycleSeeds" result="Passed" duration="0.0060537" />
+            <test-case name="EventSelector_SameSeedAndKey_ReturnsSameEvent" fullname="Game.Tests.EventSelectorTests.EventSelector_SameSeedAndKey_ReturnsSameEvent" result="Passed" duration="0.0012343" />
+            <test-suite name="EventSelector_WouldFire_UsesStrictLessThan" fullname="Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan" result="Passed" duration="0.0867137" passed="6" failed="0" skipped="0" inconclusive="0">
+              <test-case name="EventSelector_WouldFire_UsesStrictLessThan(0.44d,AfterPublish,True)" fullname="Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.44d,AfterPublish,True)" result="Passed" duration="0.0016864" />
+              <test-case name="EventSelector_WouldFire_UsesStrictLessThan(0.45d,AfterPublish,False)" fullname="Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.45d,AfterPublish,False)" result="Passed" duration="0.000155" />
+              <test-case name="EventSelector_WouldFire_UsesStrictLessThan(0.0d,AfterPublish,True)" fullname="Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.0d,AfterPublish,True)" result="Passed" duration="0.0001426" />
+              <test-case name="EventSelector_WouldFire_UsesStrictLessThan(0.999d,AfterPublish,False)" fullname="Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.999d,AfterPublish,False)" result="Passed" duration="0.0001397" />
+              <test-case name="EventSelector_WouldFire_UsesStrictLessThan(0.11d,OnDayChange,True)" fullname="Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.11d,OnDayChange,True)" result="Passed" duration="0.0001342" />
+              <test-case name="EventSelector_WouldFire_UsesStrictLessThan(0.12d,OnDayChange,False)" fullname="Game.Tests.EventSelectorTests.EventSelector_WouldFire_UsesStrictLessThan(0.12d,OnDayChange,False)" result="Passed" duration="0.0001373" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="EventServiceTests" fullname="Game.Tests.EventServiceTests" result="Passed" duration="0.1101201" passed="10" failed="0" skipped="0" inconclusive="0">
+            <test-case name="EventService_ClampsFollowersAndEnergy" fullname="Game.Tests.EventServiceTests.EventService_ClampsFollowersAndEnergy" result="Passed" duration="0.0040403" />
+            <test-case name="EventService_Collab_AcceptAppliesCost_DeclineIsSilent" fullname="Game.Tests.EventServiceTests.EventService_Collab_AcceptAppliesCost_DeclineIsSilent" result="Passed" duration="0.0010443" />
+            <test-case name="EventService_CommentReply_AppliesFollowersAndEnergy" fullname="Game.Tests.EventServiceTests.EventService_CommentReply_AppliesFollowersAndEnergy" result="Passed" duration="0.0014293" />
+            <test-case name="EventService_CooldownBlocksNextEvent_AndIsStampedAtResolve" fullname="Game.Tests.EventServiceTests.EventService_CooldownBlocksNextEvent_AndIsStampedAtResolve" result="Passed" duration="0.0005244" />
+            <test-case name="EventService_Hater_SnarkAppliesPenalty_IgnoreIsNeutral" fullname="Game.Tests.EventServiceTests.EventService_Hater_SnarkAppliesPenalty_IgnoreIsNeutral" result="Passed" duration="0.0007994" />
+            <test-case name="EventService_NoRollWhilePending" fullname="Game.Tests.EventServiceTests.EventService_NoRollWhilePending" result="Passed" duration="0.0004403" />
+            <test-case name="EventService_PublishTrigger_FiresAtMostOncePerPost" fullname="Game.Tests.EventServiceTests.EventService_PublishTrigger_FiresAtMostOncePerPost" result="Passed" duration="0.0004018" />
+            <test-case name="EventService_RecentEventIds_ExcludeAndTrim" fullname="Game.Tests.EventServiceTests.EventService_RecentEventIds_ExcludeAndTrim" result="Passed" duration="0.0010862" />
+            <test-case name="EventService_ResolveOutOfRangeIndex_FallsBackToSkipChoice" fullname="Game.Tests.EventServiceTests.EventService_ResolveOutOfRangeIndex_FallsBackToSkipChoice" result="Passed" duration="0.0008172" />
+            <test-case name="EventService_ViralMoment_SingleChoice_AppliesBoost_AndSkipEqualsResolve" fullname="Game.Tests.EventServiceTests.EventService_ViralMoment_SingleChoice_AppliesBoost_AndSkipEqualsResolve" result="Passed" duration="0.0009206" />
+          </test-suite>
+          <test-suite name="FlipbookTests" fullname="Game.Tests.FlipbookTests" result="Passed" duration="0.0915932" passed="7" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Loop_FrameEnteredFiresExactlyThreeTimesPerFullCycle" fullname="Game.Tests.FlipbookTests.Loop_FrameEnteredFiresExactlyThreeTimesPerFullCycle" result="Passed" duration="0.0012821" />
+            <test-case name="Loop_LargeCatchUpDelta_WrapsToCorrectFrameAndFiresOnce" fullname="Game.Tests.FlipbookTests.Loop_LargeCatchUpDelta_WrapsToCorrectFrameAndFiresOnce" result="Passed" duration="0.0005448" />
+            <test-case name="Loop_ThreeFrames_CycleLengthIsSumOfDurations" fullname="Game.Tests.FlipbookTests.Loop_ThreeFrames_CycleLengthIsSumOfDurations" result="Passed" duration="0.0004129" />
+            <test-case name="Loop_ThreeFrames_ResolvesExpectedIndexAtEachCumulativeTime" fullname="Game.Tests.FlipbookTests.Loop_ThreeFrames_ResolvesExpectedIndexAtEachCumulativeTime" result="Passed" duration="0.0004761" />
+            <test-case name="Loop_WithLoopDelay_HoldsFinalFrameThenWraps" fullname="Game.Tests.FlipbookTests.Loop_WithLoopDelay_HoldsFinalFrameThenWraps" result="Passed" duration="0.0004245" />
+            <test-case name="OneShot_ThreeFrames_FinishesAtLastFrameAndStaysThere" fullname="Game.Tests.FlipbookTests.OneShot_ThreeFrames_FinishesAtLastFrameAndStaysThere" result="Passed" duration="0.0004409" />
+            <test-case name="PingPong_ThreeFrames_ResolvesExpectedIndexAtEachCumulativeTime" fullname="Game.Tests.FlipbookTests.PingPong_ThreeFrames_ResolvesExpectedIndexAtEachCumulativeTime" result="Passed" duration="0.0005876" />
+          </test-suite>
+          <test-suite name="FollowerConversionTests" fullname="Game.Tests.FollowerConversionTests" result="Passed" duration="0.4958179" passed="11" failed="0" skipped="0" inconclusive="0">
+            <test-case name="ApplyDay_ExampleA_MatchesSpec" fullname="Game.Tests.FollowerConversionTests.ApplyDay_ExampleA_MatchesSpec" result="Passed" duration="0.0008987" />
+            <test-case name="ApplyDay_ExampleB_MatchesSpec" fullname="Game.Tests.FollowerConversionTests.ApplyDay_ExampleB_MatchesSpec" result="Passed" duration="0.0003076" />
+            <test-case name="ApplyDay_ExampleC_MatchesSpec" fullname="Game.Tests.FollowerConversionTests.ApplyDay_ExampleC_MatchesSpec" result="Passed" duration="0.0002863" />
+            <test-case name="ApplyDay_ExampleE_MatchesSpec" fullname="Game.Tests.FollowerConversionTests.ApplyDay_ExampleE_MatchesSpec" result="Passed" duration="0.0002776" />
+            <test-case name="ApplyDay_FractionalDrip_EventuallyConverts" fullname="Game.Tests.FollowerConversionTests.ApplyDay_FractionalDrip_EventuallyConverts" result="Passed" duration="0.0004705" />
+            <test-suite name="QualityBonus_WorkedValues_MatchSpec" fullname="Game.Tests.FollowerConversionTests.QualityBonus_WorkedValues_MatchSpec" result="Passed" duration="0.1967451" passed="3" failed="0" skipped="0" inconclusive="0">
+              <test-case name="QualityBonus_WorkedValues_MatchSpec(30,1.0d)" fullname="Game.Tests.FollowerConversionTests.QualityBonus_WorkedValues_MatchSpec(30,1.0d)" result="Passed" duration="0.0006223" />
+              <test-case name="QualityBonus_WorkedValues_MatchSpec(3,0.64d)" fullname="Game.Tests.FollowerConversionTests.QualityBonus_WorkedValues_MatchSpec(3,0.64d)" result="Passed" duration="8.95E-05" />
+              <test-case name="QualityBonus_WorkedValues_MatchSpec(12,0.76d)" fullname="Game.Tests.FollowerConversionTests.QualityBonus_WorkedValues_MatchSpec(12,0.76d)" result="Passed" duration="8.03E-05" />
+            </test-suite>
+            <test-suite name="Rate_WorkedValues_MatchSpec" fullname="Game.Tests.FollowerConversionTests.Rate_WorkedValues_MatchSpec" result="Passed" duration="0.1994078" passed="3" failed="0" skipped="0" inconclusive="0">
+              <test-case name="Rate_WorkedValues_MatchSpec(0,0.1d)" fullname="Game.Tests.FollowerConversionTests.Rate_WorkedValues_MatchSpec(0,0.1d)" result="Passed" duration="0.0004149" />
+              <test-case name="Rate_WorkedValues_MatchSpec(5000,0.05d)" fullname="Game.Tests.FollowerConversionTests.Rate_WorkedValues_MatchSpec(5000,0.05d)" result="Passed" duration="7.69E-05" />
+              <test-case name="Rate_WorkedValues_MatchSpec(45000,0.01d)" fullname="Game.Tests.FollowerConversionTests.Rate_WorkedValues_MatchSpec(45000,0.01d)" result="Passed" duration="7E-05" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="GameClockTests" fullname="Game.Tests.GameClockTests" result="Passed" duration="0.2003234" passed="4" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Advance_LongStall_CapsAt64TicksPerCallAndRetainsRemainder" fullname="Game.Tests.GameClockTests.Advance_LongStall_CapsAt64TicksPerCallAndRetainsRemainder" result="Passed" duration="0.0004831" />
+            <test-case name="Advance_OneGameDay_FiresEightTicksAndOneDayAdvance" fullname="Game.Tests.GameClockTests.Advance_OneGameDay_FiresEightTicksAndOneDayAdvance" result="Passed" duration="0.0004585" />
+            <test-case name="Advance_SubTickIncrements_AccumulatorRetainsRemainder" fullname="Game.Tests.GameClockTests.Advance_SubTickIncrements_AccumulatorRetainsRemainder" result="Passed" duration="0.00026" />
+            <test-case name="Advance_WhilePaused_FiresNothingAndDoesNotRetroactivelyCatchUp" fullname="Game.Tests.GameClockTests.Advance_WhilePaused_FiresNothingAndDoesNotRetroactivelyCatchUp" result="Passed" duration="0.0006982" />
+          </test-suite>
+          <test-suite name="GearEffectTests" fullname="Game.Tests.GearEffectTests" result="Passed" duration="0.2067003" passed="6" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Aggregate_TiersReplaceWithinLine_AndStackAcrossLines" fullname="Game.Tests.GearEffectTests.Aggregate_TiersReplaceWithinLine_AndStackAcrossLines" result="Passed" duration="0.0028987" />
+            <test-case name="Aggregate_UnknownOwnedId_IsSkippedSilently" fullname="Game.Tests.GearEffectTests.Aggregate_UnknownOwnedId_IsSkippedSilently" result="Passed" duration="0.0010067" />
+            <test-case name="ComputeTriangularScore_LuckyDraw_ShowsCeilingTradeoff" fullname="Game.Tests.GearEffectTests.ComputeTriangularScore_LuckyDraw_ShowsCeilingTradeoff" result="Passed" duration="0.0003265" />
+            <test-case name="ComputeTriangularScore_MedianDraw_ExactBeforeAfter" fullname="Game.Tests.GearEffectTests.ComputeTriangularScore_MedianDraw_ExactBeforeAfter" result="Passed" duration="0.0002159" />
+            <test-case name="ComputeTriangularScore_UnluckyDraw_ShowsFloorLift" fullname="Game.Tests.GearEffectTests.ComputeTriangularScore_UnluckyDraw_ShowsFloorLift" result="Passed" duration="0.0002425" />
+            <test-case name="ScoreGenerator_NoModifiers_IsBitIdenticalToLegacyOverload" fullname="Game.Tests.GearEffectTests.ScoreGenerator_NoModifiers_IsBitIdenticalToLegacyOverload" result="Passed" duration="0.0026186" />
+          </test-suite>
+          <test-suite name="GearServiceTests" fullname="Game.Tests.GearServiceTests" result="Passed" duration="0.0954247" passed="5" failed="0" skipped="0" inconclusive="0">
+            <test-case name="TryPurchase_Duplicate_IsIdempotent" fullname="Game.Tests.GearServiceTests.TryPurchase_Duplicate_IsIdempotent" result="Passed" duration="0.0020248" />
+            <test-case name="TryPurchase_InsufficientFunds_ChangesNothing" fullname="Game.Tests.GearServiceTests.TryPurchase_InsufficientFunds_ChangesNothing" result="Passed" duration="0.0008355" />
+            <test-case name="TryPurchase_Success_DeductsCash_AddsId_RaisesEventsInOrder" fullname="Game.Tests.GearServiceTests.TryPurchase_Success_DeductsCash_AddsId_RaisesEventsInOrder" result="Passed" duration="0.0010176" />
+            <test-case name="TryPurchase_Tier2WithoutTier1_IsRejected" fullname="Game.Tests.GearServiceTests.TryPurchase_Tier2WithoutTier1_IsRejected" result="Passed" duration="0.0002786" />
+            <test-case name="TryPurchase_UnknownId_IsRejected" fullname="Game.Tests.GearServiceTests.TryPurchase_UnknownId_IsRejected" result="Passed" duration="0.000299" />
+          </test-suite>
+          <test-suite name="JsonCodecTests" fullname="Game.Tests.JsonCodecTests" result="Passed" duration="0.3968429" passed="5" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Json_RoundTripsEdgeValues" fullname="Game.Tests.JsonCodecTests.Json_RoundTripsEdgeValues" result="Passed" duration="0.0030325" />
+            <test-suite name="Parse_RejectsMalformedInput_ThrowsSaveFormatException" fullname="Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException" result="Passed" duration="0.2004681" passed="4" failed="0" skipped="0" inconclusive="0">
+              <test-case name="Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;{a:1}&quot;)" fullname="Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;{a:1}&quot;)" result="Passed" duration="0.0010829" />
+              <test-case name="Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;[1,]&quot;)" fullname="Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;[1,]&quot;)" result="Passed" duration="0.0001635" />
+              <test-case name="Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;{\&quot;a\&quot;:NaN}&quot;)" fullname="Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;{\&quot;a\&quot;:NaN}&quot;)" result="Passed" duration="0.0001209" />
+              <test-case name="Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;{} trailing&quot;)" fullname="Game.Tests.JsonCodecTests.Parse_RejectsMalformedInput_ThrowsSaveFormatException(&quot;{} trailing&quot;)" result="Passed" duration="9.36E-05" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="LikeCurveTests" fullname="Game.Tests.LikeCurveTests" result="Passed" duration="1.6990686" passed="82" failed="0" skipped="0" inconclusive="0">
+            <test-case name="ComputeTotal_NeverDropsBelowOne" fullname="Game.Tests.LikeCurveTests.ComputeTotal_NeverDropsBelowOne" result="Passed" duration="0.0005764" />
+            <test-suite name="ComputeTotal_WorkedExamples_MatchSpec" fullname="Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec" result="Passed" duration="0.199724" passed="5" failed="0" skipped="0" inconclusive="0">
+              <test-case name="ComputeTotal_WorkedExamples_MatchSpec(100,9,9,9,497)" fullname="Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(100,9,9,9,497)" result="Passed" duration="0.0007169" />
+              <test-case name="ComputeTotal_WorkedExamples_MatchSpec(100,4,4,4,146)" fullname="Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(100,4,4,4,146)" result="Passed" duration="8.57E-05" />
+              <test-case name="ComputeTotal_WorkedExamples_MatchSpec(10000,9,9,9,10346)" fullname="Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(10000,9,9,9,10346)" result="Passed" duration="9.05E-05" />
+              <test-case name="ComputeTotal_WorkedExamples_MatchSpec(10000,4,4,4,3045)" fullname="Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(10000,4,4,4,3045)" result="Passed" duration="7.73E-05" />
+              <test-case name="ComputeTotal_WorkedExamples_MatchSpec(1000,7,7,7,1229)" fullname="Game.Tests.LikeCurveTests.ComputeTotal_WorkedExamples_MatchSpec(1000,7,7,7,1229)" result="Passed" duration="7.72E-05" />
+            </test-suite>
+            <test-suite name="Day14Likes_AtMostOnePercentOfTotal" fullname="Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal" result="Passed" duration="0.0998395" passed="5" failed="0" skipped="0" inconclusive="0">
+              <test-case name="Day14Likes_AtMostOnePercentOfTotal(497,System.Int32[])" fullname="Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(497,System.Int32[])" result="Passed" duration="0.0004971" />
+              <test-case name="Day14Likes_AtMostOnePercentOfTotal(146,System.Int32[])" fullname="Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(146,System.Int32[])" result="Passed" duration="4.7E-05" />
+              <test-case name="Day14Likes_AtMostOnePercentOfTotal(10346,System.Int32[])" fullname="Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(10346,System.Int32[])" result="Passed" duration="3.4E-05" />
+              <test-case name="Day14Likes_AtMostOnePercentOfTotal(3045,System.Int32[])" fullname="Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(3045,System.Int32[])" result="Passed" duration="3.23E-05" />
+              <test-case name="Day14Likes_AtMostOnePercentOfTotal(1229,System.Int32[])" fullname="Game.Tests.LikeCurveTests.Day14Likes_AtMostOnePercentOfTotal(1229,System.Int32[])" result="Passed" duration="4.19E-05" />
+            </test-suite>
+            <test-suite name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples" result="Passed" duration="0.1029741" passed="11" failed="0" skipped="0" inconclusive="0">
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,435)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,435)" result="Passed" duration="0.0007353" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.45d,1647)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.45d,1647)" result="Passed" duration="0.0001131" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.45d,9048)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.45d,9048)" result="Passed" duration="9.46E-05" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.168d,300.0d,1.0d,1.45d,508)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.168d,300.0d,1.0d,1.45d,508)" result="Passed" duration="0.0001214" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(0.778d,300.0d,1.0d,1.45d,338)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(0.778d,300.0d,1.0d,1.45d,338)" result="Passed" duration="0.0001077" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(0.65d,300.0d,1.0d,1.45d,283)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(0.65d,300.0d,1.0d,1.45d,283)" result="Passed" duration="9.62E-05" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,300)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,300)" result="Passed" duration="0.0001044" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.0d,1136)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.0d,1136)" result="Passed" duration="9.6E-05" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.0d,6240)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.0d,6240)" result="Passed" duration="0.0001047" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.082d,300.0d,1.0d,1.0d,325)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.082d,300.0d,1.0d,1.0d,325)" result="Passed" duration="9.69E-05" />
+              <test-case name="LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,326.0d,1.0d,1.45d,473)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_OnTrend_MatchesWorkedExamples(1.0d,326.0d,1.0d,1.45d,473)" result="Passed" duration="0.0001022" />
+            </test-suite>
+            <test-suite name="LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples" result="Passed" duration="0.1960617" passed="6" failed="0" skipped="0" inconclusive="0">
+              <test-case name="LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,1.3d,390)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,1.3d,390)" result="Passed" duration="0.0007258" />
+              <test-case name="LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,1.3d,566)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,1.3d,566)" result="Passed" duration="0.0001162" />
+              <test-case name="LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.0d,0.85d,965)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,1135.7010852d,1.0d,1.0d,0.85d,965)" result="Passed" duration="9.34E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.0d,1.3d,8112)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,6240.0d,1.0d,1.0d,1.3d,8112)" result="Passed" duration="8.35E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,1.0d,435)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.45d,1.0d,435)" result="Passed" duration="8.67E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,1.0d,300)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithBoost_MatchesWorkedExamples(1.0d,300.0d,1.0d,1.0d,1.0d,300)" result="Passed" duration="7.55E-05" />
+            </test-suite>
+            <test-suite name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg" result="Passed" duration="0.1018535" passed="10" failed="0" skipped="0" inconclusive="0">
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,300.0d,1.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,300.0d,1.0d,1.0d)" result="Passed" duration="0.0008343" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,300.0d,1.0d,1.45d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,300.0d,1.0d,1.45d)" result="Passed" duration="0.0001064" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,1135.7010852d,1.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,1135.7010852d,1.0d,1.0d)" result="Passed" duration="9.53E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,1135.7010852d,1.0d,1.45d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,1135.7010852d,1.0d,1.45d)" result="Passed" duration="8.67E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,6240.0d,1.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,6240.0d,1.0d,1.0d)" result="Passed" duration="9.81E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,6240.0d,1.0d,1.45d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.0d,6240.0d,1.0d,1.45d)" result="Passed" duration="0.0001063" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.168d,300.0d,1.0d,1.45d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.168d,300.0d,1.0d,1.45d)" result="Passed" duration="8.26E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(0.778d,300.0d,1.0d,1.45d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(0.778d,300.0d,1.0d,1.45d)" result="Passed" duration="8.43E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(0.65d,300.0d,1.0d,1.45d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(0.65d,300.0d,1.0d,1.45d)" result="Passed" duration="8.66E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.082d,300.0d,1.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitBoost_IsBitIdenticalToFourArg(1.082d,300.0d,1.0d,1.0d)" result="Passed" duration="9.1E-05" />
+            </test-suite>
+            <test-suite name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg" result="Passed" duration="0.1986776" passed="10" failed="0" skipped="0" inconclusive="0">
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,300.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,300.0d,1.0d)" result="Passed" duration="0.0007024" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,1135.7010852d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,1135.7010852d,1.0d)" result="Passed" duration="0.0001377" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,6240.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,6240.0d,1.0d)" result="Passed" duration="0.0001003" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.168d,300.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.168d,300.0d,1.0d)" result="Passed" duration="9.24E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.778d,300.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.778d,300.0d,1.0d)" result="Passed" duration="9.32E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.65d,300.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.65d,300.0d,1.0d)" result="Passed" duration="8.02E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.082d,300.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.082d,300.0d,1.0d)" result="Passed" duration="8.54E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,326.0d,1.0d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(1.0d,326.0d,1.0d)" result="Passed" duration="7.88E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.2d,0.0d,0.85d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(0.2d,0.0d,0.85d)" result="Passed" duration="8.07E-05" />
+              <test-case name="LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(2.0d,6240.0d,1.15d)" fullname="Game.Tests.LikeCurveTests.LikeCurve_ComputeTotal_WithUnitTrend_IsBitIdenticalToThreeArg(2.0d,6240.0d,1.15d)" result="Passed" duration="8.77E-05" />
+            </test-suite>
+            <test-suite name="QualityMultiplier_WorkedValues_MatchSpec" fullname="Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec" result="Passed" duration="0.0986225" passed="4" failed="0" skipped="0" inconclusive="0">
+              <test-case name="QualityMultiplier_WorkedValues_MatchSpec(27,1.658d)" fullname="Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(27,1.658d)" result="Passed" duration="0.0003594" />
+              <test-case name="QualityMultiplier_WorkedValues_MatchSpec(12,0.488d)" fullname="Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(12,0.488d)" result="Passed" duration="8.36E-05" />
+              <test-case name="QualityMultiplier_WorkedValues_MatchSpec(30,2.0d)" fullname="Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(30,2.0d)" result="Passed" duration="6.91E-05" />
+              <test-case name="QualityMultiplier_WorkedValues_MatchSpec(3,0.218d)" fullname="Game.Tests.LikeCurveTests.QualityMultiplier_WorkedValues_MatchSpec(3,0.218d)" result="Passed" duration="7.34E-05" />
+            </test-suite>
+            <test-suite name="Reach_WorkedValues_MatchSpec" fullname="Game.Tests.LikeCurveTests.Reach_WorkedValues_MatchSpec" result="Passed" duration="0.1996735" passed="3" failed="0" skipped="0" inconclusive="0">
+              <test-case name="Reach_WorkedValues_MatchSpec(100,300.0d,0.0001d)" fullname="Game.Tests.LikeCurveTests.Reach_WorkedValues_MatchSpec(100,300.0d,0.0001d)" result="Passed" duration="0.0006325" />
+              <test-case name="Reach_WorkedValues_MatchSpec(10000,6240.0d,0.0001d)" fullname="Game.Tests.LikeCurveTests.Reach_WorkedValues_MatchSpec(10000,6240.0d,0.0001d)" result="Passed" duration="9.18E-05" />
+              <test-case name="Reach_WorkedValues_MatchSpec(1000,1135.7011d,0.0001d)" fullname="Game.Tests.LikeCurveTests.Reach_WorkedValues_MatchSpec(1000,1135.7011d,0.0001d)" result="Passed" duration="6.73E-05" />
+            </test-suite>
+            <test-case name="SplitDaily_ExampleA_MatchesSpec" fullname="Game.Tests.LikeCurveTests.SplitDaily_ExampleA_MatchesSpec" result="Passed" duration="0.0003358" />
+            <test-case name="SplitDaily_ExampleB_MatchesSpec" fullname="Game.Tests.LikeCurveTests.SplitDaily_ExampleB_MatchesSpec" result="Passed" duration="0.0001558" />
+            <test-case name="SplitDaily_ExampleC_MatchesSpec" fullname="Game.Tests.LikeCurveTests.SplitDaily_ExampleC_MatchesSpec" result="Passed" duration="0.0001533" />
+            <test-case name="SplitDaily_ExampleD_MatchesSpec" fullname="Game.Tests.LikeCurveTests.SplitDaily_ExampleD_MatchesSpec" result="Passed" duration="0.0001458" />
+            <test-case name="SplitDaily_ExampleE_MatchesSpec" fullname="Game.Tests.LikeCurveTests.SplitDaily_ExampleE_MatchesSpec" result="Passed" duration="0.0001418" />
+            <test-suite name="SplitDaily_SumsExactlyToTotal" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal" result="Passed" duration="0.2006852" passed="10" failed="0" skipped="0" inconclusive="0">
+              <test-case name="SplitDaily_SumsExactlyToTotal(1)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(1)" result="Passed" duration="0.0007695" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(2)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(2)" result="Passed" duration="0.0001094" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(7)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(7)" result="Passed" duration="9.03E-05" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(99)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(99)" result="Passed" duration="8.39E-05" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(146)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(146)" result="Passed" duration="9.53E-05" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(497)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(497)" result="Passed" duration="7.6E-05" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(1229)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(1229)" result="Passed" duration="8.63E-05" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(3045)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(3045)" result="Passed" duration="8.58E-05" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(10346)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(10346)" result="Passed" duration="8.36E-05" />
+              <test-case name="SplitDaily_SumsExactlyToTotal(999999)" fullname="Game.Tests.LikeCurveTests.SplitDaily_SumsExactlyToTotal(999999)" result="Passed" duration="8.11E-05" />
+            </test-suite>
+            <test-case name="SplitTicks_ExampleADay14_MatchesSpec" fullname="Game.Tests.LikeCurveTests.SplitTicks_ExampleADay14_MatchesSpec" result="Passed" duration="0.0002744" />
+            <test-case name="SplitTicks_ExampleCDay2_MatchesSpec" fullname="Game.Tests.LikeCurveTests.SplitTicks_ExampleCDay2_MatchesSpec" result="Passed" duration="0.000204" />
+            <test-suite name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength" result="Passed" duration="0.1972038" passed="10" failed="0" skipped="0" inconclusive="0">
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(1)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(1)" result="Passed" duration="0.0006791" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(2)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(2)" result="Passed" duration="0.0001296" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(7)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(7)" result="Passed" duration="0.0001014" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(99)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(99)" result="Passed" duration="9.48E-05" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(146)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(146)" result="Passed" duration="0.0001093" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(497)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(497)" result="Passed" duration="0.00011" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(1229)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(1229)" result="Passed" duration="0.0001221" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(3045)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(3045)" result="Passed" duration="0.0001055" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(10346)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(10346)" result="Passed" duration="9.6E-05" />
+              <test-case name="SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(999999)" fullname="Game.Tests.LikeCurveTests.SplitTicks_SumsExactlyToTotal_AndHasCorrectLength(999999)" result="Passed" duration="9.89E-05" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="LocalTimeNightWindowTests" fullname="Game.Tests.LocalTimeNightWindowTests" result="Passed" duration="0.0968939" passed="2" failed="0" skipped="0" inconclusive="0">
+            <test-case name="NonWrappingWindow_1To5_MatchesExpectedBoundaries" fullname="Game.Tests.LocalTimeNightWindowTests.NonWrappingWindow_1To5_MatchesExpectedBoundaries" result="Passed" duration="0.0005579" />
+            <test-case name="WrappingWindow_22To6_MatchesExpectedBoundaries" fullname="Game.Tests.LocalTimeNightWindowTests.WrappingWindow_22To6_MatchesExpectedBoundaries" result="Passed" duration="0.0003517" />
+          </test-suite>
+          <test-suite name="MilestoneCatalogTests" fullname="Game.Tests.MilestoneCatalogTests" result="Passed" duration="0.2006149" passed="1" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Catalog_SortsAscending_AndRejectsDuplicateIds" fullname="Game.Tests.MilestoneCatalogTests.Catalog_SortsAscending_AndRejectsDuplicateIds" result="Passed" duration="0.0020303" />
+          </test-suite>
+          <test-suite name="MilestoneFacadeTests" fullname="Game.Tests.MilestoneFacadeTests" result="Passed" duration="0.1085952" passed="6" failed="0" skipped="0" inconclusive="0">
+            <test-case name="CatchUp_CrossesThreshold_ClaimsAndSetsPending" fullname="Game.Tests.MilestoneFacadeTests.CatchUp_CrossesThreshold_ClaimsAndSetsPending" result="Passed" duration="0.0035528" />
+            <test-case name="CatchUp_IsStringIdenticalToOnlinePlay_IncludingMilestones" fullname="Game.Tests.MilestoneFacadeTests.CatchUp_IsStringIdenticalToOnlinePlay_IncludingMilestones" result="Passed" duration="0.0013835" />
+            <test-case name="CatchUp_MultiThreshold_AllClaimedOneCard" fullname="Game.Tests.MilestoneFacadeTests.CatchUp_MultiThreshold_AllClaimedOneCard" result="Passed" duration="0.0017279" />
+            <test-case name="Facade_EventFollowerDelta_TriggersClaim" fullname="Game.Tests.MilestoneFacadeTests.Facade_EventFollowerDelta_TriggersClaim" result="Passed" duration="0.0014316" />
+            <test-case name="Facade_NoMilestoneCatalog_IsFullyInert" fullname="Game.Tests.MilestoneFacadeTests.Facade_NoMilestoneCatalog_IsFullyInert" result="Passed" duration="0.0005662" />
+            <test-case name="Facade_PostDayConversion_TriggersClaim" fullname="Game.Tests.MilestoneFacadeTests.Facade_PostDayConversion_TriggersClaim" result="Passed" duration="0.0010582" />
+          </test-suite>
+          <test-suite name="MilestoneSaveTests" fullname="Game.Tests.MilestoneSaveTests" result="Passed" duration="0.1987588" passed="7" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Load_DuplicateClaimedMilestoneId_DedupesAndWarns" fullname="Game.Tests.MilestoneSaveTests.Load_DuplicateClaimedMilestoneId_DedupesAndWarns" result="Passed" duration="0.0014018" />
+            <test-case name="Load_MigratesV0ToV4_FullChain" fullname="Game.Tests.MilestoneSaveTests.Load_MigratesV0ToV4_FullChain" result="Passed" duration="0.004627" />
+            <test-case name="Load_MigratesV3ToV4" fullname="Game.Tests.MilestoneSaveTests.Load_MigratesV3ToV4" result="Passed" duration="0.0005281" />
+            <test-case name="Load_MissingClaimedMilestoneIdsAtV4_IsCorruption" fullname="Game.Tests.MilestoneSaveTests.Load_MissingClaimedMilestoneIdsAtV4_IsCorruption" result="Passed" duration="0.0003853" />
+            <test-case name="Load_PendingRepairs_PendingNotClaimedIsAddedToClaimed" fullname="Game.Tests.MilestoneSaveTests.Load_PendingRepairs_PendingNotClaimedIsAddedToClaimed" result="Passed" duration="0.0005437" />
+            <test-case name="Load_PendingRepairs_UnknownPendingIsCleared" fullname="Game.Tests.MilestoneSaveTests.Load_PendingRepairs_UnknownPendingIsCleared" result="Passed" duration="0.0005492" />
+            <test-case name="Load_UnknownClaimedMilestoneId_KeptAndWarns" fullname="Game.Tests.MilestoneSaveTests.Load_UnknownClaimedMilestoneId_KeptAndWarns" result="Passed" duration="0.0006347" />
+          </test-suite>
+          <test-suite name="MilestoneServiceTests" fullname="Game.Tests.MilestoneServiceTests" result="Passed" duration="0.1989274" passed="11" failed="0" skipped="0" inconclusive="0">
+            <test-case name="ClearPending_LeavesClaimsAndCashIntact" fullname="Game.Tests.MilestoneServiceTests.ClearPending_LeavesClaimsAndCashIntact" result="Passed" duration="0.001287" />
+            <test-case name="Ctor_Reconciles_SilentlyBackClaims" fullname="Game.Tests.MilestoneServiceTests.Ctor_Reconciles_SilentlyBackClaims" result="Passed" duration="0.0006645" />
+            <test-case name="Ctor_Reconciliation_IsIdempotentOnV4Save" fullname="Game.Tests.MilestoneServiceTests.Ctor_Reconciliation_IsIdempotentOnV4Save" result="Passed" duration="0.0004766" />
+            <test-case name="CurrentTitle_IsHighestClaimed" fullname="Game.Tests.MilestoneServiceTests.CurrentTitle_IsHighestClaimed" result="Passed" duration="0.0004111" />
+            <test-case name="Evaluate_BelowThreshold_ClaimsNothing" fullname="Game.Tests.MilestoneServiceTests.Evaluate_BelowThreshold_ClaimsNothing" result="Passed" duration="0.000319" />
+            <test-case name="Evaluate_ExactThreshold_ClaimsAndCredits" fullname="Game.Tests.MilestoneServiceTests.Evaluate_ExactThreshold_ClaimsAndCredits" result="Passed" duration="0.0017058" />
+            <test-case name="Evaluate_FollowersDrop_DoesNotUnclaimOrRefire" fullname="Game.Tests.MilestoneServiceTests.Evaluate_FollowersDrop_DoesNotUnclaimOrRefire" result="Passed" duration="0.0003544" />
+            <test-case name="Evaluate_MultiCross_ClaimsAllCreditsAll_PendingIsHighest" fullname="Game.Tests.MilestoneServiceTests.Evaluate_MultiCross_ClaimsAllCreditsAll_PendingIsHighest" result="Passed" duration="0.0006659" />
+            <test-case name="Evaluate_Repeated_IsIdempotent" fullname="Game.Tests.MilestoneServiceTests.Evaluate_Repeated_IsIdempotent" result="Passed" duration="0.0005135" />
+            <test-case name="Pending_UnknownId_ReturnsNullWithoutThrowing" fullname="Game.Tests.MilestoneServiceTests.Pending_UnknownId_ReturnsNullWithoutThrowing" result="Passed" duration="0.0002767" />
+            <test-case name="ZeroCode_NewMilestoneFromCatalogAlone" fullname="Game.Tests.MilestoneServiceTests.ZeroCode_NewMilestoneFromCatalogAlone" result="Passed" duration="0.0008134" />
+          </test-suite>
+          <test-suite name="NavMotionTests" fullname="Game.Tests.NavMotionTests" result="Passed" duration="0.3914468" passed="10" failed="0" skipped="0" inconclusive="0">
+            <test-suite name="CreatePulseScale_WorkedValues_MatchSpec" fullname="Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec" result="Passed" duration="0.1996339" passed="4" failed="0" skipped="0" inconclusive="0">
+              <test-case name="CreatePulseScale_WorkedValues_MatchSpec(0.0f,1.0f)" fullname="Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(0.0f,1.0f)" result="Passed" duration="0.0006687" />
+              <test-case name="CreatePulseScale_WorkedValues_MatchSpec(0.4f,1.03f)" fullname="Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(0.4f,1.03f)" result="Passed" duration="8.75E-05" />
+              <test-case name="CreatePulseScale_WorkedValues_MatchSpec(0.8f,1.06f)" fullname="Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(0.8f,1.06f)" result="Passed" duration="7.52E-05" />
+              <test-case name="CreatePulseScale_WorkedValues_MatchSpec(1.6f,1.0f)" fullname="Game.Tests.NavMotionTests.CreatePulseScale_WorkedValues_MatchSpec(1.6f,1.0f)" result="Passed" duration="7.66E-05" />
+            </test-suite>
+            <test-case name="TabBounceScale_ClampsOutOfRangeInput" fullname="Game.Tests.NavMotionTests.TabBounceScale_ClampsOutOfRangeInput" result="Passed" duration="0.0002162" />
+            <test-suite name="TabBounceScale_WorkedValues_MatchSpec" fullname="Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec" result="Passed" duration="0.1009539" passed="5" failed="0" skipped="0" inconclusive="0">
+              <test-case name="TabBounceScale_WorkedValues_MatchSpec(0.0f,1.0f)" fullname="Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.0f,1.0f)" result="Passed" duration="0.0003983" />
+              <test-case name="TabBounceScale_WorkedValues_MatchSpec(0.2f,1.1575f)" fullname="Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.2f,1.1575f)" result="Passed" duration="8.48E-05" />
+              <test-case name="TabBounceScale_WorkedValues_MatchSpec(0.4f,1.18f)" fullname="Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.4f,1.18f)" result="Passed" duration="8.58E-05" />
+              <test-case name="TabBounceScale_WorkedValues_MatchSpec(0.7f,1.0225f)" fullname="Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(0.7f,1.0225f)" result="Passed" duration="7.98E-05" />
+              <test-case name="TabBounceScale_WorkedValues_MatchSpec(1.0f,1.0f)" fullname="Game.Tests.NavMotionTests.TabBounceScale_WorkedValues_MatchSpec(1.0f,1.0f)" result="Passed" duration="6.34E-05" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="NavPolicyTests" fullname="Game.Tests.NavPolicyTests" result="Passed" duration="0.2039748" passed="9" failed="0" skipped="0" inconclusive="0">
+            <test-case name="ArePipsVisible_HomeTabsOrSleep" fullname="Game.Tests.NavPolicyTests.ArePipsVisible_HomeTabsOrSleep" result="Passed" duration="0.0006856" />
+            <test-case name="AreShellChipsVisible_HomeTabsOnly" fullname="Game.Tests.NavPolicyTests.AreShellChipsVisible_HomeTabsOnly" result="Passed" duration="0.0011752" />
+            <test-case name="IsNavBarVisible_TabsOnly" fullname="Game.Tests.NavPolicyTests.IsNavBarVisible_TabsOnly" result="Passed" duration="0.0002022" />
+            <test-case name="IsRoomVisible_WorkedCases" fullname="Game.Tests.NavPolicyTests.IsRoomVisible_WorkedCases" result="Passed" duration="0.0002413" />
+            <test-case name="IsTabScreen_HomeFeedShopProfileOnly" fullname="Game.Tests.NavPolicyTests.IsTabScreen_HomeFeedShopProfileOnly" result="Passed" duration="0.0004229" />
+            <test-case name="IsTopBarVisible_EverythingButTitle" fullname="Game.Tests.NavPolicyTests.IsTopBarVisible_EverythingButTitle" result="Passed" duration="0.0001799" />
+            <test-case name="ModeFor_MapsEveryScreenKind" fullname="Game.Tests.NavPolicyTests.ModeFor_MapsEveryScreenKind" result="Passed" duration="0.0004895" />
+            <test-case name="TabFor_NonTabKind_Throws" fullname="Game.Tests.NavPolicyTests.TabFor_NonTabKind_Throws" result="Passed" duration="0.000693" />
+            <test-case name="TabFor_ScreenFor_RoundTrip" fullname="Game.Tests.NavPolicyTests.TabFor_ScreenFor_RoundTrip" result="Passed" duration="0.0003515" />
+          </test-suite>
+          <test-suite name="NewGameFactoryTests" fullname="Game.Tests.NewGameFactoryTests" result="Passed" duration="0.1987544" passed="3" failed="0" skipped="0" inconclusive="0">
+            <test-case name="CreateFreshState_IsPristine" fullname="Game.Tests.NewGameFactoryTests.CreateFreshState_IsPristine" result="Passed" duration="0.0006838" />
+            <test-case name="NewGameOverwrite_HasSaveRemainsTrue" fullname="Game.Tests.NewGameFactoryTests.NewGameOverwrite_HasSaveRemainsTrue" result="Passed" duration="0.0017874" />
+            <test-case name="NewGameOverwrite_ProducesLoadableFreshSave_AndNoBackup" fullname="Game.Tests.NewGameFactoryTests.NewGameOverwrite_ProducesLoadableFreshSave_AndNoBackup" result="Passed" duration="0.0019941" />
+          </test-suite>
+          <test-suite name="NumberFormatterTests" fullname="Game.Tests.NumberFormatterTests" result="Passed" duration="0.1934514" passed="1" failed="0" skipped="0" inconclusive="0">
+            <test-case name="NumberFormatter_HudFollowers" fullname="Game.Tests.NumberFormatterTests.NumberFormatter_HudFollowers" result="Passed" duration="0.0004914" />
+          </test-suite>
+          <test-suite name="ProfileStatsTests" fullname="Game.Tests.ProfileStatsTests" result="Passed" duration="0.1044451" passed="5" failed="0" skipped="0" inconclusive="0">
+            <test-case name="EmptyList_ReturnsZeros" fullname="Game.Tests.ProfileStatsTests.EmptyList_ReturnsZeros" result="Passed" duration="0.0006069" />
+            <test-case name="PostsLive_CountsIncompleteOnly" fullname="Game.Tests.ProfileStatsTests.PostsLive_CountsIncompleteOnly" result="Passed" duration="0.0006513" />
+            <test-case name="PostsPublished_CountsAllPosts" fullname="Game.Tests.ProfileStatsTests.PostsPublished_CountsAllPosts" result="Passed" duration="0.0001664" />
+            <test-case name="TotalLikes_AccumulatesAsLong_NoIntOverflow" fullname="Game.Tests.ProfileStatsTests.TotalLikes_AccumulatesAsLong_NoIntOverflow" result="Passed" duration="0.0004287" />
+            <test-case name="TotalLikes_SumsAllPosts" fullname="Game.Tests.ProfileStatsTests.TotalLikes_SumsAllPosts" result="Passed" duration="0.0001559" />
+          </test-suite>
+          <test-suite name="RoomAnchorsTests" fullname="Game.Tests.RoomAnchorsTests" result="Passed" duration="0.198723" passed="7" failed="0" skipped="0" inconclusive="0">
+            <test-case name="DioramaTop_PrimaryTarget_MatchesWorkedExample" fullname="Game.Tests.RoomAnchorsTests.DioramaTop_PrimaryTarget_MatchesWorkedExample" result="Passed" duration="0.0003459" />
+            <test-case name="DioramaTop_ShortAspect_HeadClampActive" fullname="Game.Tests.RoomAnchorsTests.DioramaTop_ShortAspect_HeadClampActive" result="Passed" duration="0.0001464" />
+            <test-case name="DioramaTop_TabletAspect_HeadClampActive" fullname="Game.Tests.RoomAnchorsTests.DioramaTop_TabletAspect_HeadClampActive" result="Passed" duration="0.0001406" />
+            <test-case name="StandingCanvasY_IsFloorAnchorMinusContentHeight" fullname="Game.Tests.RoomAnchorsTests.StandingCanvasY_IsFloorAnchorMinusContentHeight" result="Passed" duration="0.0002857" />
+            <test-case name="ToPercent_BedAnchor_MatchesWorkedExample" fullname="Game.Tests.RoomAnchorsTests.ToPercent_BedAnchor_MatchesWorkedExample" result="Passed" duration="0.0002733" />
+            <test-case name="ToPercent_IdleAnchor_MatchesWorkedExample" fullname="Game.Tests.RoomAnchorsTests.ToPercent_IdleAnchor_MatchesWorkedExample" result="Passed" duration="0.0001859" />
+            <test-case name="ToPercent_SleepingAnchor_MatchesWorkedExample" fullname="Game.Tests.RoomAnchorsTests.ToPercent_SleepingAnchor_MatchesWorkedExample" result="Passed" duration="0.0001709" />
+          </test-suite>
+          <test-suite name="RoomPropSelectionTests" fullname="Game.Tests.RoomPropSelectionTests" result="Passed" duration="0.4980739" passed="6" failed="0" skipped="0" inconclusive="0">
+            <test-suite name="SpriteIdForTier_MicWorkedValues_MatchSpec" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_MicWorkedValues_MatchSpec" result="Passed" duration="0.2001188" passed="2" failed="0" skipped="0" inconclusive="0">
+              <test-case name="SpriteIdForTier_MicWorkedValues_MatchSpec(null,0,null)" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_MicWorkedValues_MatchSpec(null,0,null)" result="Passed" duration="0.0010147" />
+              <test-case name="SpriteIdForTier_MicWorkedValues_MatchSpec(null,1,&quot;prop_mic_t1&quot;)" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_MicWorkedValues_MatchSpec(null,1,&quot;prop_mic_t1&quot;)" result="Passed" duration="8.17E-05" />
+            </test-suite>
+            <test-suite name="SpriteIdForTier_RinglightWorkedValues_MatchSpec" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec" result="Passed" duration="0.0997125" passed="4" failed="0" skipped="0" inconclusive="0">
+              <test-case name="SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,0,&quot;prop_ringlight&quot;)" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,0,&quot;prop_ringlight&quot;)" result="Passed" duration="0.0004232" />
+              <test-case name="SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,1,&quot;prop_ringlight_t1&quot;)" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,1,&quot;prop_ringlight_t1&quot;)" result="Passed" duration="8.16E-05" />
+              <test-case name="SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,2,&quot;prop_ringlight_t2&quot;)" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,2,&quot;prop_ringlight_t2&quot;)" result="Passed" duration="7.12E-05" />
+              <test-case name="SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,3,&quot;prop_ringlight_t2&quot;)" fullname="Game.Tests.RoomPropSelectionTests.SpriteIdForTier_RinglightWorkedValues_MatchSpec(&quot;prop_ringlight&quot;,3,&quot;prop_ringlight_t2&quot;)" result="Passed" duration="8.48E-05" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="SafeAreaMetricsTests" fullname="Game.Tests.SafeAreaMetricsTests" result="Passed" duration="0.1989168" passed="4" failed="0" skipped="0" inconclusive="0">
+            <test-case name="DifferentScreenAndPanelResolution_ScalesProportionally" fullname="Game.Tests.SafeAreaMetricsTests.DifferentScreenAndPanelResolution_ScalesProportionally" result="Passed" duration="0.0003504" />
+            <test-case name="FullBleed_NoInsets" fullname="Game.Tests.SafeAreaMetricsTests.FullBleed_NoInsets" result="Passed" duration="0.000233" />
+            <test-case name="SamePanelAndScreen_NotchAndHomeIndicator" fullname="Game.Tests.SafeAreaMetricsTests.SamePanelAndScreen_NotchAndHomeIndicator" result="Passed" duration="0.0001802" />
+            <test-case name="ZeroScreenSize_ReturnsAllZero" fullname="Game.Tests.SafeAreaMetricsTests.ZeroScreenSize_ReturnsAllZero" result="Passed" duration="0.0001914" />
+          </test-suite>
+          <test-suite name="SaveCorruptionTests" fullname="Game.Tests.SaveCorruptionTests" result="Passed" duration="0.3023635" passed="10" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Load_CorruptJson_BacksUpAndReportsRecovery" fullname="Game.Tests.SaveCorruptionTests.Load_CorruptJson_BacksUpAndReportsRecovery" result="Passed" duration="0.0014016" />
+            <test-case name="Load_DailyLikesShorterThanLifetime_IsCorruption" fullname="Game.Tests.SaveCorruptionTests.Load_DailyLikesShorterThanLifetime_IsCorruption" result="Passed" duration="0.001614" />
+            <test-case name="Load_DuplicatePostIndex_IsCorruption" fullname="Game.Tests.SaveCorruptionTests.Load_DuplicatePostIndex_IsCorruption" result="Passed" duration="0.0010429" />
+            <test-case name="Load_FutureVersion_BacksUpAndStartsFresh" fullname="Game.Tests.SaveCorruptionTests.Load_FutureVersion_BacksUpAndStartsFresh" result="Passed" duration="0.000849" />
+            <test-suite name="Load_NeverThrows_ForAnyGarbageInput" fullname="Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput" result="Passed" duration="0.097227" passed="6" failed="0" skipped="0" inconclusive="0">
+              <test-case name="Load_NeverThrows_ForAnyGarbageInput(&quot;&quot;)" fullname="Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(&quot;&quot;)" result="Passed" duration="0.0011241" />
+              <test-case name="Load_NeverThrows_ForAnyGarbageInput(&quot;null&quot;)" fullname="Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(&quot;null&quot;)" result="Passed" duration="0.0004449" />
+              <test-case name="Load_NeverThrows_ForAnyGarbageInput(&quot;[1,2,3]&quot;)" fullname="Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(&quot;[1,2,3]&quot;)" result="Passed" duration="0.0001781" />
+              <test-case name="Load_NeverThrows_ForAnyGarbageInput(&quot;{}&quot;)" fullname="Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(&quot;{}&quot;)" result="Passed" duration="0.0002153" />
+              <test-case name="Load_NeverThrows_ForAnyGarbageInput(&quot; binary&quot;)" fullname="Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(&quot; binary&quot;)" result="Passed" duration="0.0001038" />
+              <test-case name="Load_NeverThrows_ForAnyGarbageInput(&quot;{\&quot;schemaVersion\&quot;:\&quot;one\&quot;,\&quot;state\&quot;:{}}&quot;)" fullname="Game.Tests.SaveCorruptionTests.Load_NeverThrows_ForAnyGarbageInput(&quot;{\&quot;schemaVersion\&quot;:\&quot;one\&quot;,\&quot;state\&quot;:{}}&quot;)" result="Passed" duration="0.0002367" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="SaveIntegrationTests" fullname="Game.Tests.SaveIntegrationTests" result="Passed" duration="0.2139327" passed="4" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Load_NoFile_ReturnsNoSaveFound" fullname="Game.Tests.SaveIntegrationTests.Load_NoFile_ReturnsNoSaveFound" result="Passed" duration="0.0006334" />
+            <test-case name="RestoredClockAndPosts_ContinueTicking" fullname="Game.Tests.SaveIntegrationTests.RestoredClockAndPosts_ContinueTicking" result="Passed" duration="0.0034603" />
+            <test-case name="SaveLoadCycle_DoesNotPerturbDeterminism" fullname="Game.Tests.SaveIntegrationTests.SaveLoadCycle_DoesNotPerturbDeterminism" result="Passed" duration="0.003235" />
+            <test-case name="WriteAtomic_LeavesNoTempFileAndPreservesOldFileOnFailure" fullname="Game.Tests.SaveIntegrationTests.WriteAtomic_LeavesNoTempFileAndPreservesOldFileOnFailure" result="Passed" duration="0.0094758" />
+          </test-suite>
+          <test-suite name="SaveMigrationTests" fullname="Game.Tests.SaveMigrationTests" result="Passed" duration="0.1893" passed="4" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Load_MigratesV1PayloadToCurrentVersion" fullname="Game.Tests.SaveMigrationTests.Load_MigratesV1PayloadToCurrentVersion" result="Passed" duration="0.0032675" />
+            <test-case name="Load_MigratesVersionZeroPayloadToCurrentVersion" fullname="Game.Tests.SaveMigrationTests.Load_MigratesVersionZeroPayloadToCurrentVersion" result="Passed" duration="0.0017691" />
+            <test-case name="Load_MissingSchemaVersion_TreatedAsVersionZero" fullname="Game.Tests.SaveMigrationTests.Load_MissingSchemaVersion_TreatedAsVersionZero" result="Passed" duration="0.0003948" />
+            <test-case name="Migration_DiscardsInlineTickLikesAndRecomputes" fullname="Game.Tests.SaveMigrationTests.Migration_DiscardsInlineTickLikesAndRecomputes" result="Passed" duration="0.0012464" />
+          </test-suite>
+          <test-suite name="SaveRoundTripTests" fullname="Game.Tests.SaveRoundTripTests" result="Passed" duration="0.2057183" passed="7" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Load_RecomputesTickLikesFromDailyLikes" fullname="Game.Tests.SaveRoundTripTests.Load_RecomputesTickLikesFromDailyLikes" result="Passed" duration="0.0029059" />
+            <test-case name="Save_OmitsDerivedFields" fullname="Game.Tests.SaveRoundTripTests.Save_OmitsDerivedFields" result="Passed" duration="0.0018364" />
+            <test-case name="Save_ProducesExpectedJsonText" fullname="Game.Tests.SaveRoundTripTests.Save_ProducesExpectedJsonText" result="Passed" duration="0.0009174" />
+            <test-case name="Save_ThenLoad_RoundTripsEveryFieldExactly" fullname="Game.Tests.SaveRoundTripTests.Save_ThenLoad_RoundTripsEveryFieldExactly" result="Passed" duration="0.002058" />
+            <test-case name="SaveLoad_RoundTripsCashAndGear" fullname="Game.Tests.SaveRoundTripTests.SaveLoad_RoundTripsCashAndGear" result="Passed" duration="0.0013563" />
+            <test-case name="SaveLoad_RoundTripsEventFields" fullname="Game.Tests.SaveRoundTripTests.SaveLoad_RoundTripsEventFields" result="Passed" duration="0.0016343" />
+            <test-case name="SaveLoad_RoundTripsTrendFields" fullname="Game.Tests.SaveRoundTripTests.SaveLoad_RoundTripsTrendFields" result="Passed" duration="0.0013456" />
+          </test-suite>
+          <test-suite name="SaveValidationTests" fullname="Game.Tests.SaveValidationTests" result="Passed" duration="0.201099" passed="10" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Load_BadEventState_IsRepairedWithWarnings" fullname="Game.Tests.SaveValidationTests.Load_BadEventState_IsRepairedWithWarnings" result="Passed" duration="0.0027442" />
+            <test-case name="Load_BadTrendBonus_IsRepairedWithWarning_ExceedsTotal" fullname="Game.Tests.SaveValidationTests.Load_BadTrendBonus_IsRepairedWithWarning_ExceedsTotal" result="Passed" duration="0.0015606" />
+            <test-case name="Load_BadTrendBonus_IsRepairedWithWarning_Negative" fullname="Game.Tests.SaveValidationTests.Load_BadTrendBonus_IsRepairedWithWarning_Negative" result="Passed" duration="0.0009613" />
+            <test-case name="Load_NegativeCash_IsCorruption" fullname="Game.Tests.SaveValidationTests.Load_NegativeCash_IsCorruption" result="Passed" duration="0.0007587" />
+            <test-case name="Load_NextPostIndexBehindMaxPostIndex_IsRepaired" fullname="Game.Tests.SaveValidationTests.Load_NextPostIndexBehindMaxPostIndex_IsRepaired" result="Passed" duration="0.0007711" />
+            <test-case name="Load_PreEventV3Payload_DefaultsEventFieldsAndStaysV3" fullname="Game.Tests.SaveValidationTests.Load_PreEventV3Payload_DefaultsEventFieldsAndStaysV3" result="Passed" duration="0.0013761" />
+            <test-case name="Load_PreTrendV2Payload_DefaultsTrendFieldsAndMigratesToV3" fullname="Game.Tests.SaveValidationTests.Load_PreTrendV2Payload_DefaultsTrendFieldsAndMigratesToV3" result="Passed" duration="0.0016357" />
+            <test-case name="Load_TicksPerDayChanged_WarnsAndRecomputesWithCurrentConfig" fullname="Game.Tests.SaveValidationTests.Load_TicksPerDayChanged_WarnsAndRecomputesWithCurrentConfig" result="Passed" duration="0.0009438" />
+            <test-case name="Load_UnknownGearId_KeepsItAndWarns" fullname="Game.Tests.SaveValidationTests.Load_UnknownGearId_KeepsItAndWarns" result="Passed" duration="0.0022193" />
+            <test-case name="Load_UnknownTopicId_KeepsPostAndWarns" fullname="Game.Tests.SaveValidationTests.Load_UnknownTopicId_KeepsPostAndWarns" result="Passed" duration="0.000978" />
+          </test-suite>
+          <test-suite name="ScoreGeneratorTests" fullname="Game.Tests.ScoreGeneratorTests" result="Passed" duration="0.4969656" passed="9" failed="0" skipped="0" inconclusive="0">
+            <test-case name="ComputeFreshness_HalfResistanceLag1Repeat_PenaltyRoundsToTwo" fullname="Game.Tests.ScoreGeneratorTests.ComputeFreshness_HalfResistanceLag1Repeat_PenaltyRoundsToTwo" result="Passed" duration="0.0007128" />
+            <test-case name="ComputeFreshness_WorkedSequence_MatchesSpec" fullname="Game.Tests.ScoreGeneratorTests.ComputeFreshness_WorkedSequence_MatchesSpec" result="Passed" duration="0.0009172" />
+            <test-suite name="ComputeTriangularScore_WorkedExamples_MatchSpec" fullname="Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec" result="Passed" duration="0.0990016" passed="5" failed="0" skipped="0" inconclusive="0">
+              <test-case name="ComputeTriangularScore_WorkedExamples_MatchSpec(0.5d,0.5d,6,6)" fullname="Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.5d,0.5d,6,6)" result="Passed" duration="0.0007891" />
+              <test-case name="ComputeTriangularScore_WorkedExamples_MatchSpec(0.9d,0.85d,9,9)" fullname="Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.9d,0.85d,9,9)" result="Passed" duration="0.0001089" />
+              <test-case name="ComputeTriangularScore_WorkedExamples_MatchSpec(0.1d,0.2d,3,3)" fullname="Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.1d,0.2d,3,3)" result="Passed" duration="9.59E-05" />
+              <test-case name="ComputeTriangularScore_WorkedExamples_MatchSpec(0.99d,0.99d,10,10)" fullname="Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.99d,0.99d,10,10)" result="Passed" duration="9.23E-05" />
+              <test-case name="ComputeTriangularScore_WorkedExamples_MatchSpec(0.0d,0.0d,2,2)" fullname="Game.Tests.ScoreGeneratorTests.ComputeTriangularScore_WorkedExamples_MatchSpec(0.0d,0.0d,2,2)" result="Passed" duration="9.32E-05" />
+            </test-suite>
+            <test-case name="Generate_DifferentHistory_SameRngState_CreativityAndVisualsUnaffected" fullname="Game.Tests.ScoreGeneratorTests.Generate_DifferentHistory_SameRngState_CreativityAndVisualsUnaffected" result="Passed" duration="0.001092" />
+            <test-case name="Generate_TenThousandSeeds_ScoresAlwaysClamped" fullname="Game.Tests.ScoreGeneratorTests.Generate_TenThousandSeeds_ScoresAlwaysClamped" result="Passed" duration="0.2086918" />
+          </test-suite>
+          <test-suite name="ShellChipTextTests" fullname="Game.Tests.ShellChipTextTests" result="Passed" duration="0.089453" passed="8" failed="0" skipped="0" inconclusive="0">
+            <test-case name="ChipLabel_NegativePercent" fullname="Game.Tests.ShellChipTextTests.ChipLabel_NegativePercent" result="Passed" duration="0.0002987" />
+            <test-case name="ChipLabel_PositivePercent" fullname="Game.Tests.ShellChipTextTests.ChipLabel_PositivePercent" result="Passed" duration="0.0001383" />
+            <test-case name="ChipLabel_Zero_IsEmpty" fullname="Game.Tests.ShellChipTextTests.ChipLabel_Zero_IsEmpty" result="Passed" duration="0.0001226" />
+            <test-case name="DayLabel_WorkedValues" fullname="Game.Tests.ShellChipTextTests.DayLabel_WorkedValues" result="Passed" duration="0.0002678" />
+            <test-case name="HintLabel_IsConstantCopy" fullname="Game.Tests.ShellChipTextTests.HintLabel_IsConstantCopy" result="Passed" duration="0.0002055" />
+            <test-case name="TooltipBody_NegativePercent" fullname="Game.Tests.ShellChipTextTests.TooltipBody_NegativePercent" result="Passed" duration="0.0001679" />
+            <test-case name="TooltipBody_PositivePercent" fullname="Game.Tests.ShellChipTextTests.TooltipBody_PositivePercent" result="Passed" duration="0.0001332" />
+            <test-case name="TooltipBody_Zero_IsEmpty" fullname="Game.Tests.ShellChipTextTests.TooltipBody_Zero_IsEmpty" result="Passed" duration="0.0001247" />
+          </test-suite>
+          <test-suite name="ShopMotionTests" fullname="Game.Tests.ShopMotionTests" result="Passed" duration="0.2993333" passed="6" failed="0" skipped="0" inconclusive="0">
+            <test-suite name="ShakeOffsetUiPx_WorkedValues_MatchSpec" fullname="Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec" result="Passed" duration="0.1021585" passed="6" failed="0" skipped="0" inconclusive="0">
+              <test-case name="ShakeOffsetUiPx_WorkedValues_MatchSpec(0.0f,0)" fullname="Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.0f,0)" result="Passed" duration="0.000862" />
+              <test-case name="ShakeOffsetUiPx_WorkedValues_MatchSpec(0.02f,15)" fullname="Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.02f,15)" result="Passed" duration="9.6E-05" />
+              <test-case name="ShakeOffsetUiPx_WorkedValues_MatchSpec(0.04f,0)" fullname="Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.04f,0)" result="Passed" duration="8.64E-05" />
+              <test-case name="ShakeOffsetUiPx_WorkedValues_MatchSpec(0.06f,-10)" fullname="Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.06f,-10)" result="Passed" duration="0.0001074" />
+              <test-case name="ShakeOffsetUiPx_WorkedValues_MatchSpec(0.24f,0)" fullname="Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.24f,0)" result="Passed" duration="6.63E-05" />
+              <test-case name="ShakeOffsetUiPx_WorkedValues_MatchSpec(0.3f,0)" fullname="Game.Tests.ShopMotionTests.ShakeOffsetUiPx_WorkedValues_MatchSpec(0.3f,0)" result="Passed" duration="7.07E-05" />
+            </test-suite>
+          </test-suite>
+          <test-suite name="ShopViewModelTests" fullname="Game.Tests.ShopViewModelTests" result="Passed" duration="0.502401" passed="18" failed="0" skipped="0" inconclusive="0">
+            <test-case name="CashCreditedWhileShopOpen_FlipsInsufficientToAffordable_AndRaisesStatesChangedOnce" fullname="Game.Tests.ShopViewModelTests.CashCreditedWhileShopOpen_FlipsInsufficientToAffordable_AndRaisesStatesChangedOnce" result="Passed" duration="0.0040869" />
+            <test-suite name="DescribeEffect_WorkedValues_MatchSpec" fullname="Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec" result="Passed" duration="0.1957584" passed="4" failed="0" skipped="0" inconclusive="0">
+              <test-case name="DescribeEffect_WorkedValues_MatchSpec(Visuals,0.3f,-0.6f,&quot;+0.3 Visuals, steadier scores&quot;)" fullname="Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Visuals,0.3f,-0.6f,&quot;+0.3 Visuals, steadier scores&quot;)" result="Passed" duration="0.0007953" />
+              <test-case name="DescribeEffect_WorkedValues_MatchSpec(Visuals,0.7f,0.0f,&quot;+0.7 Visuals&quot;)" fullname="Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Visuals,0.7f,0.0f,&quot;+0.7 Visuals&quot;)" result="Passed" duration="0.0001332" />
+              <test-case name="DescribeEffect_WorkedValues_MatchSpec(Creativity,0.8f,-1.3f,&quot;+0.8 Creativity, steadier scores&quot;)" fullname="Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Creativity,0.8f,-1.3f,&quot;+0.8 Creativity, steadier scores&quot;)" result="Passed" duration="0.0001085" />
+              <test-case name="DescribeEffect_WorkedValues_MatchSpec(Creativity,1.6f,0.0f,&quot;+1.6 Creativity&quot;)" fullname="Game.Tests.ShopViewModelTests.DescribeEffect_WorkedValues_MatchSpec(Creativity,1.6f,0.0f,&quot;+1.6 Creativity&quot;)" result="Passed" duration="0.0001181" />
+            </test-suite>
+            <test-case name="OwnedTiersFromLoadedState_RenderAsOwnedOnFirstBuild" fullname="Game.Tests.ShopViewModelTests.OwnedTiersFromLoadedState_RenderAsOwnedOnFirstBuild" result="Passed" duration="0.0008138" />
+            <test-case name="Purchase_AlreadyOwnedAndUnknownId_AreSurfacedAndInert" fullname="Game.Tests.ShopViewModelTests.Purchase_AlreadyOwnedAndUnknownId_AreSurfacedAndInert" result="Passed" duration="0.00126" />
+            <test-case name="Purchase_InsufficientFunds_RaisesResult_AndLeavesEveryStateUnchanged" fullname="Game.Tests.ShopViewModelTests.Purchase_InsufficientFunds_RaisesResult_AndLeavesEveryStateUnchanged" result="Passed" duration="0.0023075" />
+            <test-case name="Purchase_Success_MarksRowOwned_UnlocksTier2_AndNeverPublishesIntermediateInsufficient" fullname="Game.Tests.ShopViewModelTests.Purchase_Success_MarksRowOwned_UnlocksTier2_AndNeverPublishesIntermediateInsufficient" result="Passed" duration="0.0007493" />
+            <test-case name="Purchase_Tier2WithoutTier1_RaisesPrerequisiteMissing" fullname="Game.Tests.ShopViewModelTests.Purchase_Tier2WithoutTier1_RaisesPrerequisiteMissing" result="Passed" duration="0.0005301" />
+            <test-suite name="ResolveState_WorkedValues_MatchSpec" fullname="Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec" result="Passed" duration="0.0948323" passed="5" failed="0" skipped="0" inconclusive="0">
+              <test-case name="ResolveState_WorkedValues_MatchSpec(True,1,1,120,0,Owned)" fullname="Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(True,1,1,120,0,Owned)" result="Passed" duration="0.0008028" />
+              <test-case name="ResolveState_WorkedValues_MatchSpec(False,0,1,120,120,Affordable)" fullname="Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,0,1,120,120,Affordable)" result="Passed" duration="0.0001536" />
+              <test-case name="ResolveState_WorkedValues_MatchSpec(False,0,1,120,119,Insufficient)" fullname="Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,0,1,120,119,Insufficient)" result="Passed" duration="0.000123" />
+              <test-case name="ResolveState_WorkedValues_MatchSpec(False,0,2,480,99999,Locked)" fullname="Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,0,2,480,99999,Locked)" result="Passed" duration="0.0001383" />
+              <test-case name="ResolveState_WorkedValues_MatchSpec(False,1,2,480,480,Affordable)" fullname="Game.Tests.ShopViewModelTests.ResolveState_WorkedValues_MatchSpec(False,1,2,480,480,Affordable)" result="Passed" duration="0.0001173" />
+            </test-suite>
+            <test-case name="Row_LockHint_NamesThePreviousTier" fullname="Game.Tests.ShopViewModelTests.Row_LockHint_NamesThePreviousTier" result="Passed" duration="0.0004437" />
+            <test-case name="Row_PriceFormatted_UsesDollarAndDigitGrouping" fullname="Game.Tests.ShopViewModelTests.Row_PriceFormatted_UsesDollarAndDigitGrouping" result="Passed" duration="0.0012244" />
+            <test-case name="Rows_AreOrderedByCatalogLineThenAscendingTier" fullname="Game.Tests.ShopViewModelTests.Rows_AreOrderedByCatalogLineThenAscendingTier" result="Passed" duration="0.0009288" />
+          </test-suite>
+          <test-suite name="SimulationFacadeTests" fullname="Game.Tests.SimulationFacadeTests" result="Passed" duration="0.2090508" passed="9" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Overlap_SimultaneousPublish_DayBoundaryProcessedInPublishOrder" fullname="Game.Tests.SimulationFacadeTests.Overlap_SimultaneousPublish_DayBoundaryProcessedInPublishOrder" result="Passed" duration="0.0024507" />
+            <test-case name="Overlap_TwoPosts_AdvanceDeterministicallyInPublishOrder" fullname="Game.Tests.SimulationFacadeTests.Overlap_TwoPosts_AdvanceDeterministicallyInPublishOrder" result="Passed" duration="0.0025256" />
+            <test-case name="PublishPost_MidCurve_DoesNotAlterEarlierPostsArrays" fullname="Game.Tests.SimulationFacadeTests.PublishPost_MidCurve_DoesNotAlterEarlierPostsArrays" result="Passed" duration="0.0007207" />
+            <test-case name="PublishPost_OffTrend_StampsNothingAndMatchesLegacyTotal" fullname="Game.Tests.SimulationFacadeTests.PublishPost_OffTrend_StampsNothingAndMatchesLegacyTotal" result="Passed" duration="0.0006032" />
+            <test-case name="PublishPost_OnTrend_StampsFlagAndExactBonus" fullname="Game.Tests.SimulationFacadeTests.PublishPost_OnTrend_StampsFlagAndExactBonus" result="Passed" duration="0.0005383" />
+            <test-case name="PublishPost_SameSeedAndTopicSequence_ProducesIdenticalDailyLikes" fullname="Game.Tests.SimulationFacadeTests.PublishPost_SameSeedAndTopicSequence_ProducesIdenticalDailyLikes" result="Passed" duration="0.0023292" />
+            <test-case name="PublishPost_ScoresAndRngFactor_AreUnchangedByTrends" fullname="Game.Tests.SimulationFacadeTests.PublishPost_ScoresAndRngFactor_AreUnchangedByTrends" result="Passed" duration="0.0020866" />
+            <test-case name="ScorePreview_PeekIsUnaffectedByTrend" fullname="Game.Tests.SimulationFacadeTests.ScorePreview_PeekIsUnaffectedByTrend" result="Passed" duration="0.0013714" />
+            <test-case name="TrendChanged_FiresBeforeFacadeDayAdvanced" fullname="Game.Tests.SimulationFacadeTests.TrendChanged_FiresBeforeFacadeDayAdvanced" result="Passed" duration="0.0007381" />
+          </test-suite>
+          <test-suite name="TabRouterTests" fullname="Game.Tests.TabRouterTests" result="Passed" duration="0.0875852" passed="8" failed="0" skipped="0" inconclusive="0">
+            <test-case name="BeginModal_EndModal_RoundTripsFromNonHomeTab" fullname="Game.Tests.TabRouterTests.BeginModal_EndModal_RoundTripsFromNonHomeTab" result="Passed" duration="0.0006042" />
+            <test-case name="BeginModal_TwiceThenEndModal_ReturnsFirstRecordedTab" fullname="Game.Tests.TabRouterTests.BeginModal_TwiceThenEndModal_ReturnsFirstRecordedTab" result="Passed" duration="0.0002363" />
+            <test-case name="EndModal_WithoutBeginModal_ReturnsHome" fullname="Game.Tests.TabRouterTests.EndModal_WithoutBeginModal_ReturnsHome" result="Passed" duration="0.0001601" />
+            <test-case name="NewRouter_StartsOnHome_NotInModal" fullname="Game.Tests.TabRouterTests.NewRouter_StartsOnHome_NotInModal" result="Passed" duration="0.0002018" />
+            <test-case name="TrySwitch_InModalMode_Fails" fullname="Game.Tests.TabRouterTests.TrySwitch_InModalMode_Fails" result="Passed" duration="0.000191" />
+            <test-case name="TrySwitch_InSleepOrTitleMode_Fails" fullname="Game.Tests.TabRouterTests.TrySwitch_InSleepOrTitleMode_Fails" result="Passed" duration="0.0001581" />
+            <test-case name="TrySwitch_InTabsMode_Succeeds" fullname="Game.Tests.TabRouterTests.TrySwitch_InTabsMode_Succeeds" result="Passed" duration="0.000167" />
+            <test-case name="TrySwitch_SameTab_IsNoOp" fullname="Game.Tests.TabRouterTests.TrySwitch_SameTab_IsNoOp" result="Passed" duration="0.0001297" />
+          </test-suite>
+          <test-suite name="TitleMenuModelTests" fullname="Game.Tests.TitleMenuModelTests" result="Passed" duration="0.2013315" passed="9" failed="0" skipped="0" inconclusive="0">
+            <test-case name="HasSave_Cancel_DoesNotStart" fullname="Game.Tests.TitleMenuModelTests.HasSave_Cancel_DoesNotStart" result="Passed" duration="0.0009626" />
+            <test-case name="HasSave_Confirm_StartsNewGameOnce" fullname="Game.Tests.TitleMenuModelTests.HasSave_Confirm_StartsNewGameOnce" result="Passed" duration="0.0004344" />
+            <test-case name="HasSave_ContinueEnabled" fullname="Game.Tests.TitleMenuModelTests.HasSave_ContinueEnabled" result="Passed" duration="0.0001625" />
+            <test-case name="HasSave_TapContinue_RequestsOnce_NoDialog" fullname="Game.Tests.TitleMenuModelTests.HasSave_TapContinue_RequestsOnce_NoDialog" result="Passed" duration="0.000409" />
+            <test-case name="HasSave_TapNewGame_OpensConfirmOnly" fullname="Game.Tests.TitleMenuModelTests.HasSave_TapNewGame_OpensConfirmOnly" result="Passed" duration="0.0004019" />
+            <test-case name="NoSave_ContinueDisabled_NoDialog" fullname="Game.Tests.TitleMenuModelTests.NoSave_ContinueDisabled_NoDialog" result="Passed" duration="0.0001818" />
+            <test-case name="NoSave_TapContinue_IsNoOp" fullname="Game.Tests.TitleMenuModelTests.NoSave_TapContinue_IsNoOp" result="Passed" duration="0.0002217" />
+            <test-case name="NoSave_TapNewGame_StartsImmediately" fullname="Game.Tests.TitleMenuModelTests.NoSave_TapNewGame_StartsImmediately" result="Passed" duration="0.0002718" />
+            <test-case name="SetHasSave_EnablesContinue" fullname="Game.Tests.TitleMenuModelTests.SetHasSave_EnablesContinue" result="Passed" duration="0.000159" />
+          </test-suite>
+          <test-suite name="TitleMotionTests" fullname="Game.Tests.TitleMotionTests" result="Passed" duration="0.2011957" passed="3" failed="0" skipped="0" inconclusive="0">
+            <test-case name="HeartSpawnPoints_CycleAndAvoidReservedZones" fullname="Game.Tests.TitleMotionTests.HeartSpawnPoints_CycleAndAvoidReservedZones" result="Passed" duration="0.0011945" />
+            <test-case name="KeyartTint_IsIdentityAtRestAndBreathes" fullname="Game.Tests.TitleMotionTests.KeyartTint_IsIdentityAtRestAndBreathes" result="Passed" duration="0.001182" />
+            <test-case name="WordmarkBob_QuantizedToNativePixels" fullname="Game.Tests.TitleMotionTests.WordmarkBob_QuantizedToNativePixels" result="Passed" duration="0.0037267" />
+          </test-suite>
+          <test-suite name="TrendSelectorTests" fullname="Game.Tests.TrendSelectorTests" result="Passed" duration="0.1063123" passed="7" failed="0" skipped="0" inconclusive="0">
+            <test-case name="TrendSelector_DifferentSeeds_ProduceDifferentSequences" fullname="Game.Tests.TrendSelectorTests.TrendSelector_DifferentSeeds_ProduceDifferentSequences" result="Passed" duration="0.0010297" />
+            <test-case name="TrendSelector_EmptyCatalog_ReturnsNullAndIsInert" fullname="Game.Tests.TrendSelectorTests.TrendSelector_EmptyCatalog_ReturnsNullAndIsInert" result="Passed" duration="0.0006534" />
+            <test-case name="TrendSelector_NeverRepeatsImmediately_ThreeTopics" fullname="Game.Tests.TrendSelectorTests.TrendSelector_NeverRepeatsImmediately_ThreeTopics" result="Passed" duration="0.0042391" />
+            <test-case name="TrendSelector_SameSeedAndCycle_ReturnsSameTopic" fullname="Game.Tests.TrendSelectorTests.TrendSelector_SameSeedAndCycle_ReturnsSameTopic" result="Passed" duration="0.000559" />
+            <test-case name="TrendSelector_SingleTopic_AlwaysThatTopic" fullname="Game.Tests.TrendSelectorTests.TrendSelector_SingleTopic_AlwaysThatTopic" result="Passed" duration="0.0003499" />
+            <test-case name="TrendSelector_TwoTopics_StrictlyAlternates" fullname="Game.Tests.TrendSelectorTests.TrendSelector_TwoTopics_StrictlyAlternates" result="Passed" duration="0.0013279" />
+            <test-case name="TrendSelector_WeightsBiasSelection" fullname="Game.Tests.TrendSelectorTests.TrendSelector_WeightsBiasSelection" result="Passed" duration="0.0023433" />
+          </test-suite>
+          <test-suite name="TrendServiceTests" fullname="Game.Tests.TrendServiceTests" result="Passed" duration="0.188934" passed="3" failed="0" skipped="0" inconclusive="0">
+            <test-case name="TrendService_FirstTrendExistsAtDayZero" fullname="Game.Tests.TrendServiceTests.TrendService_FirstTrendExistsAtDayZero" result="Passed" duration="0.0010163" />
+            <test-case name="TrendService_LoadMidCycle_DerivesSameTrendAsUninterruptedRun" fullname="Game.Tests.TrendServiceTests.TrendService_LoadMidCycle_DerivesSameTrendAsUninterruptedRun" result="Passed" duration="0.0004696" />
+            <test-case name="TrendService_RotatesOnCycleBoundaryOnly" fullname="Game.Tests.TrendServiceTests.TrendService_RotatesOnCycleBoundaryOnly" result="Passed" duration="0.0021656" />
+          </test-suite>
+          <test-suite name="TrendTensionTests" fullname="Game.Tests.TrendTensionTests" result="Passed" duration="0.1996028" passed="5" failed="0" skipped="0" inconclusive="0">
+            <test-case name="FreshnessTension_CrossoverBandEndpoints_MatchSpec" fullname="Game.Tests.TrendTensionTests.FreshnessTension_CrossoverBandEndpoints_MatchSpec" result="Passed" duration="0.0002992" />
+            <test-suite name="FreshnessTension_CrossoverIsAlwaysTheThirdRide" fullname="Game.Tests.TrendTensionTests.FreshnessTension_CrossoverIsAlwaysTheThirdRide" result="Passed" duration="0.1014449" passed="3" failed="0" skipped="0" inconclusive="0">
+              <test-case name="FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.0d)" fullname="Game.Tests.TrendTensionTests.FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.0d)" result="Passed" duration="0.0008347" />
+              <test-case name="FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.082d)" fullname="Game.Tests.TrendTensionTests.FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.082d)" result="Passed" duration="8.79E-05" />
+              <test-case name="FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.168d)" fullname="Game.Tests.TrendTensionTests.FreshnessTension_CrossoverIsAlwaysTheThirdRide(1.168d)" result="Passed" duration="8.89E-05" />
+            </test-suite>
+            <test-case name="FreshnessTension_RideTwoBeatsRideThree_MatchesWorkedExample" fullname="Game.Tests.TrendTensionTests.FreshnessTension_RideTwoBeatsRideThree_MatchesWorkedExample" result="Passed" duration="0.0019279" />
+          </test-suite>
+          <test-suite name="WalletTests" fullname="Game.Tests.WalletTests" result="Passed" duration="0.0993771" passed="1" failed="0" skipped="0" inconclusive="0">
+            <test-case name="Wallet_Credit_RaisesEventWithDelta_AndZeroIsSilent" fullname="Game.Tests.WalletTests.Wallet_Credit_RaisesEventWithDelta_AndZeroIsSilent" result="Passed" duration="0.0022823" />
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

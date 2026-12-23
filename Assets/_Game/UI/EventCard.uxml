@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="EventCard.uss" />
+    <ui:VisualElement name="event-overlay" class="event-overlay">
+        <ui:VisualElement name="event-scrim" class="scrim" />
+        <ui:VisualElement name="event-card" class="sheet event-card">
+            <ui:VisualElement class="event-card__head" picking-mode="Ignore">
+                <ui:VisualElement name="event-card__portrait" class="event-card__portrait" picking-mode="Ignore">
+                    <ui:VisualElement name="event-card__avatar-glyph" class="event-card__avatar-glyph" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="event-card__head-text" picking-mode="Ignore">
+                    <ui:Label name="event-card__from" text="creator_handle" class="event-card__from" picking-mode="Ignore" />
+                    <ui:VisualElement class="chip-muted event-card__kind-chip" picking-mode="Ignore">
+                        <ui:Label name="event-card__kind-label" text="NEW COMMENT" class="chip-muted__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="event-card__body" text="" class="event-card__body" picking-mode="Ignore" />
+            <ui:VisualElement name="event-card__choices" class="event-card__choices" />
+            <ui:VisualElement name="event-card__result" class="event-card__result" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

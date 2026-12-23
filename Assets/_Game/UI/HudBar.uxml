@@ -1,0 +1,42 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="HudBar.uss" />
+    <ui:VisualElement name="hud-root" class="hud-layer" picking-mode="Ignore">
+        <ui:VisualElement name="top-banner" class="top-bar" picking-mode="Ignore">
+            <ui:VisualElement name="hud-content-row" class="top-bar__content-row" picking-mode="Ignore">
+                <ui:VisualElement name="avatar-icon" class="top-bar__avatar" picking-mode="Ignore">
+                    <ui:VisualElement class="top-bar__avatar-glyph hud-bar__avatar-glyph-icon" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="identity-stack" class="hud-bar__identity-stack" picking-mode="Ignore">
+                    <ui:Label name="handle-label" text="@creator" class="top-bar__handle" picking-mode="Ignore" />
+                    <ui:Label name="title-label" text="" class="hud-bar__title" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="clock-chip" class="hud-bar__clock-chip" picking-mode="Ignore">
+                    <ui:VisualElement name="clock-chip-icon" class="hud-bar__clock-chip-icon" picking-mode="Ignore" />
+                    <ui:Label name="clock-chip-label" text="D0 06:00" class="hud-bar__clock-chip-label" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="follower-stat" class="top-bar__chip" picking-mode="Ignore">
+                    <ui:VisualElement class="top-bar__chip-icon hud-bar__chip-icon--followers" picking-mode="Ignore" />
+                    <ui:Label name="follower-count" text="0" class="top-bar__stat-count" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="cash-stat" class="top-bar__chip hud-bar__cash-stat" picking-mode="Ignore">
+                    <ui:VisualElement class="top-bar__chip-icon hud-bar__chip-icon--coin" picking-mode="Ignore" />
+                    <ui:Label name="cash-count" text="$0" class="top-bar__stat-count" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="wallet-dock" class="hud-bar__wallet-dock" picking-mode="Ignore">
+            <ui:VisualElement name="wallet-dock-icon" class="hud-bar__wallet-dock-icon hud-bar__chip-icon--coin" picking-mode="Ignore" />
+            <ui:VisualElement name="wallet-dock-stack" class="hud-bar__wallet-dock-stack" picking-mode="Ignore">
+                <ui:Label name="wallet-dock-label" text="+$0" class="hud-bar__wallet-dock-label" picking-mode="Ignore" />
+                <ui:Label text="TODAY" class="hud-bar__wallet-dock-caption" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="hustle-entry-button" class="btn-hit hud-bar__hustle-entry-button">
+            <ui:VisualElement class="hud-bar__hustle-entry-capsule" picking-mode="Ignore">
+                <ui:VisualElement class="hud-bar__hustle-entry-icon" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:Button>
+
+    </ui:VisualElement>
+</ui:UXML>

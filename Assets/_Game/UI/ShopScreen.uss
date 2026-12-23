@@ -1,0 +1,198 @@
+/* Gear shop — scrim + bottom sheet overlay, the exact TopicSelect pattern
+   (SPEC-shop-room.md §5). No background-color on the root: the shared
+   RoomDioramaView paints below every screen and must show through the scrim. */
+
+/* SPEC-ui-layout-v2.md §11 step 7: full-height at every aspect now (Shop is a
+   persistent tab, not a transient modal) — matches Feed/Profile's sheet geometry. */
+/* FIX (PLAN-room-hud-v2 Phase 4 item 3, the Profile-fix pattern): bottom 0 -> 380.
+   The old content padding-bottom 340 was DEAD anyway (its `>` selector chain never
+   matched Unity 6000.5's ScrollView hierarchy — verified live, resolved padding 0),
+   so at max scroll the last row's bottom 42px sat under the nav band and rows in the
+   band were unpickable at intermediate offsets (nav paints last and wins panel.Pick).
+   Per the plan's formula, the viewport itself now ends above nav height + the center
+   [+] button's overhang: 78 (button bottom offset) + 180 (button) = 258 above the
+   safe edge, + worst-case safe-bottom 102 + 20 margin = 380. The scroll indicator
+   lives inside the sheet, so it respects the same bound by construction. */
+.shop-screen__sheet {
+    top: 84px; /* PLAN-room-hud-v2 Phase 3: slimmed banner band (HudDockMetrics.BannerBandPx) */
+    bottom: 380px;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.shop-screen__scroll {
+    flex-grow: 1;
+}
+
+/* Descendant selector (PLAN-room-hud-v2 Phase 4): the old `>` chain never matched
+   Unity 6000.5's ScrollView hierarchy — see ConceptScreen.uss for the full note. */
+.shop-screen__scroll .unity-scroll-view__content-container {
+    padding-bottom: var(--space-20); /* breathing room only — the sheet inset owns the nav clearance */
+}
+
+.shop-screen__footer {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+    white-space: normal;
+}
+
+.shop-line {
+    flex-direction: column;
+    margin-bottom: var(--space-8);
+}
+
+.shop-line__header {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-4);
+}
+
+.shop-row {
+    flex-direction: row;
+    align-items: center;
+    height: 260px;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.shop-row__icon {
+    margin-right: var(--space-12);
+}
+
+.shop-row__body {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.shop-row__name {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.shop-row__effect {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    margin-top: var(--space-4);
+    /* PLAN-room-hud-v2 Phase 4 item 4: the plan-path effect copy (EffortModifiers)
+       can run two lines (e.g. pc_t2); the 260px row seats them comfortably. */
+    white-space: normal;
+}
+
+.shop-row__state {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-left: var(--space-12);
+}
+
+.shop-row--owned .shop-row__name,
+.shop-row--owned .shop-row__state {
+    color: var(--color-text-secondary);
+}
+
+.shop-row--insufficient .shop-row__state {
+    color: var(--color-text-disabled);
+}
+
+.shop-row--locked .shop-row__name,
+.shop-row--locked .shop-row__effect,
+.shop-row--locked .shop-row__state {
+    color: var(--color-text-disabled);
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 6: the Bills view -- next due, arrears + PAY
+   button, short (session-local) history. Sits above the gear ScrollView, not inside
+   it, so it never fights the ScrollView's own nested-viewport content-container
+   quirk (Unity 6000.5 -- see the plan's binding constraints). */
+.bills-section {
+    flex-direction: column;
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-12);
+    margin-bottom: var(--space-8);
+    border-bottom-width: 5px;
+    border-bottom-color: var(--color-hairline);
+}
+
+.bills-row {
+    flex-direction: row;
+    align-items: center;
+    padding-top: var(--space-4);
+    padding-bottom: var(--space-4);
+}
+
+.bills-row__icon {
+    margin-right: var(--space-8);
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_bill.png");
+}
+
+.bills-row__label {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    white-space: normal;
+    flex-shrink: 1;
+}
+
+/* SPEC-economy-income.md §8 revision 1: "the Bills chip renders amber" when
+   DaysUntilDue &lt;= WarningDays and cash is short -- reuses --color-accent (the
+   palette's only warm red/amber-adjacent hue; no separate amber token exists and
+   adding a second new color beyond Phase 4 item 1's --color-positive was judged
+   one deviation too many for one dispatch). */
+.bills-row--warning .bills-row__label {
+    color: var(--color-accent);
+}
+
+.bills-row--arrears {
+    display: none;
+    justify-content: space-between;
+}
+
+.bills-row--arrears.bills-row--visible {
+    display: flex;
+}
+
+.bills-row__label--arrears {
+    color: var(--color-accent);
+    flex-grow: 1;
+}
+
+.bills-pay-button {
+    flex-shrink: 0;
+}
+
+.bills-pay-button__inner {
+    padding-left: var(--space-16);
+    padding-right: var(--space-16);
+    height: 90px;
+}
+
+/* Surgical fix pass, defect 2: the history block previously had no header and no
+   day stamp, so its top entry rendered directly beneath "IN ARREARS: $X" / PAY as
+   if it were the current status rather than a past event -- with no bill boundary
+   crossed since load, the very first entry could contradict the live arrears line
+   three rows above it. Reuses .section-label (the same BILLS/GEAR SHOP treatment)
+   so it reads as its own labeled section, not a continuation. Hidden by default and
+   shown only when there is at least one entry (BillsSectionView.SetHistory) -- no
+   orphan "HISTORY" label on a fresh session with an empty session-local log. */
+.bills-history-header {
+    display: none;
+}
+
+.bills-history-header--visible {
+    display: flex;
+}
+
+.bills-history {
+    margin-top: var(--space-8);
+}
+
+.bills-history__row {
+    font-size: 32px;
+    color: var(--color-text-secondary);
+    white-space: normal;
+    margin-top: var(--space-4);
+}

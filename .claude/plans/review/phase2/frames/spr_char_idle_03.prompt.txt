@@ -1,0 +1,13 @@
+Use the image generation tool to EDIT the provided images. The FIRST attached image is the approved pixel-art character master (identity authority). The SECOND attached image is frame 2 of an idle breathing animation loop (pose/motion authority — the pose to start from). Produce frame 3: the blink frame.
+
+CHANGE ONLY THIS (blink): both eyes fully CLOSED. The dark irises, pupils, eye whites and eye highlights are COMPLETELY REPLACED by skin-toned eyelids, with one single thin dark lash line per eye curving gently downward, visible behind her glasses. No dark eye mass may remain. Eyebrows stay as they are. Shoulders and chest stay exactly at the raised inhale height of the second image. Same soft smile.
+
+CRITICAL PROCESS CONSTRAINT: the image generation tool's own output must already show both eyes fully closed. Do NOT paint, draw, stroke, or composite anything onto the image yourself afterwards — no ImageMagick -draw, no MVG paths, no manual pixel edits. Your ONLY allowed post-processing is: converting the background to true transparency and resizing to 1024x1024. If the generated image does not show closed eyes, generate again instead of drawing on it.
+
+KEEP EVERYTHING ELSE UNCHANGED: same East Asian woman, same copper-auburn high messy bun with wispy bangs, same round gold-frame glasses, same oversized cream cable-knit sweater half-tucked, same cuffed light-blue mom jeans, same mustard low-top sneakers, same canvas tote bag with mustard stripe hanging on her arm, same warm-taupe elliptical contact shadow under her feet, same palette, same pixel density, same pixel-art style, same proportions.
+
+REGISTRATION IS CRITICAL: keep the character at the exact same position and scale on the 1024x1024 canvas as the SECOND image — feet stay on the exact same baseline, horizontal position unchanged. Do not move, crop, zoom, or rescale the character.
+
+Transparent background. Character and her contact shadow ONLY — no furniture, no props other than her tote, no effects, no text, no background of any kind.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/idle_03b.png

@@ -1,0 +1,20 @@
+Use the image generation tool to create a NEW POSE of the provided character sprite. Two reference images are attached: the front-facing pixel-art character master (identity, palette and style authority) and an idle frame from the shipped animation set (rendering-family authority — match its pixel density, palette and rendering style exactly).
+
+TASK: A single static "sitting at a desk" frame. The SAME character is seated on a chair, facing the viewer straight-on (front view, same camera as the standing master). Her upper body is upright and relaxed. Both arms reach forward and DOWN toward the viewer, hands low in front of her lap/waist level as if resting on a keyboard just in front of her (the hands may be simple and low — they will be hidden behind a desk sprite in the game). Pleasant, focused expression: gentle soft smile, eyes OPEN with highlights, gaze aimed slightly DOWNWARD toward a screen in front of her. She IS wearing her gold round glasses. Seated proportions: she sits with her thighs horizontal, knees toward the viewer, lower legs going down — the legs are foreshortened from the front and only need to be plausible, not detailed, because everything below mid-thigh will be occluded by the desk sprite. Her head is EXACTLY the same size as in the reference masters — same proportions, just seated, so the overall seated figure is noticeably SHORTER than the standing master (roughly three-quarters of the standing height).
+
+She does NOT have the tote bag (no bag anywhere in the image). She still wears her mustard sneakers (visible or partly visible at the bottom is fine).
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun WITH gold scrunchie (same bun shape as the masters), wispy bangs, freckles and soft blush, gold earring, gold round glasses at the same thin frame weight as the masters, oversized cream cable-knit sweater, cuffed light-blue mom jeans, mustard low-top sneakers. Same palette, same pixel density, same proportions as the masters.
+
+GROUND CONTACT: a soft warm-taupe elliptical contact shadow directly beneath her (low contrast, never pure black). NO chair, NO desk, NO keyboard, NO monitor, NO furniture of any kind in the image — the chair and desk are separate sprites. She floats seated on a fully transparent background with only the contact shadow.
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No furniture, no effects, no sparkles — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show the complete seated pose with open eyes, glasses on, and no tote bag — do NOT draw, paint, patch, or composite anything over the generated image afterward. The character is centered in the frame, facing the viewer.
+
+Save the result to sit_01_raw.png in the working directory.
+
+--- PROVENANCE NOTE (sprite-artist) ---
+Keeper render: originals/char_sitting_raw.png (codex session id exec-ee3e6eac; alt render exec-ef11110e kept as char_sitting_raw_alt.png, rejected: glasses nearly invisible).
+Post: key2 exact-modal keying -> pre-scale 45/48 (Lanczos at 1254, nearest-opaque RGB fill to prevent dark fringe) to land head height at exactly 45px matching idle F1 -> standard cut (Lanczos 1024 -> center-crop 1020 -> 1/5 NN -> 204x204, 50% alpha threshold) -> register feet bottom y=196 -> deep despeckle (51 boundary + 31 interior px).
+Final: content 67x158, cx=101, feet y=196, head 45px (bun y39 -> chin y83).

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21bc8885f3de8465cb0aab73a58d60aa, type: 3}
+  m_Name: Hustle_Cafe
+  m_EditorClassIdentifier: Game.Data::Game.Data.HustleSO
+  _id: hustle_cafe
+  _displayName: "Caf\xE9 Shift"
+  _description: 
+  _ticks: 3
+  _pay: 24
+  _maxUses: 0
+  _payLadder: 
+  _minFollowers: 0
+  _maxFollowers: 0
+  _flavorLineCount: 10
+  _flavorLines:
+  - Nine hours of oat milk and small talk. Your manager thinks "influencer" is a
+    phase.
+  - You made 140 flat whites and thought about content during 139 of them.
+  - A regular asked what you do for fun. You said "editing." They looked concerned.
+  - Someone left two dollars and a napkin that said "you seem tired." Both accepted,
+    gratefully.
+  - You wiped the same table four times, composing a caption in your head.
+  - The espresso machine screamed. You screamed internally. Excellent teamwork.
+  - A co-worker asked if you're "still doing the video thing." Still doing the video
+    thing.
+  - Nine hours. Your feet hurt in a way that feels like character development.
+  - You filmed nothing today. The rent, however, is closer.
+  - "A customer recognized you \u2014 from the caf\xE9, not the internet. Baby steps."
+  _icon: {fileID: 0}

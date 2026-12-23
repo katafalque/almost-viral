@@ -1,0 +1,15 @@
+Use the image generation tool to create a NEW POSE of the provided character sprite. Two reference images are attached: the front-facing pixel-art character master and the side-view pixel-art character master (identity, palette and style authority — match their pixel density, palette and rendering style exactly).
+
+TASK: Frame 1 of a short "sleeping" loop (base exhale frame). The SAME character is lying down asleep on her side, drawn from a straight-on side view (camera at her level — NOT a top-down bird's-eye view). Her body lies HORIZONTALLY across the frame: her head is at the LEFT side of the image, her feet toward the RIGHT. She lies on her side, body gently curled, knees slightly bent, both hands tucked up near her face and chest. Her eyes are fully CLOSED with soft relaxed lash lines, peaceful serene sleeping expression, calm soft mouth. This is the exhale moment: her chest and shoulder are settled/fallen. Her lying body (head to feet along the horizontal) spans about three-quarters of the image width, and her head is EXACTLY the same size as in the reference masters — same proportions, just lying down.
+
+She is NOT wearing her glasses (they are off for sleep — no glasses anywhere in the image). She does NOT have the tote bag. She still wears her mustard sneakers (cozy cartoon convention).
+
+IDENTITY LOCK — keep UNCHANGED: East Asian woman, copper-auburn high messy bun WITH gold scrunchie (same bun shape as the masters), wispy bangs, freckles and soft blush, gold earring, oversized cream cable-knit sweater, cuffed light-blue mom jeans, mustard low-top sneakers. Same palette, same pixel density, same proportions as the masters.
+
+GROUND CONTACT: a soft warm-taupe elliptical contact shadow lies directly under the length of her body (a wide, low, soft ellipse — low contrast, never pure black). NO bed, NO blanket, NO pillow, NO furniture of any kind — she floats on a fully transparent background with only the contact shadow, because the bed is a separate sprite.
+
+STYLE: clean modern stylized pixel art, deliberate pixel clusters, hard edges, hue-shifted 2-3 tone shading ramps. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi. No furniture, no effects, no "zzz" letters, no sparkles, no moon, no stars — character plus contact shadow ONLY, isolated on a fully transparent background.
+
+CONSTRAINTS: The image_gen output must itself already show the complete lying pose with closed eyes and no glasses — do NOT draw, paint, patch, or composite anything over the generated image afterward. Head on the LEFT, feet to the RIGHT — never mirrored. The character is centered in the frame.
+
+Save the result to sleep_01_raw.png in the working directory.

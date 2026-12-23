@@ -1,0 +1,19 @@
+Use the image generation tool. The attached image is our game's pixel-art style master — match its rendering style EXACTLY (high-detail modern pixel art, clean deliberate pixel clusters, anti-aliasing only inside the sprite, hue-shifted 2-3 tone shading ramps, expressive faces), but create a COMPLETELY DIFFERENT character, not the brunette woman in the reference.
+
+Subject: ONE single full-body character, front-facing confident idle stance, one hand on hip, chin slightly up, self-assured smile. She is a glam influencer and tycoon-game protagonist:
+- Fair skin, platinum blonde sleek blunt bob with straight bangs (sharp geometric hair silhouette — totally different hair shape and color from the reference's long wavy brown hair)
+- Outfit: emerald green satin blazer-and-skirt co-ord over a black top, sheer black tights, glossy black heeled ankle boots
+- Signature accessories: white cat-eye sunglasses pushed up on her head, tiny quilted crossbody handbag, statement gold earrings
+- Vibe: polished, glamorous, boss-energy
+
+Style requirements: high-detail modern pixel art exactly like the reference sheet, approximately 4.5 heads tall (stylized but with real fashion presence, NOT tiny chibi, NOT realistic), expressive face with visible eyes with bright highlights, eyebrows and lips (bold red lip), strong readable silhouette, clean pixel clusters with no stray single-pixel noise, soft low-contrast elliptical contact shadow under her feet (never pure black), character owns saturated colors.
+
+Background: FULLY TRANSPARENT alpha background. Do NOT reproduce the reference's dark background. Do NOT bake in any checkerboard pattern. The PNG must contain only the character and her soft contact shadow, nothing else — no props, no furniture, no UI icons, no text.
+
+Negatives: not anime, not flat vector, not photorealistic, not smooth painterly rendering pretending to be pixel art, no blurry semi-transparent halo at the sprite edges, no dark background.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/candidate_B.png
+
+REVISION 2 (fixes for previous attempt):
+- PROPORTIONS: match the reference sheet's proportions exactly — about 4.5 heads tall with a LARGE head, compact stylized body like the woman in the reference. Do NOT draw elongated 6-head fashion-illustration proportions.
+- TRANSPARENCY POST-PROCESSING: request true transparency from the image tool. If you must remove a background yourself, remove ONLY the contiguous background region connected to the image border (border floodfill). NEVER apply a global "transparent white" or fuzz-key across the whole image — the character has platinum-white hair, white sunglasses and pale skin highlights that MUST remain fully opaque. After saving, verify there are ZERO transparent holes inside the character silhouette (check pixels inside the hair, face and eyes are opaque).

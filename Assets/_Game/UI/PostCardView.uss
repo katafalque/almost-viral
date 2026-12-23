@@ -1,0 +1,172 @@
+/* Feed row — Phase 1 §7 "Post row". 80pt tap target (>=44 ✓), side
+   padding 20, thumb 56x56 r12 + 24 topic icon, 12 gap, title+caption
+   column, right-aligned stat block. Also reused as the topic-picker
+   row skeleton (TopicSelectScreen adds its own chevron variant). */
+
+.post-row {
+    flex-direction: row;
+    align-items: center;
+    height: 400px; /* x5 (defect 1) — must contain the 280px thumb, ratio preserved */
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.post-row__thumb {
+    margin-right: var(--space-12);
+}
+
+.post-row__body {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.post-row__title {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.post-row__caption {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    margin-top: var(--space-4);
+}
+
+/* SPEC-ui-layout-v2.md §11 step 11: the LIVE badge now sits next to the title
+   (not its own row with a progress bar) — the day counter is text now
+   (post-row__caption, via ShellChipText.DayLabel), not a tiled pip bar. */
+.post-row__title-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.post-row__badge-live {
+    display: none;
+    margin-left: var(--space-8);
+}
+
+.post-row__stat {
+    align-items: flex-end;
+    margin-left: var(--space-12);
+}
+
+.post-row__heart-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.post-row__heart-icon {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_heart_outline.png");
+    -unity-background-image-tint-color: var(--color-text-secondary);
+    margin-right: var(--space-4);
+}
+
+.post-row__likes {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+/* Live state: LIVE badge shown next to the title; caption text swaps between
+   "DAY n/14" (live) and "Published" (complete) in PostCardView.cs — no more
+   display:none toggle needed on the caption itself. Heart filled accent, count
+   in accent. */
+.post-row--live .post-row__badge-live {
+    display: flex;
+}
+
+.post-row--live .post-row__heart-icon {
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_heart_filled.png");
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+.post-row--live .post-row__likes {
+    color: var(--color-accent);
+}
+
+/* Trend-bonus line — SPEC-trends.md §5.3. Persists after completion (a
+   permanent property of the post, not a live status); set once in
+   PostCardView.Bind, toggled per-vm since the row is pooled. */
+.post-row__trend {
+    display: none;
+    flex-direction: row;
+    align-items: center;
+    margin-top: var(--space-4);
+}
+
+.post-row__trend-flame {
+    /* icon_flame.png is deliberately un-tinted (SPEC §7) — no tint override. */
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_flame.png");
+    margin-right: var(--space-4);
+}
+
+.post-row__trend-label {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-accent);
+}
+
+/* ============================================================
+   HYPED presentation — SPEC-content-mastery.md §4.3. Locked at
+   publish (ContentPiece.WasHyped), set once in PostCardView.Bind,
+   toggled both ways per-vm since the row is pooled (post-row--live
+   precedent). frame_hyped_burst.png (48x48 native, 9-slice margins
+   16/16/16/16) lives in Art/UIPixelFrames as a plain Texture2D
+   (not Sprite) specifically so -unity-slice-* is respected — see
+   Theme.uss's ui_chip_info.png/ui_badge_live.png header notes on
+   why a zero-spriteBorder Sprite import silently breaks slicing.
+   ============================================================ */
+
+.post-row__hyped-burst {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixelFrames/frame_hyped_burst.png");
+    background-size: auto;
+    -unity-slice-left: 16;
+    -unity-slice-top: 16;
+    -unity-slice-right: 16;
+    -unity-slice-bottom: 16;
+    -unity-slice-scale: 5px;
+}
+
+.post-row--hyped .post-row__hyped-burst {
+    display: flex;
+}
+
+/* badge_hyped.png (28x12 native) is the SAME Sprite/zero-border profile as
+   ui_badge_live.png (Theme.uss .badge-live) — stretch-to-fill, not sliced. */
+.post-row__hyped-badge {
+    display: none;
+    height: 60px;
+    border-radius: 0;
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/Pixel/UI/badge_hyped.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    padding-left: 55px;
+    padding-right: 20px;
+    margin-left: var(--space-8);
+    align-items: center;
+    justify-content: center;
+}
+
+.post-row--hyped .post-row__hyped-badge {
+    display: flex;
+}
+
+.post-row__hyped-badge-label {
+    font-size: var(--font-badge);
+    -unity-font-style: bold;
+    letter-spacing: 2px;
+    color: var(--color-text-on-gold);
+}
+
+.post-row__hype-label {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-on-gold);
+}

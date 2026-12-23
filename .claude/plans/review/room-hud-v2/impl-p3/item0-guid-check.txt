@@ -1,0 +1,48 @@
+== GUIDs BEFORE copy ==
+spr_prop_desk: guid: 43da56c5e5ae3416180d80358f614b0e
+spr_prop_plant: guid: a95667377c53a4209b747cb519978c2c
+spr_decor_plaque_1m: guid: 5e035591321da42ddad9c08167023e78
+spr_prop_bed_front: guid: 47498c76cc18d457fb3f0df5ececc0ea
+== meta sha BEFORE ==
+e2bc20a28f802e2f4a7e4055bea79cedae3b026fbcb80301cf03e27cfb22adcb  -
+== GUIDs AFTER copy ==
+spr_prop_desk: guid: 43da56c5e5ae3416180d80358f614b0e
+spr_prop_plant: guid: a95667377c53a4209b747cb519978c2c
+spr_decor_plaque_1m: guid: 5e035591321da42ddad9c08167023e78
+spr_prop_bed_front: guid: 47498c76cc18d457fb3f0df5ececc0ea
+== meta sha AFTER (must match) ==
+e2bc20a28f802e2f4a7e4055bea79cedae3b026fbcb80301cf03e27cfb22adcb  -
+== md5 verify: all sources now == assets ==
+OK spr_decor_books.png
+OK spr_decor_frame_1.png
+OK spr_decor_frame_2.png
+OK spr_decor_frame_3.png
+OK spr_decor_frame_4.png
+OK spr_decor_garland.png
+OK spr_decor_mug.png
+OK spr_decor_plaque_100k.png
+OK spr_decor_plaque_10k.png
+OK spr_decor_plaque_1k.png
+OK spr_decor_plaque_1m.png
+OK spr_decor_succulent.png
+OK spr_prop_bed.png
+OK spr_prop_chair.png
+OK spr_prop_desk.png
+OK spr_prop_mic_t1.png
+OK spr_prop_mic_t2.png
+OK spr_prop_pc_t0.png
+OK spr_prop_pc_t1.png
+OK spr_prop_pc_t2.png
+OK spr_prop_phone_t1.png
+OK spr_prop_phone_t2.png
+OK spr_prop_plant.png
+OK spr_prop_ringlight_t1.png
+OK spr_prop_ringlight_t2.png
+OK spr_prop_rug.png
+OK spr_prop_shelf.png
+OK spr_prop_bed_front.png
+== GUIDs AFTER AssetDatabase.Refresh ==
+spr_prop_desk: guid: 43da56c5e5ae3416180d80358f614b0e
+spr_prop_plant: guid: a95667377c53a4209b747cb519978c2c
+spr_decor_plaque_1m: guid: 5e035591321da42ddad9c08167023e78
+spr_prop_bed_front: guid: 47498c76cc18d457fb3f0df5ececc0ea

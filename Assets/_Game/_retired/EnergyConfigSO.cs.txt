@@ -1,0 +1,43 @@
+using Game.Core;
+using UnityEngine;
+
+namespace Game.Data
+{
+    /// <summary>
+    /// Mirrors EnergyConfig. See SPEC-energy.md §2.1/§8.
+    /// SleepClockSpeed is the single safety number (Invariant E1, §4.4) — the maximum
+    /// income multiplier a player can extract from the bed is exactly this value.
+    /// Never raise above 4; never add a sleep energy bonus instead.
+    /// </summary>
+    [CreateAssetMenu(menuName = "Influence/Energy Config", fileName = "EnergyConfig")]
+    public sealed class EnergyConfigSO : ScriptableObject
+    {
+        [SerializeField] private int _maxEnergy = 100;
+        [SerializeField] private int _costPerPost = 25;
+        [SerializeField] private int _regenPerTick = 1;
+        [SerializeField] private int _sleepMaxTicks = 64;
+
+        [Tooltip("SPEC-energy.md §4.4 Invariant E1: the ONLY safety number. Sleep grants " +
+                 "no bonus energy — this multiplier is the maximum extra income a player " +
+                 "can ever get from the bed. Never raise above 4; never add a per-night bonus.")]
+        [SerializeField] private double _sleepClockSpeed = 2.0;
+
+        public int MaxEnergy => _maxEnergy;
+        public int CostPerPost => _costPerPost;
+        public int RegenPerTick => _regenPerTick;
+        public int SleepMaxTicks => _sleepMaxTicks;
+        public double SleepClockSpeed => _sleepClockSpeed;
+
+        public EnergyConfig ToCore()
+        {
+            return new EnergyConfig
+            {
+                MaxEnergy = _maxEnergy,
+                CostPerPost = _costPerPost,
+                RegenPerTick = _regenPerTick,
+                SleepMaxTicks = _sleepMaxTicks,
+                SleepClockSpeed = _sleepClockSpeed,
+            };
+        }
+    }
+}

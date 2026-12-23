@@ -1,0 +1,13 @@
+4c6b1b7e5b3bbcc28b4d2fffa17ff4cb6f4dba21a8d61bb3b0edfb3ddc2f97eb  savegame.pre-acceptance.json.bak
+
+Session log (Phase 5 acceptance):
+1. pre-acceptance backup taken: 4c6b1b7e5b3bbcc28b4d2fffa17ff4cb6f4dba21a8d61bb3b0edfb3ddc2f97eb
+2. Play session A (fresh v6 save check via New Game) -> restored N/A (proceeded directly to session B)
+3. Play session B (7-day narrative + softlock test, fresh New Game) -> save left in narrative state on disk temporarily
+4. Restored v5 backup before migration test
+5. Play session C (live v5->v6 migration via Continue, gift toast confirmed, forced save to disk, verified schemaVersion=6/no energy key)
+6. Post-session restore: 4c6b1b7e5b3bbcc28b4d2fffa17ff4cb6f4dba21a8d61bb3b0edfb3ddc2f97eb (must match line 1)
+
+7. Final restore after economy-remeasure session: 4c6b1b7e5b3bbcc28b4d2fffa17ff4cb6f4dba21a8d61bb3b0edfb3ddc2f97eb (must match line 1)
+
+8. Final restore after flow-state diagnostic session: 4c6b1b7e5b3bbcc28b4d2fffa17ff4cb6f4dba21a8d61bb3b0edfb3ddc2f97eb (must match line 1)

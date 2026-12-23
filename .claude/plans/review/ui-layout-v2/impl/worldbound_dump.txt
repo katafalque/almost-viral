@@ -1,0 +1,12 @@
+Runtime worldBound dump (SPEC section 12 evidence item 11), PLAN-ui-layout-v2 Phase 2 FINAL revision round.
+Screen=1290x2796, Home tab, reach chip forced (SetNextPostReachBonusPercent(30)).
+
+nav-tab-Home     h=200.0015   w=256.0017
+nav-tab-Feed     h=200.0000   w=257.0002
+nav-tab-Shop     h=200.0000   w=257
+nav-tab-Profile  h=200.0000   w=256
+create-button   h=190.2251   w=190.2251
+chip-left-hit   h=132.0000   w=328
+chip-right-hit  h=0.0000     w=0
+
+Every required tap target (4 nav tabs, create-button, reach chip-left-hit) clears 132px (44pt @3x): True

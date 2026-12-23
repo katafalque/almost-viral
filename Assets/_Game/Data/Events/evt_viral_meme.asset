@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c91e09d797b244210b4901d899c64d69, type: 3}
+  m_Name: evt_viral_meme
+  m_EditorClassIdentifier: Game.Data::Game.Data.EventSO
+  _id: evt_viral_meme
+  _kind: 2
+  _weight: 0.7
+  _triggers: 3
+  _minFollowers: 500
+  _maxFollowers: 0
+  _fromName: unknown_number
+  _bodyText: you're a meme now. a WHOLESOME one. people are captioning your face
+    with 'me, thriving'. it's everywhere
+  _avatarTint: {r: 0.639, g: 0.447, b: 0.302, a: 1}
+  _avatarIcon: {fileID: 0}
+  _choices:
+  - _label: I have peaked
+    _resultText: Your face = thriving. Forever. Congratulations.
+    _followersDelta: 150
+    _energyDelta: 0
+    _nextPostReachBonusPercent: 20
+  _skipChoiceIndex: -1

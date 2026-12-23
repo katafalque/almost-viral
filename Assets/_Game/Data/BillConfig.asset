@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f1b9e953b4674fe39b6459d4420a72f, type: 3}
+  m_Name: BillConfig
+  m_EditorClassIdentifier: Game.Data::Game.Data.BillConfigSO
+  _daysPerBillCycle: 7
+  _firstBillDay: 7
+  _consequenceDays: 7
+  _consequencePermille: 900
+  _coverageMarginPermille: 1250
+  _warningDays: 2
+  _tiers:
+  - _minFollowers: 0
+    _amount: 40
+    _id: bill_room_and_wifi
+  - _minFollowers: 2000
+    _amount: 80
+    _id: bill_better_internet
+  - _minFollowers: 10000
+    _amount: 130
+    _id: bill_actual_studio
+  _hustleCatalogForCoverageCheck: {fileID: 11400000, guid: 0f5a3774fb99e4afd898ef7e05d72be4, type: 2}
+  _dayCycleForCoverageCheck: {fileID: 11400000, guid: 2ee3118dbb6ab444685aa04b4ce02193, type: 2}

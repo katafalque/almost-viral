@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30d7de00eca0c4eddb1b6fa2ce8a57a7, type: 3}
+  m_Name: OpportunityCard_TotalRewrite
+  m_EditorClassIdentifier: Game.Data::Game.Data.OpportunityCardSO
+  _id: card_total_rewrite
+  _title: Scrap the script
+  _bodyText: "It's not good enough. Start the writing over from zero. +2 Creativity,
+    \u22121 Visuals, \u22121 Production."
+  _weight: 0.8
+  _triggers: 4
+  _requiredFormatId: 
+  _minFollowers: 0
+  _maxFollowers: 0
+  _deltaCreativity: 2
+  _deltaVisuals: -1
+  _deltaProduction: -1
+  _deltaEngagement: 0
+  _reachPercent: 0
+  _isSkip: 0

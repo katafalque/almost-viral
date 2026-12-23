@@ -1,0 +1,17 @@
+PLAN-room-hud-v2 Phase 5.2 — AFTER timeline (post-change code, 2026-08-25, Unity Pipeline eval_file, warm 6000.5.5f1 Editor, real shipped classes incl. the new SleepFlowState.ShouldWake, no Play mode).
+
+=== AFTER (5.2 code): TIMELINE C — ambient pose authority = GAME clock (EnterGameplay swaps _nightWindow to GameClockNightWindow) ===
+  Device 23:30 / game 09:00(tick 3, tod 3, gameNight=False) -> ambient = Idle   <-- AWAKE under the SUN chip: playing at real-world midnight no longer sleeps her
+  Device 14:00 / game 21:00(tick 15, tod 7, gameNight=True) -> ambient = Sleeping   <-- SLEEPING under the MOON chip: pose and chip now agree, both directions
+  ...game reaches 06:00(tick 18, tod 2, gameNight=False) -> ambient = Idle   <-- wakes at game 06:00 regardless of wall clock
+
+=== AFTER: game-night nudge timeline (Home, full energy 100, game clock crossing into night) ===
+  18:00(tick 14, tod 6, gameNight=False)  ambient=Idle  bedAvailable=False  bedSparkle(3s cadence)=off  zzzFx=off  chip=sun   <-- ordinary evening: no nudge
+  21:00(tick 15, tod 7, gameNight=True)  ambient=Sleeping  bedAvailable=True  bedSparkle(3s cadence)=ON  zzzFx=ON (Sleeping flipbook)  chip=MOON   <-- NIGHT FALLS: sleep-pose + zzz + recurring bed sparkle, energy FULL (nudge, not forced sleep — creation still allowed)
+  00:00(tick 16, tod 0, gameNight=True)  ambient=Sleeping  bedAvailable=True  bedSparkle(3s cadence)=ON  zzzFx=ON (Sleeping flipbook)  chip=MOON
+  06:00(tick 18, tod 2, gameNight=False)  ambient=Idle  bedAvailable=False  bedSparkle(3s cadence)=off  zzzFx=off  chip=sun   <-- morning: everything back off
+
+=== AFTER: TIMELINE B-EDGE — REST at exactly the 06:00 wake tick (SleepFlowState.ShouldWake, real shipped rule) ===
+  Enter Asleep at 06:00(tick 10, tod 2, gameNight=False) energy=20 (low, bed available via low-energy arm):
+  WAKE at 06:00(tick 18, tod 2, gameNight=False) energy=76 after 8 ticks slept (energy restored: 56)
+  => no more instant 0-tick wake; the 06:00 entry sleeps away the day to the NEXT morning, same section-5 clause-2 shape as any other daytime entry.

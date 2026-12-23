@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f7ade4376fb54fcb8d6852a6148e4b9, type: 3}
+  m_Name: UsernameBlocklist
+  m_EditorClassIdentifier: Game.Data::Game.Data.UsernameBlocklistSO
+  _blocked:
+  - fuck
+  - shit
+  - bitch
+  - cunt
+  - whore
+  - slut
+  - dick
+  - pussy
+  - penis
+  - vagina
+  - porn
+  - rapist
+  - nigg
+  - fag
+  - chink
+  - kike
+  - tranny
+  - retard
+  - nazi
+  - hitler
+  - pedoph
+  - molest
+  - incest
+  - kkk
+  - twat
+  - wank
+  _reserved:
+  - admin
+  - moderator
+  - mod
+  - support
+  - staff
+  - official
+  - system
+  - 'null'
+  - undefined
+  - almostviral

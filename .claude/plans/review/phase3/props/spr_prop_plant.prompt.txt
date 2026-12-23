@@ -1,0 +1,14 @@
+Use the image generation tool to create a pixel-art game sprite sheet containing TWO SEPARATE cozy decor objects, clearly separated by empty transparent space, both at the SAME pixel density:
+
+OBJECT 1 (upper area) — WALL SHELF WITH DECOR, straight-on front view: a simple warm-wood floating shelf board (oak #875E40 to #92603E family) with two small rounded brackets under it. Sitting on the shelf: a small potted plant (muted sage-green leaves #7E8A6A family, small terracotta pot #B87253), a short row of three or four books with muted mustard / dusty-blue / terracotta spines, and one tiny trinket (a small round framed photo or a little candle). NO shadow under the shelf (it mounts on a wall).
+
+OBJECT 2 (lower area) — STANDALONE FLOOR PLANT, straight-on front view: a slightly larger cozy potted plant — rounded terracotta pot, a few broad muted sage-green leaves, clean readable silhouette. It DOES get a soft warm-taupe elliptical contact shadow under the pot, low contrast, never black.
+
+The two objects must not touch or overlap. The shelf is about twice as wide as the floor plant.
+STYLE (both attached reference images are law): the first attached image is the pixel-art style master — match its pixel density feel, deliberate pixel clusters, hard edges, and hue-shifted 2-3 tone shading ramps per material exactly. The second attached image is the game's room background — this prop must look NATIVE to that room: same muted cozy palette family (sage-green wall #959785, warm oak wood #875E40-#A2724D, dusty terracotta #B87253, muted cream, mustard accents), same flat even lighting, saturation one small step ABOVE the room but still muted (the player character owns the most saturated colors — this prop must not out-pop a character). Clean modern stylized pixel art. NOT anime, NOT flat vector, NOT painterly, NOT photorealistic, NOT 8-bit chibi, no dithering except deliberate texture. Never pure black or pure white fills. Straight-on diorama view exactly like the room background — camera at eye level, NO perspective, NO 3/4 top-down angle, NO vanishing lines.
+
+CONSTRAINTS: isolated subject on a fully TRANSPARENT background — no floor, no wall, no room, no characters, no people, no text. The image_gen output must itself be final — do NOT draw, paint, patch, or composite anything over the generated image afterward.
+
+Save the result to shelf_raw.png in the working directory.
+
+[PROVENANCE NOTE — spr_prop_plant] Free extra: OBJECT 2 (standalone floor plant) cut from the same generation sheet as spr_prop_shelf_decor (same pixel density, f=1/7.5).

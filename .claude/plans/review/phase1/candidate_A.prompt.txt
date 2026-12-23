@@ -1,0 +1,15 @@
+Use the image generation tool. The attached image is our game's pixel-art style master — match its rendering style EXACTLY (high-detail modern pixel art, clean deliberate pixel clusters, anti-aliasing only inside the sprite, hue-shifted 2-3 tone shading ramps, expressive faces), but create a COMPLETELY DIFFERENT character, not the brunette woman in the reference.
+
+Subject: ONE single full-body character, front-facing confident idle stance, arms relaxed, slight weight shift, friendly confident smile. She is a streetwear influencer and tycoon-game protagonist:
+- Deep brown skin, short coily hair dyed electric teal (compact rounded afro silhouette — totally different hair shape and color from the reference's long wavy brown hair)
+- Outfit: oversized purple-and-orange color-block bomber jacket open over a white cropped tee, black cargo pants, chunky orange-accent high-top sneakers
+- Signature accessories: gold chain necklace, wireless headphones worn around the neck
+- Vibe: bold, energetic streetwear queen
+
+Style requirements: high-detail modern pixel art exactly like the reference sheet, approximately 4.5 heads tall (stylized but with real fashion presence, NOT tiny chibi, NOT realistic), expressive face with visible eyes with bright highlights, eyebrows and lips, strong readable silhouette, clean pixel clusters with no stray single-pixel noise, soft low-contrast elliptical contact shadow under her feet (never pure black), character owns saturated colors.
+
+Background: FULLY TRANSPARENT alpha background. Do NOT reproduce the reference's dark background. Do NOT bake in any checkerboard pattern. The PNG must contain only the character and her soft contact shadow, nothing else — no props, no furniture, no UI icons, no text.
+
+Negatives: not anime, not flat vector, not photorealistic, not smooth painterly rendering pretending to be pixel art, no blurry semi-transparent halo at the sprite edges, no dark background.
+
+Generate at 1024x1024 with a transparent background. Save the result to /tmp/spritegen/candidate_A.png

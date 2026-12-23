@@ -1,0 +1,198 @@
+/* No background-color: the shared RoomDioramaView (SPEC-pixel-pivot-phase4 §2)
+   paints below every screen and must show through. */
+
+/* REVISION (defect 1 follow-on): top raised from the original 53.6% to 32%.
+   The x5 icon/font/spacing fix (Theme.uss file header) makes the header +
+   3 score rows taller than the old 46.4%-of-screen sheet could hold before
+   the floating Post button (pinned to screen bottom, independent of this
+   sheet) started visually covering the Freshness row. 32% gives the content
+   (~1549px estimated) room to clear the button's ~342px bottom exclusion
+   zone without relying on the ScrollView below to hide it behind a scroll.
+   This does shrink the visible character viewport versus the pre-reskin
+   clay layout — a real, flagged trade-off of shipping the required 5x
+   density fix, not a cosmetic choice. */
+/* REVISION (layout-only, Phase 4 dispatch 1 r1, defect C): padding-bottom dropped --
+   the Post button used to float (position:absolute) independently of this padding and
+   needed the sheet's own bottom padding plus a further 480px scroll-content pad to
+   avoid sitting under it. Post now lives in .footer-bar (Theme.uss) as this sheet's
+   last flex child, which supplies its own padding-bottom (--space-16) below the
+   button -- doubling both would just waste vertical room the 5-row layout needs. */
+/* REVISION (PLAN-room-hud-v2 Phase 4 fold-in c): 32% -> 29.5%. The bottom-left
+   wallet dock (HudDockMetrics: top 2491 at the reference panel) overlapped the last
+   ~30px of the Engagement row inside the rows ScrollView. The rows-scroll now ends
+   above the dock (margin-bottom below) and the sheet top rises 2.5% so all 5 rows
+   still fit the shorter viewport with zero scrolling (F-C11) even with the OVERDONE
+   chip visible. Same "sheet grows over the character viewport" trade-off precedent
+   as the original 53.6% -> 32% revision. */
+.score-preview-screen__sheet {
+    top: 29.5%;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.score-preview-screen__header {
+    flex-direction: row;
+    align-items: center;
+    margin-top: var(--space-4);
+    margin-bottom: var(--space-12); /* REVISION (defect C, F-C11): 16->12, reclaims room for the 5th row */
+}
+
+.score-preview-screen__header-body {
+    margin-left: var(--space-12);
+}
+
+/* SPEC-events.md §8.5: mirrors the trend chip's placement, below it. Hidden
+   by default; ScorePreviewScreenView.Bind toggles + tints (accent for a
+   positive bonus, --color-text-secondary for a penalty). */
+.score-preview-screen__boost-chip {
+    display: none;
+    margin-top: var(--space-4);
+}
+
+.score-preview-screen__boost-chip--positive {
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+.score-preview-screen__boost-chip--negative {
+    -unity-background-image-tint-color: var(--color-text-secondary);
+}
+
+/* SPEC-content-mastery.md §8: "HYPE CHANCE nn%" chip, same construction/placement
+   pattern as the boost chip directly above it. Hidden by default; ScorePreviewScreenView.
+   SetHypeChance toggles + fills the label. */
+.score-preview-screen__hype-chip {
+    display: none;
+    margin-top: var(--space-4);
+    -unity-background-image-tint-color: var(--color-accent);
+}
+
+/* SPEC-content-scores.md §7: the headline number is S (3-30, post-burnout), never the
+   raw pip total. When burnout tax was actually applied (ScorePreviewViewModel.
+   IsBurnoutApplied) the pre-burnout raw S renders struck-through beside it -- UI
+   Toolkit's Label has no native text-decoration, so the strike is a thin horizontal
+   VisualElement absolutely positioned over the raw label (score-row__track's flat
+   background-color reused verbatim, no new asset). */
+.score-preview-screen__headline-row {
+    flex-direction: row;
+    align-items: center;
+    margin-top: var(--space-4); /* REVISION (defect C, F-C11): 8->4, reclaims room for the 5th row */
+    margin-bottom: var(--space-4); /* REVISION (defect C, F-C11): 8->4, reclaims room for the 5th row */
+}
+
+.score-preview-screen__raw-headline {
+    display: none;
+    font-size: var(--font-title);
+    color: var(--color-text-secondary);
+    margin-right: var(--space-8);
+}
+
+.score-preview-screen__strike {
+    display: none;
+    position: absolute;
+    height: 6px;
+    background-color: var(--color-text-secondary);
+}
+
+.score-preview-screen__headline {
+    font-size: var(--font-stat-lg);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.score-preview-screen__divider {
+    margin-bottom: var(--space-8); /* REVISION (defect C, F-C11): 12->8, reclaims room for the 5th row */
+}
+
+/* REVISION (defect 1 follow-on): the x5 icon/font/spacing scale makes the 3
+   score rows taller than the sheet's fixed 46.4% (100%-53.6%) allocation can
+   hold without scrolling — unlike Home's feed (already a ScrollView), this
+   sheet had no overflow handling. Wrapped the rows in a ScrollView, same
+   pattern as HomeScreen.uss's .home-screen__feed, so content scrolls if it
+   ever needs to instead of clipping.
+
+   REVISION (layout-only, Phase 4 dispatch 1 r1, defect C): the Post button is
+   no longer a floating (position:absolute) overlay -- it lives in .footer-bar
+   (Theme.uss) as this sheet's LAST flex child, after this ScrollView. Because
+   the ScrollView carries flex-grow:1, it now fills exactly the room left over
+   above the footer; the button can no longer render on top of the Production
+   row the way the old fixed-position overlay did. */
+/* margin-bottom (PLAN-room-hud-v2 Phase 4 fold-in c): ends the viewport above the
+   wallet dock's rect (viewport bottom was 2535, dock top 2491 — 44px of the last
+   row's track sat under the dock). Paired with the sheet-top change above so the
+   5-row no-scroll invariant holds. */
+.score-preview-screen__rows-scroll {
+    flex-grow: 1;
+    margin-bottom: 48px;
+}
+
+/* Descendant selector (PLAN-room-hud-v2 Phase 4): the old `>` chain never matched
+   Unity 6000.5's ScrollView hierarchy — see ConceptScreen.uss for the full note. */
+.score-preview-screen__rows-scroll .unity-scroll-view__content-container {
+    padding-bottom: 0; /* the margin above already supplies the clearance */
+}
+
+.score-preview-screen__rows {
+    flex-direction: column;
+}
+
+/* F-C11 (SPEC-content-scores.md §7): row-height token shrunk 24->12->8 now that
+   the sheet holds 5 rows instead of 3 and Post is a real footer, not an overlay
+   -- never drop a row, shrink the spacing instead. */
+.score-row {
+    margin-bottom: var(--space-8);
+}
+
+.score-row__header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-4); /* REVISION (defect C, F-C11): 8->4, reclaims room for the 5th row */
+}
+
+.score-row__left {
+    flex-direction: row;
+    align-items: center;
+}
+
+.score-row__label {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.score-row__chip {
+    display: none;
+    margin-left: var(--space-8);
+}
+
+.score-row__value {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.score-row__track {
+    width: 100%;
+}
+
+.score-preview-screen__post-icon {
+    /* Pixel kit addendum icon (Phase 2 gap closed) — 16x16 native, rendered
+       at 80x80 (16 tex px x5, matching the room's density — see Theme.uss
+       file header) via the existing .btn__icon sizing rule. Kit-baked
+       3-color palette (outline/fill/shade), no tint override needed. */
+    background-image: url("/Assets/_Game/Art/UIPixel/icon_arrow_up_right.png");
+}
+
+.score-preview-screen__footer {
+    /* .footer-bar (Theme.uss) already lays out Post, centered; nothing extra needed. */
+}
+
+/* 4:3 responsive: viewport is the flex region; pin sheet top higher
+   (screenBottom-432) via the same C#-driven .compact breakpoint as
+   Home. Acceptable for this screen to cover more of the character —
+   sheet content is the point (HANDOFF-phase2 §"4:3 survivability"). */
+.compact .score-preview-screen__sheet {
+    top: auto;
+    height: 2160px; /* REVISION (defect 1): x5, same rationale/caveat as
+       HomeScreen.uss's .compact override — flagged in the revision report. */
+}

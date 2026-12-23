@@ -1,0 +1,299 @@
+/* Production screen (SPEC-content-creation.md §10) — stage 2. 4 pip-stepper rows +
+   a visibly locked Freshness row, in ScoreCategory order, a budget meter, and the
+   live exact 5-pip preview.
+
+   REVISION (layout-only, Phase 4 dispatch 1 r1): Back/+3h were previously two
+   independently-floating (position:absolute) buttons pinned to the screen's own
+   bottom -- the Engagement stepper row rendered partly behind them (eyes-on gate
+   rejection). Both now live in a single .footer-bar (Theme.uss) as the sheet's last
+   flex child, so the ScrollView above it never has content underlapping the
+   buttons. See Theme.uss's .footer-bar comment for the general rationale. */
+
+.production-screen__sheet {
+    top: 20%;
+    padding-left: var(--space-20);
+    padding-right: var(--space-20);
+}
+
+.production-screen__label {
+    padding-top: var(--space-16);
+    padding-bottom: 0;
+    flex-grow: 1;
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 2: same title+chip row pattern as Concept/Polish. */
+.production-screen__header-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+/* PLAN-room-hud-v2 Phase 4 item 1: one-line legend for the row number model —
+   "4 pts" on the stepper, "→ 7/10" right-aligned in each row header. Text is
+   CreationStageLabels.PointsLegend verbatim (authored in UXML). */
+.production-screen__legend {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+    align-self: center;
+}
+
+.production-screen__budget {
+    margin-top: var(--space-16);
+    margin-bottom: var(--space-8);
+}
+
+.production-screen__budget-label {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-4);
+}
+
+.production-screen__budget-track {
+    width: 100%;
+}
+
+/* margin-bottom (PLAN-room-hud-v2 Phase 4 fold-in c): keeps the scroll viewport
+   itself clear of the bottom-left wallet dock's rect (dock top 2491 at the reference
+   panel vs footer top ~2574) — matters on cramped aspects where the rows scroll. */
+.production-screen__scroll {
+    flex-grow: 1;
+    margin-bottom: var(--space-20);
+}
+
+/* PLAN-economy-pacing-v2 Phase 4 item 2: the budget-tier selector (SPEC-economy-
+   costs.md §9's "three-button budget selector under the sliders"). A fixed
+   (non-scrolling) row between the budget meter and the allocation ScrollView, so it's
+   always visible regardless of how many allocation rows are on screen -- placed here
+   rather than literally inside the scroll content per the plan's own
+   "nothing clips" binding constraint. Reuses ui_chip_info.png's 9-slice (the wallet-
+   dock/clock-chip capsule texture), not .btn's fixed-height pill, since each button
+   needs to fit 2-4 lines of text. */
+.budget-tier-row {
+    flex-direction: row;
+    /* Real bug found and fixed in the Phase 4 evidence pass: this row sits between
+       the budget-meter and the flex-grow:1 ScrollView inside .production-screen__sheet
+       (a FIXED-height box, top 20% / bottom 0 -- SPEC-content-creation.md §10's own
+       sheet). Without flex-shrink:0 here, Yoga's default flex-shrink:1 let this row's
+       own height get compressed by the outer column layout, which then squeezed
+       .budget-tier-btn's align-items:stretch height below Premium's real 4-line
+       content need -- its odds readout ("15 % huge · 35 % good · 50 % meh") rendered
+       clipped by the button's own bounds at BOTH aspect ratios (screenshot evidence).
+       flex-shrink:0 pins this row to its natural (tallest-child) height; the
+       ScrollView below is the element actually designed to give up space. */
+    flex-shrink: 0;
+    margin-top: var(--space-8);
+    margin-bottom: var(--space-12);
+}
+
+.budget-tier-btn {
+    flex-grow: 1;
+    flex-basis: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Same fix, belt-and-braces: guarantees every tier button (not just the row) is
+       tall enough for Premium's worst-case 4 lines (name/cost/buys/odds) even if a
+       future copy change makes another tier's text the tallest instead.
+       REVISION (surgical fix pass, defect 1): 320 -> 360. The odds readout's own
+       2-line wrap (see .budget-tier-btn__odds below) landed its second line inside
+       the button's baked bottom bevel/corner-tab band at 320 -- confirmed by pixel
+       inspection of screens/06_production_budget_ref.png. The extra 40px is split
+       top/bottom by this box's own justify-content:center, giving the last line
+       real clearance above the bevel instead of sitting inside it. */
+    min-height: 360px;
+    margin-right: var(--space-8);
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+    background-color: transparent;
+    background-image: url("/Assets/_Game/Art/UIPixel/ui_chip_info.png");
+    background-size: auto;
+    -unity-slice-left: 5;
+    -unity-slice-top: 5;
+    -unity-slice-right: 5;
+    -unity-slice-bottom: 5;
+    -unity-slice-scale: 5px;
+    border-width: 0;
+}
+
+.budget-tier-btn--last {
+    margin-right: 0;
+}
+
+/* Selected: accent tint on the same neutral capsule (the .chip-trend precedent --
+   tinting ui_chip_overdone.png with --color-accent rather than new art). */
+.budget-tier-btn--selected {
+    -unity-background-image-tint-color: var(--color-accent-disabled);
+}
+
+/* SPEC-economy-costs.md §9: dimmed, price/copy still fully legible -- NEVER hidden.
+   The tap stays live; TrySetBudgetTier itself is the real (silent) gate and simply
+   returns false, so an unaffordable tap is a no-op, not a dead button. */
+.budget-tier-btn--unaffordable {
+    opacity: 0.55;
+}
+
+.budget-tier-btn__name {
+    font-size: 30px;
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    -unity-text-align: middle-center;
+    letter-spacing: 1px;
+}
+
+.budget-tier-btn__cost {
+    font-size: var(--font-caption);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    -unity-text-align: middle-center;
+    margin-top: var(--space-4);
+}
+
+.budget-tier-btn__buys {
+    font-size: 26px;
+    color: var(--color-text-secondary);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-top: var(--space-4);
+}
+
+/* SPEC-economy-costs.md §9: the Premium odds readout -- "the bet must be honest,
+   never a mystery box."
+   REVISION (surgical fix pass, defect 1): 24px -> 22px. The full string ("15 % huge
+   · 35 % good · 50 % meh") does not fit this button's ~296px inner width on one
+   line at any legible pixel-font size, so a 2-line wrap is expected and correct --
+   but at 24px the wrap wound up an uneven "...50 %" / "meh" split whose second line
+   sat inside the button's bottom bevel band. 22px is a modest reduction (content
+   text unchanged) that shrinks both glyph width and line height enough, combined
+   with the button's own min-height bump above, to clear the bevel. */
+.budget-tier-btn__odds {
+    font-size: 22px;
+    color: var(--color-text-secondary);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin-top: var(--space-4);
+}
+
+/* REVISION (surgical fix pass, defect 1): --color-text-secondary (muted brown, set
+   on .budget-tier-btn__buys/__odds above) was authored for the button's default
+   cream capsule and does not have enough contrast once --selected tints that same
+   capsule dark pink -- SPEC-economy-costs.md §9's odds readout ("the bet must be
+   honest, never a mystery box") was rendering effectively unreadable on Premium's
+   selected state. Switches both description lines to --color-text-inverse (the
+   same cream-on-dark token already used by .chip-muted__label/.badge-live__label/
+   .btn-primary__label elsewhere in this file family) whenever the PARENT tier
+   button carries --selected -- deliberately generic to the modifier class, not
+   scoped to Premium, so Scrappy/Standard read correctly too if they become the
+   selected tier (same accent tint applies to any selected button). Odds content
+   text is untouched -- presentation only.
+   Deliberately placed AFTER the base .budget-tier-btn__buys/__odds rules above
+   (not immediately after .budget-tier-btn--selected where it first lived): both
+   selectors have equal-looking "2 classes" specificity so this should not matter,
+   but empirical testing in this pass (live resolvedStyle reading cream while the
+   actual rendered screenshot kept showing the base muted color) could not rule out
+   a source-order effect, so the override now also wins on order as a second,
+   redundant guarantee. */
+.budget-tier-btn--selected .budget-tier-btn__buys,
+.budget-tier-btn--selected .budget-tier-btn__odds {
+    color: var(--color-text-inverse);
+}
+
+/* Descendant selector (PLAN-room-hud-v2 Phase 4): Unity 6000.5 nests the ScrollView
+   viewport inside #unity-content-and-vertical-scroll-container, so the old `>` chain
+   never matched (see ConceptScreen.uss for the full note). */
+.production-screen__scroll .unity-scroll-view__content-container {
+    padding-bottom: var(--space-8); /* breathing room only -- .footer-bar owns real layout space */
+}
+
+.production-screen__rows {
+    flex-direction: column;
+}
+
+/* PLAN-room-hud-v2 Phase 4 item 1 — dead-spacing kill: 100px inter-row margin +
+   60px padding-bottom made 5 rows (1900px) overflow the ~1600px viewport and
+   scroll at the reference resolution. 40px margins, no padding: all 5 rows fit
+   with no scrollbar (acceptance row). */
+.production-row {
+    margin-bottom: var(--space-8);
+}
+
+.production-row--locked {
+    opacity: 0.6;
+}
+
+.production-row__header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-8);
+}
+
+.production-row__label {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.production-row__lock-icon {
+    width: 40px;
+    height: 40px;
+    margin-right: var(--space-4);
+    -unity-background-image-tint-color: var(--color-text-secondary);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.production-row__preview {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.production-row__stepper {
+    flex-direction: row;
+    align-items: center;
+}
+
+.stepper-btn {
+    min-width: 132px;
+    min-height: 132px;
+    background-color: transparent;
+    border-width: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.stepper-btn__glyph {
+    font-size: var(--font-title);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+}
+
+.production-row__points-label {
+    font-size: var(--font-stat-sm);
+    -unity-font-style: bold;
+    color: var(--color-text-primary);
+    -unity-text-align: middle-center;
+    min-width: 100px;
+}
+
+.production-row__cap-track {
+    flex-grow: 1;
+    margin-left: var(--space-8);
+    margin-right: var(--space-8);
+}
+
+.production-row__locked-caption {
+    font-size: var(--font-caption);
+    color: var(--color-text-secondary);
+}
+
+.production-screen__footer {
+    /* .footer-bar (Theme.uss) already lays out Back/commit; nothing extra needed. */
+}
+
+.compact .production-screen__sheet {
+    top: auto;
+    height: 2260px;
+}

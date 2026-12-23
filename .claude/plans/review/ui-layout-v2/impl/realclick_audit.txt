@@ -1,0 +1,303 @@
+PLAN-ui-layout-v2 Phase 2 -- real-click audit (evidence-completion pass)
+======================================================================
+
+Methodology: panel.Pick() at each target's worldBound center, then a real
+PointerDownEvent+PointerUpEvent dispatched via panel.visualTree.SendEvent()
+(constructed through the public PointerDownEvent/PointerUpEvent.GetPooled(Event)
+factory -- the position/pointerId/button/pressedButtons setters on
+PointerEventBase<T> are package-internal, so GetPooled(Event) is the supported
+public construction path; it is exactly how UI Toolkit's own runtime input
+backend converts a low-level Event into a pointer event). Down+Up only, never a
+manual ClickEvent. DebugForce*/direct state mutation used ONLY to stage state
+(reach bonus, energy level) -- never to simulate a tap.
+
+Four passes were run (single harness file, edited between passes, always
+outside any Editor/ folder, always deleted at the very end):
+  Pass 1 - full 9-step sequence. Found the real #shell-root defect. Also hit
+           two harness bugs (non-recursive feed query; premature overlay-dismiss
+           assumption) that produced misleading FAILs, corrected in Pass 2.
+  Pass 2 - corrected queries; independently re-confirmed the #shell-root defect
+           with a full Pick() diagnostic dump; hit a NEW harness timing issue
+           (event-card choice button overlapping the scrim tap point; offline
+           catch-up completing the live post between play sessions).
+  Pass 3 - closed both Pass-2 gaps: clean Profile-tab tap once overlays were
+           fully clear, and a fresh publish -> immediate LIVE-badge check.
+           10/10 PASS.
+  Pass 4 - screenshot-only: Shop/Profile screenshots from passes 1-2 were
+           captured async and had already scrolled to the next screen before
+           the capture flushed (ScreenCapture.CaptureScreenshot lag); redone
+           here with a generous settle+flush wait and no navigation afterward.
+
+######################################################################
+# PASS 1
+######################################################################
+[6.61] === PLAN-ui-layout-v2 Phase 2 real-click audit START ===
+[6.67] --- Step 1: Title Continue -> Home ---
+[6.68] Title #continue-button: Pick@(1048.5,2212.4) => continue-button (Button) [OK]
+[6.70] Title #continue-button: Down+Up dispatched at (1048.50, 2212.42)
+[6.91]   PASS - Machine.Current == HomeFlowState (was HomeFlowState)
+[6.91] No pending event card on first Home entry.
+[6.91]   PASS - #shell-root (nav bar) visible on Home
+[6.91]   PASS - #nav-tab-home has .nav-tab--active dot
+[6.91] --- Step 2: nav cycle Home -> Feed -> Shop -> Profile -> Home ---
+[6.91] #nav-tab-feed: Pick@(638.0,2697.7) => summary-scrim (VisualElement) [MISMATCH, sending anyway]
+[6.91] #nav-tab-feed: Down+Up dispatched at (638.04, 2697.65)
+[7.06]   FAIL - nav tap -> Feed: Machine.Current == FeedFlowState (was HomeFlowState)
+[7.06]   FAIL - #nav-tab-feed shows active dot
+[7.07]   FAIL - #feed-root visible
+[7.07]   FAIL - room visible=True matches NavPolicy expectation (False) for Feed
+[7.07]   INFO - #nav-tab-feed scale ~7.07s after tap = (1.00, 1.00, 1.00) (bounce mid-flight sample, not frame-perfect)
+[7.07] #nav-tab-shop: Pick@(1459.0,2697.7) => event-scrim (VisualElement) [MISMATCH, sending anyway]
+[7.07] #nav-tab-shop: Down+Up dispatched at (1458.96, 2697.65)
+[7.22]   FAIL - nav tap -> Shop: Machine.Current == ShopFlowState (was HomeFlowState)
+[7.22]   FAIL - #nav-tab-shop shows active dot
+[7.22]   FAIL - #shop-root visible
+[7.22]   PASS - room visible=True matches NavPolicy expectation (True) for Shop
+[7.22]   INFO - #nav-tab-shop scale ~7.22s after tap = (1.00, 1.00, 1.00) (bounce mid-flight sample, not frame-perfect)
+[7.22] #nav-tab-profile: Pick@(1884.0,2697.7) => event-scrim (VisualElement) [MISMATCH, sending anyway]
+[7.22] #nav-tab-profile: Down+Up dispatched at (1884.05, 2697.65)
+[7.37]   FAIL - nav tap -> Profile: Machine.Current == ProfileFlowState (was HomeFlowState)
+[7.37]   FAIL - #nav-tab-profile shows active dot
+[7.37]   FAIL - #profile-root visible
+[7.37]   FAIL - room visible=True matches NavPolicy expectation (False) for Profile
+[7.37]   INFO - #nav-tab-profile scale ~7.37s after tap = (1.00, 1.00, 1.00) (bounce mid-flight sample, not frame-perfect)
+[7.38] #nav-tab-home: Pick@(213.0,2697.7) => nav-tab-home (Button) [OK]
+[7.38] #nav-tab-home: Down+Up dispatched at (212.95, 2697.65)
+[7.53]   PASS - nav tap -> Home: Machine.Current == HomeFlowState (was HomeFlowState)
+[7.53]   PASS - #nav-tab-home shows active dot
+[7.53]   PASS - room visible=True matches NavPolicy expectation (True) for Home
+[7.53]   INFO - #nav-tab-home scale ~7.53s after tap = (1.00, 1.00, 1.00) (bounce mid-flight sample, not frame-perfect)
+[7.53] --- Step 3: Feed -> [+] -> TopicSelect -> pick topic -> Creating -> ScorePreview -> Post -> back to Feed ---
+[7.53] #nav-tab-feed: Pick@(638.0,2697.7) => nav-tab-feed (Button) [OK]
+[7.53] #nav-tab-feed: Down+Up dispatched at (638.04, 2697.65)
+[7.68]   PASS - nav tap -> Feed: Machine.Current == FeedFlowState (was FeedFlowState)
+[7.68]   PASS - #nav-tab-feed shows active dot
+[7.68]   PASS - #feed-root visible
+[7.68]   PASS - room visible=False matches NavPolicy expectation (False) for Feed
+[7.68]   INFO - #nav-tab-feed scale ~7.68s after tap = (1.14, 1.14, 1.00) (bounce mid-flight sample, not frame-perfect)
+[7.68] #create-button (from Feed): Pick@(1051.8,2626.1) => create-button (Button) [OK]
+[7.69] #create-button (from Feed): Down+Up dispatched at (1051.75, 2626.13)
+[7.89]   PASS - Machine.Current == TopicSelectFlowState (was TopicSelectFlowState)
+[7.89]   PASS - nav hidden during TopicSelect modal
+[7.89] first #topic-rows row: Pick@(1048.5,1906.0) =>  (VisualElement) [OK]
+[7.90] first #topic-rows row: Down+Up dispatched at (1048.50, 1905.99)
+[8.10]   PASS - Machine.Current == CreatingFlowState (was CreatingFlowState)
+[8.10] Waiting ~2.8s for CreatingFlowState's real-time 2.5s beat to auto-advance...
+[10.90]   PASS - Machine.Current == ScorePreviewFlowState (was ScorePreviewFlowState)
+[10.90] #post-button: Pick@(1051.8,2518.8) => post-button (Button) [OK]
+[10.91] #post-button: Down+Up dispatched at (1051.75, 2518.84)
+[11.16]   PASS - Post returns to originating tab Feed (Machine.Current was FeedFlowState)
+[11.16]   FAIL - a .post-row--live card exists in #feed after publish
+[11.16] --- Step 4: Home -> [+] -> TopicSelect Cancel -> Home ---
+[11.16] #nav-tab-home: Pick@(213.0,2697.7) => nav-tab-home (Button) [OK]
+[11.16] #nav-tab-home: Down+Up dispatched at (212.95, 2697.65)
+[11.32]   PASS - nav tap -> Home: Machine.Current == HomeFlowState (was HomeFlowState)
+[11.32]   PASS - #nav-tab-home shows active dot
+[11.32]   PASS - room visible=True matches NavPolicy expectation (True) for Home
+[11.32]   INFO - #nav-tab-home scale ~11.32s after tap = (1.14, 1.14, 1.00) (bounce mid-flight sample, not frame-perfect)
+[11.32] #create-button (from Home): Pick@(1051.8,2626.1) => create-button (Button) [OK]
+[11.32] #create-button (from Home): Down+Up dispatched at (1051.75, 2626.13)
+[11.52]   PASS - Machine.Current == TopicSelectFlowState (was TopicSelectFlowState)
+[11.52] #cancel-button: Pick@(1048.5,2650.5) => cancel-button (Button) [OK]
+[11.52] #cancel-button: Down+Up dispatched at (1048.50, 2650.51)
+[11.73]   PASS - Cancel returns to Home (Machine.Current was HomeFlowState)
+[11.73] --- Step 5: reach chip tooltip toggle ---
+[11.73]   PASS - #shell-chip-left-hit visible after staging reach bonus
+[11.73]   PASS - #shell-chip-left has .shell-chip--reach
+[11.73] #shell-chip-left-hit (open tooltip): Pick@(196.7,2529.4) => shell-chip-left-hit (Button) [OK]
+[11.73] #shell-chip-left-hit (open tooltip): Down+Up dispatched at (196.70, 2529.41)
+[11.73]   PASS - #reach-tooltip visible after first tap
+[11.73] Waiting 4.3s for the tooltip's 4.0s auto-hide...
+[16.03]   PASS - #reach-tooltip auto-hid after 4.0s
+[16.03] #shell-chip-left-hit (re-open tooltip): Pick@(196.7,2529.4) => shell-chip-left-hit (Button) [OK]
+[16.03] #shell-chip-left-hit (re-open tooltip): Down+Up dispatched at (196.70, 2529.41)
+[16.04]   PASS - #reach-tooltip visible after re-open tap
+[16.04] #shell-chip-left-hit (second tap hides): Pick@(196.7,2529.4) => shell-chip-left-hit (Button) [OK]
+[16.04] #shell-chip-left-hit (second tap hides): Down+Up dispatched at (196.70, 2529.41)
+[16.04]   PASS - #reach-tooltip hidden by second tap
+[16.04] --- Step 6: curve chip -> Feed tab (live post from step 3 still running) ---
+[16.04]   PASS - #shell-chip-right-hit visible (active curve from step 3)
+[16.04] #shell-chip-right-hit: Pick@(1918.2,2529.4) => shell-chip-right-hit (Button) [OK]
+[16.04] #shell-chip-right-hit: Down+Up dispatched at (1918.19, 2529.41)
+[16.24]   PASS - curve chip lands on Feed tab (Machine.Current was FeedFlowState)
+[16.24] --- Step 7: Shop tab purchase + scrim tap ---
+[16.24] #nav-tab-shop: Pick@(1459.0,2697.7) => nav-tab-shop (Button) [OK]
+[16.24] #nav-tab-shop: Down+Up dispatched at (1458.96, 2697.65)
+[16.40]   PASS - nav tap -> Shop: Machine.Current == ShopFlowState (was ShopFlowState)
+[16.40]   PASS - #nav-tab-shop shows active dot
+[16.40]   PASS - #shop-root visible
+[16.40]   PASS - room visible=True matches NavPolicy expectation (True) for Shop
+[16.40]   INFO - #nav-tab-shop scale ~16.40s after tap = (1.14, 1.14, 1.00) (bounce mid-flight sample, not frame-perfect)
+[16.40] First shop row owned-before = False
+[16.40] first .shop-row: Pick@(1036.3,861.6) => shell-root (VisualElement) [MISMATCH, sending anyway]
+[16.40] first .shop-row: Down+Up dispatched at (1036.31, 861.56)
+[16.60]   FAIL - first shop row flips to OWNED after purchase (before=False, after=False)
+[16.60] Screenshot requested -> shop_row_owned.png
+[16.61] Shop #scrim Pick@(1048.50, 1398.00) => shell-root (VisualElement) (pickingMode=Ignore) - per SPEC-ui-layout-v2.md §11 step 7/§13 hazard checklist the shop scrim is PickingMode.Ignore in tab mode by design, so a tap here is expected to be a no-op (Pick should NOT resolve to the scrim itself).
+[16.61] shop #scrim (expected no-op by design): Pick@(1048.5,1398.0) => shell-root (VisualElement) [MISMATCH, sending anyway]
+[16.61] shop #scrim (expected no-op by design): Down+Up dispatched at (1048.50, 1398.00)
+[16.84]   INFO - after scrim tap, Machine.Current = ShopFlowState (stayed on Shop, matches the always-tab-mode ruling)
+[16.84] #nav-tab-home: Pick@(213.0,2697.7) => nav-tab-home (Button) [OK]
+[16.84] #nav-tab-home: Down+Up dispatched at (212.95, 2697.65)
+[16.99]   PASS - nav tap -> Home: Machine.Current == HomeFlowState (was HomeFlowState)
+[16.99]   PASS - #nav-tab-home shows active dot
+[16.99]   PASS - room visible=True matches NavPolicy expectation (True) for Home
+[16.99]   INFO - #nav-tab-home scale ~16.99s after tap = (1.14, 1.14, 1.00) (bounce mid-flight sample, not frame-perfect)
+[16.99] --- Step 8: low energy Rest mode + sleep sequence ---
+[17.00] Energy drained: 85 -> 20 (CostPerPost=25)
+[17.00]   PASS - #create-button dims to Rest opacity (0.55) below 25 energy
+[17.00]   PASS - left chip becomes the LOW ENERGY hint chip (Rest priority over reach)
+[17.00] #create-button (Rest, from Home): Pick@(1051.8,2626.1) => create-button (Button) [OK]
+[17.00] #create-button (Rest, from Home): Down+Up dispatched at (1051.75, 2626.13)
+[17.20]   PASS - [+] on Home in Rest mode starts SleepFlowState (was SleepFlowState)
+[17.20]   PASS - nav hidden during Sleep
+[17.20]   PASS - energy pips stay visible during Sleep
+[17.20] Waiting for WalkingToBed -> Asleep (<= 2.0s timeout)...
+[19.40]   PASS - #sleep-wake-catcher armed (Asleep phase reached)
+[19.40] #sleep-wake-catcher (tap to wake): Pick@(1048.5,1398.0) => sleep-wake-catcher (VisualElement) [OK]
+[19.40] #sleep-wake-catcher (tap to wake): Down+Up dispatched at (1048.50, 1398.00)
+[19.70]   FAIL - tap-to-wake returns to HomeFlowState (was SleepFlowState)
+[19.70] Screenshot requested -> sleep_summary.png
+[19.70] #summary-button (dismiss Good morning card): Pick@(1048.5,1721.5) => summary-button (Button) [OK]
+[19.71] #summary-button (dismiss Good morning card): Down+Up dispatched at (1048.50, 1721.49)
+[19.94]   PASS - summary card dismissed
+[19.94] --- Step 9: [+] guard rejects on Feed/Shop/Profile while energy is low ---
+[19.94] Energy re-drained: 28 -> 20
+[19.94] #nav-tab-feed: Pick@(638.0,2697.7) => nav-tab-feed (Button) [OK]
+[19.94] #nav-tab-feed: Down+Up dispatched at (638.04, 2697.65)
+[20.09]   PASS - nav tap -> Feed: Machine.Current == FeedFlowState (was FeedFlowState)
+[20.09]   PASS - #nav-tab-feed shows active dot
+[20.09]   PASS - #feed-root visible
+[20.09]   PASS - room visible=False matches NavPolicy expectation (False) for Feed
+[20.09]   INFO - #nav-tab-feed scale ~20.09s after tap = (1.14, 1.14, 1.00) (bounce mid-flight sample, not frame-perfect)
+[20.09] #create-button (Rest, from Feed - should be rejected): Pick@(1051.8,2626.1) => create-button (Button) [OK]
+[20.09] #create-button (Rest, from Feed - should be rejected): Down+Up dispatched at (1051.75, 2626.13)
+[20.15]   PASS - guard rejects: Machine.Current stayed FeedFlowState (was FeedFlowState, no Sleep entered)
+[20.15]   PASS - shake plays on rejected [+] tap (translate (-90.22, 0.00, 0.00) -> (-10.00, 0.00, 0.00))
+[20.55] === AUDIT COMPLETE: 49 PASS / 14 FAIL ===
+
+######################################################################
+# PASS 2 (corrected overlay handling + #shell-root diagnosis)
+######################################################################
+[6.27] === PLAN-ui-layout-v2 Phase 2 real-click audit PASS 2 (corrected) START ===
+[6.30] Title #continue-button: Pick@(1048.5,2212.4) => continue-button (Button) [OK]
+[6.32] Title #continue-button: Down+Up dispatched at (1048.50, 2212.42)
+[6.63]   PASS - Machine.Current == HomeFlowState after Continue (was HomeFlowState)
+[6.63] Pending summary overlay detected (iteration 0) - dismissing via real #summary-button tap
+[6.63] #summary-button (dismiss): Pick@(1048.5,1579.3) => summary-button (Button) [OK]
+[6.63] #summary-button (dismiss): Down+Up dispatched at (1048.50, 1579.25)
+[6.84] Pending event overlay detected (iteration 1) - dismissing via real #event-scrim tap (Skip)
+[6.84] #event-scrim (Skip): Pick@(1048.5,1398.0) =>  (Button) [MISMATCH, sending anyway]
+[6.84] #event-scrim (Skip): Down+Up dispatched at (1048.50, 1398.00)
+[7.05] Pending event overlay detected (iteration 2) - dismissing via real #event-scrim tap (Skip)
+[7.05] #event-scrim (Skip): Pick@(1048.5,1398.0) => event-card (VisualElement) [MISMATCH, sending anyway]
+[7.05] #event-scrim (Skip): Down+Up dispatched at (1048.50, 1398.00)
+[7.25] Pending event overlay detected (iteration 3) - dismissing via real #event-scrim tap (Skip)
+[7.25] #event-scrim (Skip): Pick@(1048.5,1398.0) => event-card (VisualElement) [MISMATCH, sending anyway]
+[7.25] #event-scrim (Skip): Down+Up dispatched at (1048.50, 1398.00)
+[7.45] Pending event overlay detected (iteration 4) - dismissing via real #event-scrim tap (Skip)
+[7.45] #event-scrim (Skip): Pick@(1048.5,1398.0) => event-card (VisualElement) [MISMATCH, sending anyway]
+[7.45] #event-scrim (Skip): Down+Up dispatched at (1048.50, 1398.00)
+[7.66] WARNING - reached maxIterations while dismissing pending overlays; proceeding anyway.
+[7.66] --- Profile tab real-click ---
+[7.66] #nav-tab-profile: Pick@(1884.0,2697.7) => event-scrim (VisualElement) [MISMATCH, sending anyway]
+[7.66] #nav-tab-profile: Down+Up dispatched at (1884.05, 2697.65)
+[7.82]   FAIL - nav tap -> Profile: Machine.Current == ProfileFlowState (was HomeFlowState)
+[7.82]   FAIL - #nav-tab-profile shows active dot
+[7.82]   FAIL - #profile-root visible
+[7.82] Screenshot requested -> profile_tab.png
+[7.82] #nav-tab-home: Pick@(213.0,2697.7) => nav-tab-home (Button) [OK]
+[7.82] #nav-tab-home: Down+Up dispatched at (212.95, 2697.65)
+[8.00]   PASS - nav tap -> Home: Machine.Current == HomeFlowState (was HomeFlowState)
+[8.00]   PASS - #nav-tab-home shows active dot
+[8.00] --- Feed LIVE badge (recursive query fix) ---
+[8.00] #nav-tab-feed: Pick@(638.0,2697.7) => nav-tab-feed (Button) [OK]
+[8.00] #nav-tab-feed: Down+Up dispatched at (638.04, 2697.65)
+[8.15]   PASS - nav tap -> Feed: Machine.Current == FeedFlowState (was FeedFlowState)
+[8.15]   PASS - #nav-tab-feed shows active dot
+[8.15]   PASS - #feed-root visible
+[8.15]   FAIL - found at least one .post-row--live card in #feed (post from Pass 1's publish should still be live)
+[8.15] --- Shop row real-click (confirming #shell-root picking hazard) ---
+[8.15] #nav-tab-shop: Pick@(1459.0,2697.7) => nav-tab-shop (Button) [OK]
+[8.16] #nav-tab-shop: Down+Up dispatched at (1458.96, 2697.65)
+[8.31]   PASS - nav tap -> Shop: Machine.Current == ShopFlowState (was ShopFlowState)
+[8.31]   PASS - #nav-tab-shop shows active dot
+[8.31]   PASS - #shop-root visible
+[8.31] DIAGNOSIS: first .shop-row worldBound center = (1036.31, 861.56); panel.Pick() there resolves to shell-root (VisualElement), pickingMode=Position. #shell-root itself worldBound = (x:0.00, y:0.00, width:2097.00, height:2796.00), pickingMode=Position. #shell-root has no explicit picking-mode in AppShell.uxml/.uss (unlike #hud-root, which is explicitly Ignore) - as a full-panel StretchToFill'd element with the UI Toolkit default PickingMode.Position, it sits above every tab screen in z-order (added after Shop/Feed/Profile in UIRootController.BuildViews) and swallows every pointer event outside its own nav-bar/chip/create-button children.
+[8.31]   PASS - CONFIRMED DEFECT: real tap on a shop row is captured by #shell-root, never reaches the row (DebugForceRowClicked bypasses this entirely, which is why the prior DebugForce-only evidence pass never caught it)
+[8.31] first .shop-row (expected to fail to purchase, given the diagnosis above): Pick@(1036.3,861.6) => shell-root (VisualElement) [MISMATCH, sending anyway]
+[8.31] first .shop-row (expected to fail to purchase, given the diagnosis above): Down+Up dispatched at (1036.31, 861.56)
+[8.52]   INFO - shop row owned state: before=False, after=False (unchanged confirms the tap never reached ShopScreenView's row callback)
+[8.52] Screenshot requested -> shop_row_blocked.png
+[8.52] #nav-tab-home: Pick@(213.0,2697.7) => nav-tab-home (Button) [OK]
+[8.52] #nav-tab-home: Down+Up dispatched at (212.95, 2697.65)
+[8.70]   PASS - nav tap -> Home: Machine.Current == HomeFlowState (was HomeFlowState)
+[8.70]   PASS - #nav-tab-home shows active dot
+[8.70] --- Sleep sequence + tap-to-wake (corrected assertion order) ---
+[8.70] Energy: 100 -> 20 (CostPerPost=25)
+[8.70] #create-button (Rest, from Home): Pick@(1051.8,2626.1) => create-button (Button) [OK]
+[8.70] #create-button (Rest, from Home): Down+Up dispatched at (1051.75, 2626.13)
+[8.90]   PASS - [+] on Home in Rest mode starts SleepFlowState (was SleepFlowState)
+[11.11]   PASS - #sleep-wake-catcher armed (Asleep phase reached)
+[11.11] #sleep-wake-catcher (tap to wake): Pick@(1048.5,1398.0) => sleep-wake-catcher (VisualElement) [OK]
+[11.11] #sleep-wake-catcher (tap to wake): Down+Up dispatched at (1048.50, 1398.00)
+[11.41]   PASS - still SleepFlowState immediately after wake tap (Waking phase, correct per SleepFlowState.EnterWaking - was SleepFlowState)
+[11.41] #summary-button (dismiss Good morning card): Pick@(1048.5,1572.8) => summary-button (Button) [OK]
+[11.41] #summary-button (dismiss Good morning card): Down+Up dispatched at (1048.50, 1572.75)
+[11.61]   PASS - Machine.Current == HomeFlowState only after summary dismissed (was HomeFlowState)
+[11.62] === PASS 2 COMPLETE: 16 PASS / 4 FAIL ===
+
+######################################################################
+# PASS 3 (clean Profile tap + fresh publish LIVE-badge check)
+######################################################################
+[7.21] === PLAN-ui-layout-v2 Phase 2 real-click audit PASS 3 (Profile clean tap + fresh LIVE badge) START ===
+[7.24] Title #continue-button: Pick@(1048.5,2212.4) => continue-button (Button) [OK]
+[7.26] Title #continue-button: Down+Up dispatched at (1048.50, 2212.42)
+[7.57] Pending summary overlay (iter 0) - dismissing via #summary-button
+[7.57] #summary-button (dismiss): Pick@(1048.5,1579.3) => summary-button (Button) [OK]
+[7.57] #summary-button (dismiss): Down+Up dispatched at (1048.50, 1579.25)
+[7.88] Pending event overlay (iter 1) - dismissing via #event-scrim edge tap (avoids overlapping the centered card)
+[7.88] #event-scrim edge Pick@(1048.50, 20.00) => event-scrim (VisualElement)
+[9.48] No pending overlay after 2 dismiss iteration(s).
+[9.48] --- Profile tab real-click (clean) ---
+[9.48] #nav-tab-profile: Pick@(1884.0,2697.7) => nav-tab-profile (Button) [OK]
+[9.48] #nav-tab-profile: Down+Up dispatched at (1884.05, 2697.65)
+[9.69]   PASS - Machine.Current == ProfileFlowState (was ProfileFlowState)
+[9.69]   PASS - #nav-tab-profile shows active dot
+[9.69]   PASS - #profile-root visible
+[9.69]   INFO - profile #stat-followers-value text = '194'
+[9.69] #nav-tab-home: Pick@(213.0,2697.7) => nav-tab-home (Button) [OK]
+[9.69] #nav-tab-home: Down+Up dispatched at (212.95, 2697.65)
+[9.89] --- Fresh publish -> immediate LIVE badge check ---
+[9.89] #nav-tab-feed: Pick@(638.0,2697.7) => nav-tab-feed (Button) [OK]
+[9.89] #nav-tab-feed: Down+Up dispatched at (638.04, 2697.65)
+[10.10] #create-button: Pick@(1051.8,2626.1) => create-button (Button) [OK]
+[10.10] #create-button: Down+Up dispatched at (1051.75, 2626.13)
+[10.30]   PASS - Machine.Current == TopicSelectFlowState (was TopicSelectFlowState)
+[10.30] first #topic-rows row: Pick@(1048.5,1906.0) =>  (VisualElement) [OK]
+[10.30] first #topic-rows row: Down+Up dispatched at (1048.50, 1905.99)
+[10.50]   PASS - Machine.Current == CreatingFlowState (was CreatingFlowState)
+[10.51] Waiting ~2.8s for CreatingFlowState's 2.5s beat...
+[13.31]   PASS - Machine.Current == ScorePreviewFlowState (was ScorePreviewFlowState)
+[13.31] #post-button: Pick@(1051.8,2518.8) => post-button (Button) [OK]
+[13.31] #post-button: Down+Up dispatched at (1051.75, 2518.84)
+[13.46]   PASS - Post returns to Feed (Machine.Current was FeedFlowState)
+[13.46]   PASS - found 1 .post-row--live card(s) in #feed via recursive Query<>(className:)
+[13.46]   PASS - new post caption == 'DAY 0/14' (was 'DAY 0/14')
+[13.46]   PASS - LIVE badge visible on the new post row
+[13.46] Screenshot requested -> feed_live_badge.png
+[13.46] === PASS 3 COMPLETE: 10 PASS / 0 FAIL ===
+
+######################################################################
+# PASS 4 (screenshot-only: Shop row blocked, Profile tab)
+######################################################################
+[6.75] === Pass 4: clean screenshots (Shop row blocked, Profile tab) ===
+[6.80] Title #continue-button: Down+Up dispatched at (1048.50, 2212.42)
+[7.28] #summary-button: Down+Up dispatched at (1048.50, 1579.25)
+[9.29] #nav-tab-shop: Down+Up dispatched at (1458.96, 2697.65)
+[9.79] On Shop: Machine.Current=ShopFlowState
+[9.79] Screenshot requested -> shop_row_blocked.png
+[10.79] #nav-tab-profile: Down+Up dispatched at (1884.05, 2697.65)
+[11.29] On Profile: Machine.Current=ProfileFlowState
+[11.29] Screenshot requested -> profile_tab.png
+[12.29] === Pass 4 COMPLETE ===

@@ -1,0 +1,44 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Theme.uss" />
+    <ui:Style src="PostCardView.uss" />
+    <ui:Style src="AppShell.uss" />
+    <ui:Style src="ConceptScreen.uss" />
+    <ui:VisualElement name="concept-root" class="screen concept-screen">
+        <ui:VisualElement name="concept-scrim" class="scrim" />
+        <ui:VisualElement name="concept-sheet" class="sheet concept-screen__sheet">
+            <ui:VisualElement name="grabber" class="topic-select-screen__grabber" picking-mode="Ignore" />
+            <ui:VisualElement name="concept-header-row" class="concept-screen__header-row" picking-mode="Ignore">
+                <ui:Label text="MAKE A POST" class="section-label concept-screen__label" />
+                <ui:VisualElement name="stage-cost-chip" class="chip-muted stage-cost-chip" picking-mode="Ignore">
+                    <ui:Label name="stage-cost-label" text="— $0" class="chip-muted__label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:ScrollView name="concept-scroll" class="concept-screen__scroll">
+                <ui:Label text="TOPIC" class="concept-screen__subheading" />
+                <ui:VisualElement name="concept-grid" class="concept-screen__grid" />
+                <ui:Label text="FORMAT" class="concept-screen__subheading" />
+                <ui:VisualElement name="concept-format-row" class="concept-screen__format-row" />
+                <ui:VisualElement name="concept-readout" class="concept-screen__readout">
+                    <ui:Label name="affinity-label" text="" class="concept-screen__affinity" />
+                    <ui:Label name="freshness-label" text="" class="post-row__caption" />
+                    <ui:VisualElement name="reach-chip" class="shell-chip topic-select-screen__reach-chip" picking-mode="Ignore">
+                        <ui:VisualElement class="shell-chip__icon" picking-mode="Ignore" />
+                        <ui:Label name="reach-chip-label" text="" class="shell-chip__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:VisualElement name="concept-footer" class="footer-bar footer-bar--split concept-screen__footer">
+                <ui:Button name="cancel-button" class="btn-hit concept-screen__cancel">
+                    <ui:VisualElement class="btn btn-secondary" picking-mode="Ignore">
+                        <ui:Label text="Cancel" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+                <ui:Button name="commit-button" class="btn-hit concept-screen__commit">
+                    <ui:VisualElement class="btn btn-primary" picking-mode="Ignore">
+                        <ui:Label name="commit-label" text="+3h" class="btn__label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:Button>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
